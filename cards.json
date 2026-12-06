@@ -1279,6 +1279,26 @@
     "type": "Creature",
     "cost": 0
   },
+  "creature_franz_hermann": {
+    "id": "creature_franz_hermann",
+    "face": {
+      "front": {
+        "name": "Franz Hermann",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/Franz%20Hermann/Franz%20Hermann.jpg"
+      },
+      "back": {
+        "name": "Max Verstappen",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/Franz%20Hermann/Max%20Verstappen%20%281%29.jpg"
+      }
+    },
+    "name": "Franz Hermann // Max Verstappen",
+    "type": "Creature",
+    "cost": 0
+  },
   "creature_fuji_kiseki_phantom_triple_crown": {
     "id": "creature_fuji_kiseki_phantom_triple_crown",
     "face": {
