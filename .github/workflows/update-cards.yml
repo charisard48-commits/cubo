@@ -1,0 +1,37 @@
+name: Aggiorna cards.json
+
+on:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - 'cards.json'
+      - 'gamefile.json'
+      - '.github/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-cards:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Scarica repository
+        uses: actions/checkout@v4
+
+      - name: Configura Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Genera cards.json
+        run: python genera_cards_json.py
+
+      - name: Salva cards.json aggiornato
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add cards.json
+          git diff --staged --quiet || git commit -m "Aggiornamento automatico cards.json"
+          git push
