@@ -1874,6 +1874,26 @@
     "cost": 0,
     "isToken": false
   },
+  "creature_max_verstappen": {
+    "id": "creature_max_verstappen",
+    "face": {
+      "front": {
+        "name": "Max Verstappen",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/Max%20Verstappen/Max%20Verstappen%20%281%29.jpg"
+      },
+      "back": {
+        "name": "Franz Hermann",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/Max%20Verstappen/Franz%20Hermann.jpg"
+      }
+    },
+    "name": "Max Verstappen // Franz Hermann",
+    "type": "Creature",
+    "cost": 0
+  },
   "creature_mishra": {
     "id": "creature_mishra",
     "face": {
