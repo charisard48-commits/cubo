@@ -844,6 +844,21 @@
     "cost": 0,
     "isToken": false
   },
+  "creature_anastasya_cryo_archon": {
+    "id": "creature_anastasya_cryo_archon",
+    "face": {
+      "front": {
+        "name": "Anastasya_Cryo_Archon",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/Anastasya_Cryo_Archon.png"
+      }
+    },
+    "name": "Anastasya_Cryo_Archon",
+    "type": "Creature",
+    "cost": 0,
+    "isToken": false
+  },
   "creature_aphelios_weapon_of_the_faithful": {
     "id": "creature_aphelios_weapon_of_the_faithful",
     "face": {
