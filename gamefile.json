@@ -1,0 +1,203 @@
+{
+  "name": "Cubo Custom MTG",
+  "cardRotation": 90,
+  "customHelp": "COMANDI RAPIDI MTG:\n- Clic sinistro su una carta in mano: la gioca automaticamente (Terre -> Zona Terre, Permanenti -> Campo, Istantanei/Stregonerie -> Pila).\n- Clic su una carta in Pila: la risolve mandandola al Cimitero.\n- Tasto T / Doppio clic: TAP / UNTAP (90°).\n- Tasto F / Menu carta: Gira carta (per le carte Bifronte).\n- Menu rapido su una carta: Crea Pedina (Token/Evoluzioni di Eevee) o trascina segnalini +1/+1, -1/-1, Fedeltà.",
+  "deckBuilding": {
+    "mainFilters": ["type", "cost"],
+    "formats": [
+      {
+        "title": "Costruito / Draft (40-60 carte, 20 Vite)",
+        "gameplay": "Constructed"
+      },
+      {
+        "title": "Commander / FFA (100 carte, 40 Vite)",
+        "gameplay": "Commander"
+      }
+    ]
+  },
+  "gameplay": {
+    "Constructed": {
+      "mulligan": {
+        "startingHandSize": 7
+      },
+      "newTurn": {
+        "drawOnStart": false,
+        "drawPerTurn": 1
+      },
+      "countersStartingValues": [20],
+      "draggableTokens": [
+        {
+          "id": "plus1",
+          "name": "+1/+1",
+          "image": "https://game-icons.net/icons/ffffff/000000/1x1/delapouite/plus.png"
+        },
+        {
+          "id": "minus1",
+          "name": "-1/-1",
+          "image": "https://game-icons.net/icons/ffffff/000000/1x1/delapouite/minus.png"
+        },
+        {
+          "id": "loyalty",
+          "name": "Fedeltà / Carica",
+          "image": "https://game-icons.net/icons/ffffff/000000/1x1/lorc/shield.png"
+        }
+      ],
+      "sections": {
+        "layout": {
+          "direction": "column",
+          "content": [
+            {
+              "section": "Battlefield",
+              "style": { "height": "42vh" }
+            },
+            {
+              "section": "Lands",
+              "style": { "height": "22vh" }
+            }
+          ]
+        },
+        "sectionsDict": {
+          "Battlefield": {
+            "displayedTitle": "Campo di Battaglia",
+            "isHidden": "no",
+            "height": "MEDIUM",
+            "alignment": "CENTER"
+          },
+          "Lands": {
+            "displayedTitle": "Terre & Mana",
+            "isHidden": "no",
+            "height": "SMALL",
+            "alignment": "LEFT"
+          },
+          "Hand": {
+            "autoPlayFromHand": {
+              "Creature": "Battlefield",
+              "Artifact": "Battlefield",
+              "Enchantment": "Battlefield",
+              "Planeswalker": "Battlefield",
+              "Battle": "Battlefield",
+              "Land": "Lands",
+              "Instant": "Stack",
+              "Sorcery": "Stack"
+            }
+          },
+          "Stack": {
+            "autoPlayFromStack": {
+              "Instant": "Discard",
+              "Sorcery": "Discard",
+              "Creature": "Battlefield",
+              "Artifact": "Battlefield",
+              "Enchantment": "Battlefield",
+              "Planeswalker": "Battlefield",
+              "Battle": "Battlefield"
+            }
+          }
+        }
+      }
+    },
+    "Commander": {
+      "mulligan": {
+        "startingHandSize": 7
+      },
+      "newTurn": {
+        "drawOnStart": false,
+        "drawPerTurn": 1
+      },
+      "countersStartingValues": [40, 0],
+      "draggableTokens": [
+        {
+          "id": "plus1",
+          "name": "+1/+1",
+          "image": "https://game-icons.net/icons/ffffff/000000/1x1/delapouite/plus.png"
+        },
+        {
+          "id": "minus1",
+          "name": "-1/-1",
+          "image": "https://game-icons.net/icons/ffffff/000000/1x1/delapouite/minus.png"
+        },
+        {
+          "id": "loyalty",
+          "name": "Fedeltà / Carica",
+          "image": "https://game-icons.net/icons/ffffff/000000/1x1/lorc/shield.png"
+        }
+      ],
+      "sections": {
+        "layout": {
+          "direction": "column",
+          "content": [
+            {
+              "section": "Battlefield",
+              "style": { "height": "40vh" }
+            },
+            {
+              "direction": "row",
+              "content": [
+                {
+                  "section": "Lands",
+                  "style": { "width": "82%" }
+                },
+                {
+                  "section": "CommandZone",
+                  "style": { "width": "18%" }
+                }
+              ]
+            }
+          ]
+        },
+        "sectionsDict": {
+          "Battlefield": {
+            "displayedTitle": "Campo di Battaglia",
+            "isHidden": "no",
+            "height": "MEDIUM",
+            "alignment": "CENTER"
+          },
+          "Lands": {
+            "displayedTitle": "Terre & Mana",
+            "isHidden": "no",
+            "height": "SMALL",
+            "alignment": "LEFT"
+          },
+          "CommandZone": {
+            "displayedTitle": "Zona Comando",
+            "isHidden": "no",
+            "height": "SMALL",
+            "alignment": "CENTER"
+          },
+          "Hand": {
+            "autoPlayFromHand": {
+              "Creature": "Battlefield",
+              "Artifact": "Battlefield",
+              "Enchantment": "Battlefield",
+              "Planeswalker": "Battlefield",
+              "Battle": "Battlefield",
+              "Land": "Lands",
+              "Instant": "Stack",
+              "Sorcery": "Stack"
+            }
+          },
+          "Stack": {
+            "autoPlayFromStack": {
+              "Instant": "Discard",
+              "Sorcery": "Discard",
+              "Creature": "Battlefield",
+              "Artifact": "Battlefield",
+              "Enchantment": "Battlefield",
+              "Planeswalker": "Battlefield",
+              "Battle": "Battlefield"
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaultRessources": {
+    "backgrounds": [
+      "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=1920"
+    ]
+  },
+  "cards": {
+    "dataUrl": "https://charisard48-commits.github.io/cubo/cards.json",
+    "cardBack": "https://upload.wikimedia.org/wikipedia/en/a/aa/Magic_the_gathering-card_back.jpg",
+    "cardBackColor": "#1b1410"
+  }
+}
