@@ -3579,6 +3579,21 @@
     "cost": 0,
     "isToken": false
   },
+  "instant_grizzly_s_sloth": {
+    "id": "instant_grizzly_s_sloth",
+    "face": {
+      "front": {
+        "name": "Grizzly's Sloth",
+        "type": "Instant",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Instant/Grizzly%27s%20Sloth.jpeg"
+      }
+    },
+    "name": "Grizzly's Sloth",
+    "type": "Instant",
+    "cost": 0,
+    "isToken": false
+  },
   "instant_inertial_drift": {
     "id": "instant_inertial_drift",
     "face": {
@@ -3635,6 +3650,21 @@
       }
     },
     "name": "Last Moment of Glory",
+    "type": "Instant",
+    "cost": 0,
+    "isToken": false
+  },
+  "instant_lo_siento_wilson": {
+    "id": "instant_lo_siento_wilson",
+    "face": {
+      "front": {
+        "name": "Lo siento Wilson",
+        "type": "Instant",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Instant/Lo%20siento%20Wilson.jpeg"
+      }
+    },
+    "name": "Lo siento Wilson",
     "type": "Instant",
     "cost": 0,
     "isToken": false
@@ -3759,6 +3789,21 @@
     "cost": 0,
     "isToken": false
   },
+  "instant_serpent_s_envy": {
+    "id": "instant_serpent_s_envy",
+    "face": {
+      "front": {
+        "name": "Serpent's Envy",
+        "type": "Instant",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Instant/Serpent%27s%20Envy.jpeg"
+      }
+    },
+    "name": "Serpent's Envy",
+    "type": "Instant",
+    "cost": 0,
+    "isToken": false
+  },
   "instant_sharp_dart": {
     "id": "instant_sharp_dart",
     "face": {
@@ -3860,6 +3905,21 @@
       }
     },
     "name": "Unatural Confidence",
+    "type": "Instant",
+    "cost": 0,
+    "isToken": false
+  },
+  "instant_what_s_your_genda": {
+    "id": "instant_what_s_your_genda",
+    "face": {
+      "front": {
+        "name": "What's your Genda",
+        "type": "Instant",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Instant/What%27s%20your%20Genda.jpeg"
+      }
+    },
+    "name": "What's your Genda",
     "type": "Instant",
     "cost": 0,
     "isToken": false
@@ -4509,6 +4569,21 @@
     "cost": 0,
     "isToken": false
   },
+  "sorcery_dragon_s_wrath": {
+    "id": "sorcery_dragon_s_wrath",
+    "face": {
+      "front": {
+        "name": "Dragon's Wrath",
+        "type": "Sorcery",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Sorcery/Dragon%27s%20Wrath.jpeg"
+      }
+    },
+    "name": "Dragon's Wrath",
+    "type": "Sorcery",
+    "cost": 0,
+    "isToken": false
+  },
   "sorcery_fight_or_flight": {
     "id": "sorcery_fight_or_flight",
     "face": {
@@ -4520,6 +4595,36 @@
       }
     },
     "name": "Fight or Flight",
+    "type": "Sorcery",
+    "cost": 0,
+    "isToken": false
+  },
+  "sorcery_fox_s_greed": {
+    "id": "sorcery_fox_s_greed",
+    "face": {
+      "front": {
+        "name": "Fox's Greed",
+        "type": "Sorcery",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Sorcery/Fox%27s%20Greed.jpeg"
+      }
+    },
+    "name": "Fox's Greed",
+    "type": "Sorcery",
+    "cost": 0,
+    "isToken": false
+  },
+  "sorcery_goat_s_lust": {
+    "id": "sorcery_goat_s_lust",
+    "face": {
+      "front": {
+        "name": "Goat's Lust",
+        "type": "Sorcery",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Sorcery/Goat%27s%20Lust.jpeg"
+      }
+    },
+    "name": "Goat's Lust",
     "type": "Sorcery",
     "cost": 0,
     "isToken": false
@@ -5064,6 +5169,39 @@
     "cost": 0,
     "isToken": false
   },
+  "sorcery_yamatos_awakening": {
+    "id": "sorcery_yamatos_awakening",
+    "face": {
+      "front": {
+        "name": "Yamatos Awakening",
+        "type": "Sorcery",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Sorcery/yamatos-awakening.png"
+      }
+    },
+    "name": "Yamatos Awakening",
+    "type": "Sorcery",
+    "cost": 0,
+    "isToken": false
+  },
+  "land_abzan_s_biome": {
+    "id": "land_abzan_s_biome",
+    "face": {
+      "front": {
+        "name": "Abzan's Biome",
+        "type": "Land",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Terre/Abzan%27s%20Biome.jpeg",
+        "_mana": [
+          ":{Any}"
+        ]
+      }
+    },
+    "name": "Abzan's Biome",
+    "type": "Land",
+    "cost": 0,
+    "isToken": false
+  },
   "land_azorius_border": {
     "id": "land_azorius_border",
     "face": {
@@ -5078,6 +5216,24 @@
       }
     },
     "name": "Azorius Border",
+    "type": "Land",
+    "cost": 0,
+    "isToken": false
+  },
+  "land_bant_s_biome": {
+    "id": "land_bant_s_biome",
+    "face": {
+      "front": {
+        "name": "Bant's Biome",
+        "type": "Land",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Terre/Bant%27s%20Biome.jpeg",
+        "_mana": [
+          ":{Any}"
+        ]
+      }
+    },
+    "name": "Bant's Biome",
     "type": "Land",
     "cost": 0,
     "isToken": false
