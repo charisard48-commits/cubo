@@ -1709,6 +1709,21 @@
     "cost": 0,
     "isToken": false
   },
+  "creature_kitasan_black_everyone_s_favorite": {
+    "id": "creature_kitasan_black_everyone_s_favorite",
+    "face": {
+      "front": {
+        "name": "Kitasan Black, Everyone's Favorite",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/Kitasan%20Black%2C%20Everyone%27s%20Favorite.jpeg"
+      }
+    },
+    "name": "Kitasan Black, Everyone's Favorite",
+    "type": "Creature",
+    "cost": 0,
+    "isToken": false
+  },
   "creature_kotaro_bokuto": {
     "id": "creature_kotaro_bokuto",
     "face": {
@@ -2239,6 +2254,21 @@
     "cost": 0,
     "isToken": false
   },
+  "creature_talon_blade_s_shadow": {
+    "id": "creature_talon_blade_s_shadow",
+    "face": {
+      "front": {
+        "name": "Talon, Blade's Shadow",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/Talon%2C%20Blade%27s%20Shadow.jpeg"
+      }
+    },
+    "name": "Talon, Blade's Shadow",
+    "type": "Creature",
+    "cost": 0,
+    "isToken": false
+  },
   "creature_teemo_swift_scout": {
     "id": "creature_teemo_swift_scout",
     "face": {
@@ -2430,6 +2460,21 @@
       }
     },
     "name": "Yasuo, Unforgiven",
+    "type": "Creature",
+    "cost": 0,
+    "isToken": false
+  },
+  "creature_yi_solarians_hope": {
+    "id": "creature_yi_solarians_hope",
+    "face": {
+      "front": {
+        "name": "Yi, Solarians' Hope",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/Yi%2C%20Solarians%27%20Hope.jpeg"
+      }
+    },
+    "name": "Yi, Solarians' Hope",
     "type": "Creature",
     "cost": 0,
     "isToken": false
@@ -2690,6 +2735,21 @@
       }
     },
     "name": "Carmelita Skarrsinger",
+    "type": "Creature",
+    "cost": 0,
+    "isToken": false
+  },
+  "creature_clownpierce_king_of_the_nether": {
+    "id": "creature_clownpierce_king_of_the_nether",
+    "face": {
+      "front": {
+        "name": "Clownpierce King Of The Nether",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/clownpierce-king-of-the-nether.png"
+      }
+    },
+    "name": "Clownpierce King Of The Nether",
     "type": "Creature",
     "cost": 0,
     "isToken": false
@@ -3020,6 +3080,21 @@
       }
     },
     "name": "Monsoon Cyborg Ninja",
+    "type": "Creature",
+    "cost": 0,
+    "isToken": false
+  },
+  "creature_nero_knight_of_order_of_the_sword": {
+    "id": "creature_nero_knight_of_order_of_the_sword",
+    "face": {
+      "front": {
+        "name": "Nero Knight Of Order Of The Sword",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/nero-knight-of-order-of-the-sword.png"
+      }
+    },
+    "name": "Nero Knight Of Order Of The Sword",
     "type": "Creature",
     "cost": 0,
     "isToken": false
