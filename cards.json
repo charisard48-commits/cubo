@@ -5256,6 +5256,42 @@
     "cost": 0,
     "isToken": false
   },
+  "land_bowser_s_castle": {
+    "id": "land_bowser_s_castle",
+    "face": {
+      "front": {
+        "name": "Bowser's Castle",
+        "type": "Land",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Terre/Bowser%27s%20Castle.jpeg",
+        "_mana": [
+          ":{Any}"
+        ]
+      }
+    },
+    "name": "Bowser's Castle",
+    "type": "Land",
+    "cost": 0,
+    "isToken": false
+  },
+  "land_dk_s_snowboard_cross": {
+    "id": "land_dk_s_snowboard_cross",
+    "face": {
+      "front": {
+        "name": "DK's Snowboard Cross",
+        "type": "Land",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Terre/DK%27s%20Snowboard%20Cross.jpeg",
+        "_mana": [
+          ":{Any}"
+        ]
+      }
+    },
+    "name": "DK's Snowboard Cross",
+    "type": "Land",
+    "cost": 0,
+    "isToken": false
+  },
   "land_ds_desert_hills": {
     "id": "land_ds_desert_hills",
     "face": {
@@ -5346,6 +5382,24 @@
     "cost": 0,
     "isToken": false
   },
+  "land_esper_s_biome": {
+    "id": "land_esper_s_biome",
+    "face": {
+      "front": {
+        "name": "Esper's Biome",
+        "type": "Land",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Terre/Esper%27s%20Biome.jpeg",
+        "_mana": [
+          ":{Any}"
+        ]
+      }
+    },
+    "name": "Esper's Biome",
+    "type": "Land",
+    "cost": 0,
+    "isToken": false
+  },
   "land_golgari_border": {
     "id": "land_golgari_border",
     "face": {
@@ -5360,6 +5414,42 @@
       }
     },
     "name": "Golgari Border",
+    "type": "Land",
+    "cost": 0,
+    "isToken": false
+  },
+  "land_grand_prix": {
+    "id": "land_grand_prix",
+    "face": {
+      "front": {
+        "name": "Grand Prix",
+        "type": "Land",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Terre/Grand%20Prix.jpg",
+        "_mana": [
+          ":{Any}"
+        ]
+      }
+    },
+    "name": "Grand Prix",
+    "type": "Land",
+    "cost": 0,
+    "isToken": false
+  },
+  "land_grixis_s_biome": {
+    "id": "land_grixis_s_biome",
+    "face": {
+      "front": {
+        "name": "Grixis's Biome",
+        "type": "Land",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Terre/Grixis%27s%20Biome.jpeg",
+        "_mana": [
+          ":{Any}"
+        ]
+      }
+    },
+    "name": "Grixis's Biome",
     "type": "Land",
     "cost": 0,
     "isToken": false
@@ -5454,6 +5544,42 @@
     "cost": 0,
     "isToken": false
   },
+  "land_jeskai_s_biome": {
+    "id": "land_jeskai_s_biome",
+    "face": {
+      "front": {
+        "name": "Jeskai's Biome",
+        "type": "Land",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Terre/Jeskai%27s%20Biome.jpeg",
+        "_mana": [
+          ":{Any}"
+        ]
+      }
+    },
+    "name": "Jeskai's Biome",
+    "type": "Land",
+    "cost": 0,
+    "isToken": false
+  },
+  "land_jund_s_biome": {
+    "id": "land_jund_s_biome",
+    "face": {
+      "front": {
+        "name": "Jund's Biome",
+        "type": "Land",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Terre/Jund%27s%20Biome.jpeg",
+        "_mana": [
+          ":{Any}"
+        ]
+      }
+    },
+    "name": "Jund's Biome",
+    "type": "Land",
+    "cost": 0,
+    "isToken": false
+  },
   "land_maple_treeway": {
     "id": "land_maple_treeway",
     "face": {
@@ -5468,6 +5594,24 @@
       }
     },
     "name": "Maple Treeway",
+    "type": "Land",
+    "cost": 0,
+    "isToken": false
+  },
+  "land_mardu_s_biome": {
+    "id": "land_mardu_s_biome",
+    "face": {
+      "front": {
+        "name": "Mardu's Biome",
+        "type": "Land",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Terre/Mardu%27s%20Biome.jpeg",
+        "_mana": [
+          ":{Any}"
+        ]
+      }
+    },
+    "name": "Mardu's Biome",
     "type": "Land",
     "cost": 0,
     "isToken": false
@@ -5540,6 +5684,24 @@
       }
     },
     "name": "Mushroom Gorge",
+    "type": "Land",
+    "cost": 0,
+    "isToken": false
+  },
+  "land_naya_s_biome": {
+    "id": "land_naya_s_biome",
+    "face": {
+      "front": {
+        "name": "Naya's Biome",
+        "type": "Land",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Terre/Naya%27s%20Biome.jpeg",
+        "_mana": [
+          ":{Any}"
+        ]
+      }
+    },
+    "name": "Naya's Biome",
     "type": "Land",
     "cost": 0,
     "isToken": false
@@ -5706,6 +5868,24 @@
     "cost": 0,
     "isToken": false
   },
+  "land_sultai_s_biome": {
+    "id": "land_sultai_s_biome",
+    "face": {
+      "front": {
+        "name": "Sultai's Biome",
+        "type": "Land",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Terre/Sultai%27s%20Biome.jpeg",
+        "_mana": [
+          ":{Any}"
+        ]
+      }
+    },
+    "name": "Sultai's Biome",
+    "type": "Land",
+    "cost": 0,
+    "isToken": false
+  },
   "land_supermercati_tosano": {
     "id": "land_supermercati_tosano",
     "face": {
@@ -5720,6 +5900,24 @@
       }
     },
     "name": "Supermercati Tosano",
+    "type": "Land",
+    "cost": 0,
+    "isToken": false
+  },
+  "land_temur_s_biome": {
+    "id": "land_temur_s_biome",
+    "face": {
+      "front": {
+        "name": "Temur's Biome",
+        "type": "Land",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Terre/Temur%27s%20Biome.jpeg",
+        "_mana": [
+          ":{Any}"
+        ]
+      }
+    },
+    "name": "Temur's Biome",
     "type": "Land",
     "cost": 0,
     "isToken": false
@@ -5756,6 +5954,24 @@
       }
     },
     "name": "Tracen Academy",
+    "type": "Land",
+    "cost": 0,
+    "isToken": false
+  },
+  "land_wario_s_gold_mine": {
+    "id": "land_wario_s_gold_mine",
+    "face": {
+      "front": {
+        "name": "Wario's Gold Mine",
+        "type": "Land",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Terre/Wario%27s%20Gold%20Mine.jpeg",
+        "_mana": [
+          ":{Any}"
+        ]
+      }
+    },
+    "name": "Wario's Gold Mine",
     "type": "Land",
     "cost": 0,
     "isToken": false
