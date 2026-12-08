@@ -10,6 +10,7 @@ DRIVE_FOLDER_ID = "1KvjTh9zDTbsNcmuZndbv0PBQsMRkLM3H"
 API_KEY = os.environ["GDRIVE_API_KEY"]
 ROOT_DIR = os.path.dirname(os.path.abspath(__file__))
 MANIFEST_PATH = os.path.join(ROOT_DIR, ".drive_manifest.json")
+MAX_DOWNLOADS_PER_RUN = 120
 
 ALLOWED_ROOT_FOLDERS = {
     "creature",
@@ -78,26 +79,27 @@ def download_file(file_id: str, dest_path: str) -> str:
     os.makedirs(os.path.dirname(dest_path), exist_ok=True)
     url = f"https://www.googleapis.com/drive/v3/files/{file_id}?alt=media&key={API_KEY}"
 
-    for attempt in range(5):
+    for attempt in range(3):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
             with urllib.request.urlopen(req, timeout=30) as resp, open(dest_path, "wb") as out:
                 shutil.copyfileobj(resp, out)
-            time.sleep(0.35)
+            time.sleep(0.4)
             return "ok"
         except urllib.error.HTTPError as e:
             err_body = e.read().decode("utf-8", errors="ignore")
             if e.code == 403 and any(k in err_body for k in ("cannotDownloadFile", "fileNotDownloadable")):
-                print(f"[SALTATO - Download bloccato dal proprietario] {os.path.basename(dest_path)}")
+                print(f"[SALTATO - Protetto] {os.path.basename(dest_path)}")
                 return "skip"
-            if e.code in (403, 429, 500, 502, 503, 504) and attempt < 4:
-                wait = 5 * (2 ** attempt)
-                print(f"[ATTESA {wait}s] HTTP {e.code} su {os.path.basename(dest_path)}: {err_body[:160]}")
-                time.sleep(wait)
+            if e.code == 403 and "<html" in err_body.lower():
+                print(f"[PAUSA BLOCCO GOOGLE] Raggiunto limite IP su {os.path.basename(dest_path)}. Salvo i progressi finora.")
+                return "rate_limit"
+            if e.code in (429, 500, 502, 503, 504) and attempt < 2:
+                time.sleep(5 * (attempt + 1))
             else:
-                print(f"[ERRORE] HTTP {e.code} su {os.path.basename(dest_path)}: {err_body[:250]}")
-                raise
-    return "fail"
+                print(f"[SALTATO - HTTP {e.code}] {os.path.basename(dest_path)}")
+                return "skip"
+    return "skip"
 
 def main():
     old_manifest = {}
@@ -112,21 +114,36 @@ def main():
     downloaded = 0
     deleted = 0
     skipped = 0
+    has_more = False
+
+    to_download = [
+        (rel_path, info)
+        for rel_path, info in sorted(remote_files.items())
+        if not os.path.exists(os.path.join(ROOT_DIR, *rel_path.split("/")))
+        or old_manifest.get(rel_path) != info["md5"]
+    ]
 
     try:
-        # 1. Scarica file nuovi o modificati
-        for rel_path, info in sorted(remote_files.items()):
-            local_path = os.path.join(ROOT_DIR, *rel_path.split("/"))
-            if not os.path.exists(local_path) or old_manifest.get(rel_path) != info["md5"]:
-                print(f"[SCARICO] {rel_path}")
-                status = download_file(info["id"], local_path)
-                if status == "ok":
-                    new_manifest[rel_path] = info["md5"]
-                    downloaded += 1
-                elif status == "skip":
-                    skipped += 1
+        for idx, (rel_path, info) in enumerate(to_download):
+            if downloaded >= MAX_DOWNLOADS_PER_RUN:
+                print(f"[BLOCCO COMPLETATO] Scaricate {downloaded} carte. Rimangono {len(to_download) - idx} carte per il prossimo passaggio.")
+                has_more = True
+                break
 
-        # 2. Rimuove file eliminati da Google Drive
+            local_path = os.path.join(ROOT_DIR, *rel_path.split("/"))
+            print(f"[SCARICO] {rel_path}")
+            status = download_file(info["id"], local_path)
+
+            if status == "ok":
+                new_manifest[rel_path] = info["md5"]
+                downloaded += 1
+            elif status == "skip":
+                skipped += 1
+            elif status == "rate_limit":
+                has_more = True
+                break
+
+        # Rimuove eventuali file cancellati da Drive
         for folder_name in os.listdir(ROOT_DIR):
             full_folder = os.path.join(ROOT_DIR, folder_name)
             if not os.path.isdir(full_folder) or folder_name.lower() not in ALLOWED_ROOT_FOLDERS:
@@ -148,7 +165,13 @@ def main():
         with open(MANIFEST_PATH, "w", encoding="utf-8") as f:
             json.dump(dict(sorted(new_manifest.items())), f, indent=2, ensure_ascii=False)
 
-    print(f"Sincronizzazione completata: {downloaded} scaricati, {deleted} eliminati, {skipped} saltati.")
+    github_output = os.environ.get("GITHUB_OUTPUT")
+    if github_output:
+        continue_next = "true" if (has_more and downloaded > 0) else "false"
+        with open(github_output, "a", encoding="utf-8") as gh_out:
+            gh_out.write(f"has_more={continue_next}\n")
+
+    print(f"Riepilogo sessione: {downloaded} scaricati, {deleted} eliminati, {skipped} saltati.")
 
 if __name__ == "__main__":
     main()
