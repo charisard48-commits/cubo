@@ -1,8 +1,10 @@
 import os
 import json
+import time
 import shutil
 import urllib.parse
 import urllib.request
+import urllib.error
 
 DRIVE_FOLDER_ID = "1KvjTh9zDTbsNcmuZndbv0PBQsMRkLM3H"
 API_KEY = os.environ["GDRIVE_API_KEY"]
@@ -41,8 +43,8 @@ def drive_list_children(folder_id: str) -> list:
             params["pageToken"] = page_token
 
         url = "https://www.googleapis.com/drive/v3/files?" + urllib.parse.urlencode(params)
-        req = urllib.request.Request(url)
-        with urllib.request.urlopen(req) as resp:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=30) as resp:
             data = json.loads(resp.read().decode("utf-8"))
 
         items.extend(data.get("files", []))
@@ -72,12 +74,30 @@ def scan_drive_folder(folder_id: str, rel_prefix: str, remote_files: dict, is_ro
                     "md5": item.get("md5Checksum", "")
                 }
 
-def download_file(file_id: str, dest_path: str):
+def download_file(file_id: str, dest_path: str) -> str:
     os.makedirs(os.path.dirname(dest_path), exist_ok=True)
     url = f"https://www.googleapis.com/drive/v3/files/{file_id}?alt=media&key={API_KEY}"
-    req = urllib.request.Request(url)
-    with urllib.request.urlopen(req) as resp, open(dest_path, "wb") as out:
-        shutil.copyfileobj(resp, out)
+
+    for attempt in range(5):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=30) as resp, open(dest_path, "wb") as out:
+                shutil.copyfileobj(resp, out)
+            time.sleep(0.35)
+            return "ok"
+        except urllib.error.HTTPError as e:
+            err_body = e.read().decode("utf-8", errors="ignore")
+            if e.code == 403 and any(k in err_body for k in ("cannotDownloadFile", "fileNotDownloadable")):
+                print(f"[SALTATO - Download bloccato dal proprietario] {os.path.basename(dest_path)}")
+                return "skip"
+            if e.code in (403, 429, 500, 502, 503, 504) and attempt < 4:
+                wait = 5 * (2 ** attempt)
+                print(f"[ATTESA {wait}s] HTTP {e.code} su {os.path.basename(dest_path)}: {err_body[:160]}")
+                time.sleep(wait)
+            else:
+                print(f"[ERRORE] HTTP {e.code} su {os.path.basename(dest_path)}: {err_body[:250]}")
+                raise
+    return "fail"
 
 def main():
     old_manifest = {}
@@ -88,41 +108,47 @@ def main():
     remote_files = {}
     scan_drive_folder(DRIVE_FOLDER_ID, "", remote_files, is_root=True)
 
+    new_manifest = dict(old_manifest)
     downloaded = 0
     deleted = 0
+    skipped = 0
 
-    # 1. Scarica file nuovi o modificati (confronto tramite md5Checksum)
-    for rel_path, info in sorted(remote_files.items()):
-        local_path = os.path.join(ROOT_DIR, *rel_path.split("/"))
-        if not os.path.exists(local_path) or old_manifest.get(rel_path) != info["md5"]:
-            print(f"[SCARICO] {rel_path}")
-            download_file(info["id"], local_path)
-            downloaded += 1
+    try:
+        # 1. Scarica file nuovi o modificati
+        for rel_path, info in sorted(remote_files.items()):
+            local_path = os.path.join(ROOT_DIR, *rel_path.split("/"))
+            if not os.path.exists(local_path) or old_manifest.get(rel_path) != info["md5"]:
+                print(f"[SCARICO] {rel_path}")
+                status = download_file(info["id"], local_path)
+                if status == "ok":
+                    new_manifest[rel_path] = info["md5"]
+                    downloaded += 1
+                elif status == "skip":
+                    skipped += 1
 
-    # 2. Rimuove file eliminati da Google Drive
-    for folder_name in os.listdir(ROOT_DIR):
-        full_folder = os.path.join(ROOT_DIR, folder_name)
-        if not os.path.isdir(full_folder) or folder_name.lower() not in ALLOWED_ROOT_FOLDERS:
-            continue
+        # 2. Rimuove file eliminati da Google Drive
+        for folder_name in os.listdir(ROOT_DIR):
+            full_folder = os.path.join(ROOT_DIR, folder_name)
+            if not os.path.isdir(full_folder) or folder_name.lower() not in ALLOWED_ROOT_FOLDERS:
+                continue
 
-        for dirpath, _, filenames in os.walk(full_folder, topdown=False):
-            for fname in filenames:
-                full_file = os.path.join(dirpath, fname)
-                rel_path = os.path.relpath(full_file, ROOT_DIR).replace("\\", "/")
-                if rel_path not in remote_files:
-                    print(f"[ELIMINO] {rel_path}")
-                    os.remove(full_file)
-                    deleted += 1
+            for dirpath, _, filenames in os.walk(full_folder, topdown=False):
+                for fname in filenames:
+                    full_file = os.path.join(dirpath, fname)
+                    rel_path = os.path.relpath(full_file, ROOT_DIR).replace("\\", "/")
+                    if rel_path not in remote_files:
+                        print(f"[ELIMINO] {rel_path}")
+                        os.remove(full_file)
+                        new_manifest.pop(rel_path, None)
+                        deleted += 1
 
-            # Rimuove eventuali sottocartelle rimaste vuote
-            if dirpath != full_folder and not os.listdir(dirpath):
-                os.rmdir(dirpath)
+                if dirpath != full_folder and not os.listdir(dirpath):
+                    os.rmdir(dirpath)
+    finally:
+        with open(MANIFEST_PATH, "w", encoding="utf-8") as f:
+            json.dump(dict(sorted(new_manifest.items())), f, indent=2, ensure_ascii=False)
 
-    new_manifest = {rel: info["md5"] for rel, info in sorted(remote_files.items())}
-    with open(MANIFEST_PATH, "w", encoding="utf-8") as f:
-        json.dump(new_manifest, f, indent=2, ensure_ascii=False)
-
-    print(f"Sincronizzazione completata: {downloaded} scaricati/aggiornati, {deleted} eliminati.")
+    print(f"Sincronizzazione completata: {downloaded} scaricati, {deleted} eliminati, {skipped} saltati.")
 
 if __name__ == "__main__":
     main()
