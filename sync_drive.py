@@ -6,9 +6,20 @@ import urllib.parse
 import urllib.request
 import urllib.error
 
-DRIVE_FOLDER_ID = "1KvjTh9zDTbsNcmuZndbv0PBQsMRkLM3H"
-API_KEY = os.environ["GDRIVE_API_KEY"]
 ROOT_DIR = os.path.dirname(os.path.abspath(__file__))
+
+# Carica eventuali variabili da un file .env locale (ignorato da Git)
+env_path = os.path.join(ROOT_DIR, ".env")
+if os.path.exists(env_path):
+    with open(env_path, encoding="utf-8") as f:
+        for line in f:
+            line = line.strip()
+            if line and not line.startswith("#") and "=" in line:
+                k, v = line.split("=", 1)
+                os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
+
+DRIVE_FOLDER_ID = os.environ["DRIVE_FOLDER_ID"]
+API_KEY = os.environ["GDRIVE_API_KEY"]
 MANIFEST_PATH = os.path.join(ROOT_DIR, ".drive_manifest.json")
 MAX_DOWNLOADS_PER_RUN = 120
 
