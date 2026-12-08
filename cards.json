@@ -209,6 +209,21 @@
     "cost": 0,
     "isToken": false
   },
+  "artifact_monsuno": {
+    "id": "artifact_monsuno",
+    "face": {
+      "front": {
+        "name": "Monsuno",
+        "type": "Artifact",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Artefatti/Monsuno%20%282%29.png"
+      }
+    },
+    "name": "Monsuno",
+    "type": "Artifact",
+    "cost": 0,
+    "isToken": false
+  },
   "artifact_ocarina_of_time": {
     "id": "artifact_ocarina_of_time",
     "face": {
@@ -505,21 +520,6 @@
       }
     },
     "name": "Master Sword",
-    "type": "Artifact",
-    "cost": 0,
-    "isToken": false
-  },
-  "artifact_monsuno": {
-    "id": "artifact_monsuno",
-    "face": {
-      "front": {
-        "name": "monsuno",
-        "type": "Artifact",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Artefatti/monsuno.png"
-      }
-    },
-    "name": "monsuno",
     "type": "Artifact",
     "cost": 0,
     "isToken": false
@@ -848,13 +848,13 @@
     "id": "creature_anastasya_cryo_archon",
     "face": {
       "front": {
-        "name": "Anastasya_Cryo_Archon",
+        "name": "Anastasya, Cryo Archon",
         "type": "Creature",
         "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/Anastasya_Cryo_Archon.png"
+        "image": "https://charisard48-commits.github.io/cubo/Creature/Anastasya%2C%20Cryo%20Archon%20%281%29.png"
       }
     },
-    "name": "Anastasya_Cryo_Archon",
+    "name": "Anastasya, Cryo Archon",
     "type": "Creature",
     "cost": 0,
     "isToken": false
@@ -911,7 +911,7 @@
         "name": "Badang, Protector of the Ocean",
         "type": "Creature",
         "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/Badang%2C%20Protector%20of%20the%20Ocean%20%282%29.png"
+        "image": "https://charisard48-commits.github.io/cubo/Creature/Badang%2C%20Protector%20of%20the%20Ocean%20%283%29.png"
       }
     },
     "name": "Badang, Protector of the Ocean",
@@ -1606,7 +1606,7 @@
         "name": "Jungle Pocket, Kiseki's Redemption",
         "type": "Creature",
         "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/Jungle%20Pocket%2C%20Kiseki_s%20Redemption.jpeg"
+        "image": "https://charisard48-commits.github.io/cubo/Creature/Jungle%20Pocket%2C%20Kiseki%27s%20Redemption.jpeg"
       }
     },
     "name": "Jungle Pocket, Kiseki's Redemption",
@@ -1633,13 +1633,13 @@
     "id": "creature_kai_sa_daughter_of_the_void",
     "face": {
       "front": {
-        "name": "Kai_sa, Daughter of the Void",
+        "name": "Kai'sa, Daughter of the Void",
         "type": "Creature",
         "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/Kai_sa%2C%20Daughter%20of%20the%20Void.jpeg"
+        "image": "https://charisard48-commits.github.io/cubo/Creature/Kai%27sa%2C%20Daughter%20of%20the%20Void.jpeg"
       }
     },
-    "name": "Kai_sa, Daughter of the Void",
+    "name": "Kai'sa, Daughter of the Void",
     "type": "Creature",
     "cost": 0,
     "isToken": false
@@ -1705,21 +1705,6 @@
       }
     },
     "name": "King Julien",
-    "type": "Creature",
-    "cost": 0,
-    "isToken": false
-  },
-  "creature_kitasan_black_everyone_s_favorite": {
-    "id": "creature_kitasan_black_everyone_s_favorite",
-    "face": {
-      "front": {
-        "name": "Kitasan Black, Everyone's Favorite",
-        "type": "Creature",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/Kitasan%20Black%2C%20Everyone_s%20Favorite.jpeg"
-      }
-    },
-    "name": "Kitasan Black, Everyone's Favorite",
     "type": "Creature",
     "cost": 0,
     "isToken": false
@@ -1864,21 +1849,6 @@
     "cost": 0,
     "isToken": false
   },
-  "creature_mantis_lord_sister_of_battle": {
-    "id": "creature_mantis_lord_sister_of_battle",
-    "face": {
-      "front": {
-        "name": "Mantis Lord, Sister of Battle",
-        "type": "Creature",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/Mantis%20Lord%2C%20Sister%20of%20Battle.jpg"
-      }
-    },
-    "name": "Mantis Lord, Sister of Battle",
-    "type": "Creature",
-    "cost": 0,
-    "isToken": false
-  },
   "creature_matikanetannhauser_a_k_a_mambo": {
     "id": "creature_matikanetannhauser_a_k_a_mambo",
     "face": {
@@ -1980,21 +1950,6 @@
       }
     },
     "name": "Nicola",
-    "type": "Creature",
-    "cost": 0,
-    "isToken": false
-  },
-  "creature_nishino_flower": {
-    "id": "creature_nishino_flower",
-    "face": {
-      "front": {
-        "name": "Nishino-Flower",
-        "type": "Creature",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/Nishino-Flower.jpg"
-      }
-    },
-    "name": "Nishino-Flower",
     "type": "Creature",
     "cost": 0,
     "isToken": false
@@ -2219,21 +2174,6 @@
     "cost": 0,
     "isToken": false
   },
-  "creature_snake_big_boss": {
-    "id": "creature_snake_big_boss",
-    "face": {
-      "front": {
-        "name": "Snake, Big Boss",
-        "type": "Creature",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/Snake%2C%20Big%20Boss.jpg"
-      }
-    },
-    "name": "Snake, Big Boss",
-    "type": "Creature",
-    "cost": 0,
-    "isToken": false
-  },
   "creature_soul_master": {
     "id": "creature_soul_master",
     "face": {
@@ -2295,21 +2235,6 @@
       }
     },
     "name": "T.M. Opera O",
-    "type": "Creature",
-    "cost": 0,
-    "isToken": false
-  },
-  "creature_talon_blade_s_shadow": {
-    "id": "creature_talon_blade_s_shadow",
-    "face": {
-      "front": {
-        "name": "Talon, Blade's Shadow",
-        "type": "Creature",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/Talon%2C%20Blade_s%20Shadow.jpeg"
-      }
-    },
-    "name": "Talon, Blade's Shadow",
     "type": "Creature",
     "cost": 0,
     "isToken": false
@@ -2505,21 +2430,6 @@
       }
     },
     "name": "Yasuo, Unforgiven",
-    "type": "Creature",
-    "cost": 0,
-    "isToken": false
-  },
-  "creature_yi_solarians_hope": {
-    "id": "creature_yi_solarians_hope",
-    "face": {
-      "front": {
-        "name": "Yi, Solarians_ Hope",
-        "type": "Creature",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/Yi%2C%20Solarians_%20Hope.jpeg"
-      }
-    },
-    "name": "Yi, Solarians_ Hope",
     "type": "Creature",
     "cost": 0,
     "isToken": false
@@ -3444,486 +3354,6 @@
     "cost": 0,
     "isToken": false
   },
-  "enchantment_all_right_then_keep_your_secrets": {
-    "id": "enchantment_all_right_then_keep_your_secrets",
-    "face": {
-      "front": {
-        "name": "All right, then. Keep your secrets",
-        "type": "Enchantment",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Enchantment/All%20right%2C%20then.%20Keep%20your%20secrets%20%282%29.png"
-      }
-    },
-    "name": "All right, then. Keep your secrets",
-    "type": "Enchantment",
-    "cost": 0,
-    "isToken": false
-  },
-  "enchantment_background_character": {
-    "id": "enchantment_background_character",
-    "face": {
-      "front": {
-        "name": "Background Character",
-        "type": "Enchantment",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Enchantment/Background%20Character.jpg"
-      }
-    },
-    "name": "Background Character",
-    "type": "Enchantment",
-    "cost": 0,
-    "isToken": false
-  },
-  "enchantment_bird_flu": {
-    "id": "enchantment_bird_flu",
-    "face": {
-      "front": {
-        "name": "Bird flu_",
-        "type": "Enchantment",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Enchantment/Bird%20flu_.png"
-      }
-    },
-    "name": "Bird flu_",
-    "type": "Enchantment",
-    "cost": 0,
-    "isToken": false
-  },
-  "enchantment_black_mage_s_robe": {
-    "id": "enchantment_black_mage_s_robe",
-    "face": {
-      "front": {
-        "name": "Black Mage's Robe",
-        "type": "Enchantment",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Enchantment/Black%20Mage_s%20Robe.jpeg"
-      }
-    },
-    "name": "Black Mage's Robe",
-    "type": "Enchantment",
-    "cost": 0,
-    "isToken": false
-  },
-  "enchantment_blue_mage_s_robe": {
-    "id": "enchantment_blue_mage_s_robe",
-    "face": {
-      "front": {
-        "name": "Blue Mage's Robe",
-        "type": "Enchantment",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Enchantment/Blue%20Mage_s%20Robe.jpeg"
-      }
-    },
-    "name": "Blue Mage's Robe",
-    "type": "Enchantment",
-    "cost": 0,
-    "isToken": false
-  },
-  "enchantment_boar_s_gluttony": {
-    "id": "enchantment_boar_s_gluttony",
-    "face": {
-      "front": {
-        "name": "Boar's Gluttony",
-        "type": "Enchantment",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Enchantment/Boar_s%20Gluttony.jpeg"
-      }
-    },
-    "name": "Boar's Gluttony",
-    "type": "Enchantment",
-    "cost": 0,
-    "isToken": false
-  },
-  "enchantment_coconut_family": {
-    "id": "enchantment_coconut_family",
-    "face": {
-      "front": {
-        "name": "Coconut Family",
-        "type": "Enchantment",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Enchantment/Coconut%20Family.jpeg"
-      }
-    },
-    "name": "Coconut Family",
-    "type": "Enchantment",
-    "cost": 0,
-    "isToken": false
-  },
-  "enchantment_everyone_joins_the_battle": {
-    "id": "enchantment_everyone_joins_the_battle",
-    "face": {
-      "front": {
-        "name": "Everyone Joins the Battle",
-        "type": "Enchantment",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Enchantment/Everyone%20Joins%20the%20Battle.jpeg"
-      }
-    },
-    "name": "Everyone Joins the Battle",
-    "type": "Enchantment",
-    "cost": 0,
-    "isToken": false
-  },
-  "enchantment_fight_for_the_triple_crown": {
-    "id": "enchantment_fight_for_the_triple_crown",
-    "face": {
-      "front": {
-        "name": "Fight for the Triple Crown",
-        "type": "Enchantment",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Enchantment/Fight%20for%20the%20Triple%20Crown.jpeg"
-      }
-    },
-    "name": "Fight for the Triple Crown",
-    "type": "Enchantment",
-    "cost": 0,
-    "isToken": false
-  },
-  "enchantment_fishe_au_chocolat": {
-    "id": "enchantment_fishe_au_chocolat",
-    "face": {
-      "front": {
-        "name": "Fishe au Chocolat",
-        "type": "Enchantment",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Enchantment/Fishe%20au%20Chocolat.png"
-      }
-    },
-    "name": "Fishe au Chocolat",
-    "type": "Enchantment",
-    "cost": 0,
-    "isToken": false
-  },
-  "enchantment_green_mage_s_robe": {
-    "id": "enchantment_green_mage_s_robe",
-    "face": {
-      "front": {
-        "name": "Green Mage's Robe",
-        "type": "Enchantment",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Enchantment/Green%20Mage_s%20Robe.jpeg"
-      }
-    },
-    "name": "Green Mage's Robe",
-    "type": "Enchantment",
-    "cost": 0,
-    "isToken": false
-  },
-  "enchantment_hog_rider_2_6": {
-    "id": "enchantment_hog_rider_2_6",
-    "face": {
-      "front": {
-        "name": "Hog Rider 2.6",
-        "type": "Enchantment",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Enchantment/Hog%20Rider%202.6.png"
-      }
-    },
-    "name": "Hog Rider 2.6",
-    "type": "Enchantment",
-    "cost": 0,
-    "isToken": false
-  },
-  "enchantment_i_need_the_right_conditions_where_is_the_soil": {
-    "id": "enchantment_i_need_the_right_conditions_where_is_the_soil",
-    "face": {
-      "front": {
-        "name": "I need the right conditions - Where is the soil",
-        "type": "Enchantment",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Enchantment/I%20need%20the%20right%20conditions%20-%20Where%20is%20the%20soil.png"
-      }
-    },
-    "name": "I need the right conditions - Where is the soil",
-    "type": "Enchantment",
-    "cost": 0,
-    "isToken": false
-  },
-  "enchantment_lion_s_pride": {
-    "id": "enchantment_lion_s_pride",
-    "face": {
-      "front": {
-        "name": "Lion's Pride",
-        "type": "Enchantment",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Enchantment/Lion_s%20Pride.jpeg"
-      }
-    },
-    "name": "Lion's Pride",
-    "type": "Enchantment",
-    "cost": 0,
-    "isToken": false
-  },
-  "enchantment_lotus_trap": {
-    "id": "enchantment_lotus_trap",
-    "face": {
-      "front": {
-        "name": "Lotus Trap",
-        "type": "Enchantment",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Enchantment/Lotus%20Trap.jpg"
-      }
-    },
-    "name": "Lotus Trap",
-    "type": "Enchantment",
-    "cost": 0,
-    "isToken": false
-  },
-  "enchantment_marchio_del_terrone": {
-    "id": "enchantment_marchio_del_terrone",
-    "face": {
-      "front": {
-        "name": "Marchio del Terrone",
-        "type": "Enchantment",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Enchantment/Marchio%20del%20Terrone%20%281%29.png"
-      }
-    },
-    "name": "Marchio del Terrone",
-    "type": "Enchantment",
-    "cost": 0,
-    "isToken": false
-  },
-  "enchantment_nebbia_in_valpadana": {
-    "id": "enchantment_nebbia_in_valpadana",
-    "face": {
-      "front": {
-        "name": "Nebbia in Valpadana",
-        "type": "Enchantment",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Enchantment/Nebbia%20in%20Valpadana.jpeg"
-      }
-    },
-    "name": "Nebbia in Valpadana",
-    "type": "Enchantment",
-    "cost": 0,
-    "isToken": false
-  },
-  "enchantment_progetto_senza_titolo": {
-    "id": "enchantment_progetto_senza_titolo",
-    "face": {
-      "front": {
-        "name": "Progetto senza titolo",
-        "type": "Enchantment",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Enchantment/Progetto%20senza%20titolo%20%281%29.png"
-      }
-    },
-    "name": "Progetto senza titolo",
-    "type": "Enchantment",
-    "cost": 0,
-    "isToken": false
-  },
-  "enchantment_red_mage_s_robe": {
-    "id": "enchantment_red_mage_s_robe",
-    "face": {
-      "front": {
-        "name": "Red Mage's Robe",
-        "type": "Enchantment",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Enchantment/Red%20Mage_s%20Robe.jpeg"
-      }
-    },
-    "name": "Red Mage's Robe",
-    "type": "Enchantment",
-    "cost": 0,
-    "isToken": false
-  },
-  "enchantment_the_purple_site": {
-    "id": "enchantment_the_purple_site",
-    "face": {
-      "front": {
-        "name": "The Purple Site",
-        "type": "Enchantment",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Enchantment/The%20Purple%20Site.jpg"
-      }
-    },
-    "name": "The Purple Site",
-    "type": "Enchantment",
-    "cost": 0,
-    "isToken": false
-  },
-  "enchantment_trick_room": {
-    "id": "enchantment_trick_room",
-    "face": {
-      "front": {
-        "name": "Trick Room",
-        "type": "Enchantment",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Enchantment/Trick%20Room.jpg"
-      }
-    },
-    "name": "Trick Room",
-    "type": "Enchantment",
-    "cost": 0,
-    "isToken": false
-  },
-  "enchantment_white_mage_s_robe": {
-    "id": "enchantment_white_mage_s_robe",
-    "face": {
-      "front": {
-        "name": "White Mage's Robe",
-        "type": "Enchantment",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Enchantment/White%20Mage_s%20Robe.jpeg"
-      }
-    },
-    "name": "White Mage's Robe",
-    "type": "Enchantment",
-    "cost": 0,
-    "isToken": false
-  },
-  "enchantment_white_sun": {
-    "id": "enchantment_white_sun",
-    "face": {
-      "front": {
-        "name": "White Sun",
-        "type": "Enchantment",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Enchantment/White%20Sun.jpeg"
-      }
-    },
-    "name": "White Sun",
-    "type": "Enchantment",
-    "cost": 0,
-    "isToken": false
-  },
-  "enchantment_a_last_confrontation": {
-    "id": "enchantment_a_last_confrontation",
-    "face": {
-      "front": {
-        "name": "A Last Confrontation",
-        "type": "Enchantment",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Enchantment/a-last-confrontation.png"
-      }
-    },
-    "name": "A Last Confrontation",
-    "type": "Enchantment",
-    "cost": 0,
-    "isToken": false
-  },
-  "enchantment_curtain_call": {
-    "id": "enchantment_curtain_call",
-    "face": {
-      "front": {
-        "name": "curtain call",
-        "type": "Enchantment",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Enchantment/curtain%20call.jpeg"
-      }
-    },
-    "name": "curtain call",
-    "type": "Enchantment",
-    "cost": 0,
-    "isToken": false
-  },
-  "enchantment_drawing_like_a_cheater": {
-    "id": "enchantment_drawing_like_a_cheater",
-    "face": {
-      "front": {
-        "name": "Drawing Like A Cheater",
-        "type": "Enchantment",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Enchantment/drawing-like-a-cheater.png"
-      }
-    },
-    "name": "Drawing Like A Cheater",
-    "type": "Enchantment",
-    "cost": 0,
-    "isToken": false
-  },
-  "enchantment_from_combat_to_battle_phase": {
-    "id": "enchantment_from_combat_to_battle_phase",
-    "face": {
-      "front": {
-        "name": "From Combat To Battle Phase",
-        "type": "Enchantment",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Enchantment/from-combat-to-battle-phase.png"
-      }
-    },
-    "name": "From Combat To Battle Phase",
-    "type": "Enchantment",
-    "cost": 0,
-    "isToken": false
-  },
-  "enchantment_lord_im_one_lord_im_two": {
-    "id": "enchantment_lord_im_one_lord_im_two",
-    "face": {
-      "front": {
-        "name": "Lord Im One Lord Im Two",
-        "type": "Enchantment",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Enchantment/lord-im-one-lord-im-two.png"
-      }
-    },
-    "name": "Lord Im One Lord Im Two",
-    "type": "Enchantment",
-    "cost": 0,
-    "isToken": false
-  },
-  "enchantment_reaching_the_final_boss": {
-    "id": "enchantment_reaching_the_final_boss",
-    "face": {
-      "front": {
-        "name": "Reaching The Final Boss",
-        "type": "Enchantment",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Enchantment/reaching-the-final-boss.png"
-      }
-    },
-    "name": "Reaching The Final Boss",
-    "type": "Enchantment",
-    "cost": 0,
-    "isToken": false
-  },
-  "enchantment_the_greatest_show_in_the_underground": {
-    "id": "enchantment_the_greatest_show_in_the_underground",
-    "face": {
-      "front": {
-        "name": "The Greatest Show In The Underground",
-        "type": "Enchantment",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Enchantment/the-greatest-show-in-the-underground.png"
-      }
-    },
-    "name": "The Greatest Show In The Underground",
-    "type": "Enchantment",
-    "cost": 0,
-    "isToken": false
-  },
-  "enchantment_underworld_earthquake": {
-    "id": "enchantment_underworld_earthquake",
-    "face": {
-      "front": {
-        "name": "Underworld Earthquake",
-        "type": "Enchantment",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Enchantment/underworld-earthquake.png"
-      }
-    },
-    "name": "Underworld Earthquake",
-    "type": "Enchantment",
-    "cost": 0,
-    "isToken": false
-  },
-  "instant_a_man_never_speaks_iii": {
-    "id": "instant_a_man_never_speaks_iii",
-    "face": {
-      "front": {
-        "name": "A Man Never Speaks III",
-        "type": "Instant",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Instant/A%20Man%20Never%20Speaks%20III.jpg"
-      }
-    },
-    "name": "A Man Never Speaks III",
-    "type": "Instant",
-    "cost": 0,
-    "isToken": false
-  },
   "instant_alaska_king_size_bed": {
     "id": "instant_alaska_king_size_bed",
     "face": {
@@ -4070,51 +3500,6 @@
       }
     },
     "name": "Deadly Flourish",
-    "type": "Instant",
-    "cost": 0,
-    "isToken": false
-  },
-  "instant_grizzly_s_sloth": {
-    "id": "instant_grizzly_s_sloth",
-    "face": {
-      "front": {
-        "name": "Grizzly's Sloth",
-        "type": "Instant",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Instant/Grizzly_s%20Sloth.jpeg"
-      }
-    },
-    "name": "Grizzly's Sloth",
-    "type": "Instant",
-    "cost": 0,
-    "isToken": false
-  },
-  "instant_home_isn_t_a_house": {
-    "id": "instant_home_isn_t_a_house",
-    "face": {
-      "front": {
-        "name": "Home isn't a House",
-        "type": "Instant",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Instant/Home%20isn_t%20a%20House.jpg"
-      }
-    },
-    "name": "Home isn't a House",
-    "type": "Instant",
-    "cost": 0,
-    "isToken": false
-  },
-  "instant_indicate": {
-    "id": "instant_indicate",
-    "face": {
-      "front": {
-        "name": "Indicate",
-        "type": "Instant",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Instant/Indicate.jpg"
-      }
-    },
-    "name": "Indicate",
     "type": "Instant",
     "cost": 0,
     "isToken": false
@@ -4269,21 +3654,6 @@
     "cost": 0,
     "isToken": false
   },
-  "instant_rizomatic_arrow": {
-    "id": "instant_rizomatic_arrow",
-    "face": {
-      "front": {
-        "name": "Rizomatic Arrow",
-        "type": "Instant",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Instant/Rizomatic%20Arrow.jpg"
-      }
-    },
-    "name": "Rizomatic Arrow",
-    "type": "Instant",
-    "cost": 0,
-    "isToken": false
-  },
   "instant_rune_rage": {
     "id": "instant_rune_rage",
     "face": {
@@ -4310,21 +3680,6 @@
       }
     },
     "name": "Seal of Approval",
-    "type": "Instant",
-    "cost": 0,
-    "isToken": false
-  },
-  "instant_serpent_s_envy": {
-    "id": "instant_serpent_s_envy",
-    "face": {
-      "front": {
-        "name": "Serpent's Envy",
-        "type": "Instant",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Instant/Serpent_s%20Envy.jpeg"
-      }
-    },
-    "name": "Serpent's Envy",
     "type": "Instant",
     "cost": 0,
     "isToken": false
@@ -4430,21 +3785,6 @@
       }
     },
     "name": "Unatural Confidence",
-    "type": "Instant",
-    "cost": 0,
-    "isToken": false
-  },
-  "instant_what_s_your_genda": {
-    "id": "instant_what_s_your_genda",
-    "face": {
-      "front": {
-        "name": "What's your Genda",
-        "type": "Instant",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Instant/What_s%20your%20Genda.jpeg"
-      }
-    },
-    "name": "What's your Genda",
     "type": "Instant",
     "cost": 0,
     "isToken": false
@@ -4674,21 +4014,6 @@
     "cost": 0,
     "isToken": false
   },
-  "instant_no_pain_no_gain": {
-    "id": "instant_no_pain_no_gain",
-    "face": {
-      "front": {
-        "name": "no pain no gain",
-        "type": "Instant",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Instant/no%20pain%20no%20gain.jpg"
-      }
-    },
-    "name": "no pain no gain",
-    "type": "Instant",
-    "cost": 0,
-    "isToken": false
-  },
   "instant_outstanding_issue": {
     "id": "instant_outstanding_issue",
     "face": {
@@ -4865,21 +4190,6 @@
       }
     },
     "name": "unbounded counter",
-    "type": "Instant",
-    "cost": 0,
-    "isToken": false
-  },
-  "instant_unexpected_injury": {
-    "id": "instant_unexpected_injury",
-    "face": {
-      "front": {
-        "name": "unexpected injury",
-        "type": "Instant",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Instant/unexpected%20injury.jpg"
-      }
-    },
-    "name": "unexpected injury",
     "type": "Instant",
     "cost": 0,
     "isToken": false
@@ -5124,21 +4434,6 @@
     "cost": 0,
     "isToken": false
   },
-  "sorcery_dragon_s_wrath": {
-    "id": "sorcery_dragon_s_wrath",
-    "face": {
-      "front": {
-        "name": "Dragon's Wrath",
-        "type": "Sorcery",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Sorcery/Dragon_s%20Wrath.jpeg"
-      }
-    },
-    "name": "Dragon's Wrath",
-    "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
-  },
   "sorcery_fight_or_flight": {
     "id": "sorcery_fight_or_flight",
     "face": {
@@ -5150,51 +4445,6 @@
       }
     },
     "name": "Fight or Flight",
-    "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
-  },
-  "sorcery_fox_s_greed": {
-    "id": "sorcery_fox_s_greed",
-    "face": {
-      "front": {
-        "name": "Fox's Greed",
-        "type": "Sorcery",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Sorcery/Fox_s%20Greed.jpeg"
-      }
-    },
-    "name": "Fox's Greed",
-    "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
-  },
-  "sorcery_from_the_abyss": {
-    "id": "sorcery_from_the_abyss",
-    "face": {
-      "front": {
-        "name": "From the Abyss",
-        "type": "Sorcery",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Sorcery/From%20the%20Abyss.jpg"
-      }
-    },
-    "name": "From the Abyss",
-    "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
-  },
-  "sorcery_goat_s_lust": {
-    "id": "sorcery_goat_s_lust",
-    "face": {
-      "front": {
-        "name": "Goat's Lust",
-        "type": "Sorcery",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Sorcery/Goat_s%20Lust.jpeg"
-      }
-    },
-    "name": "Goat's Lust",
     "type": "Sorcery",
     "cost": 0,
     "isToken": false
@@ -5514,21 +4764,6 @@
     "cost": 0,
     "isToken": false
   },
-  "sorcery_harikitte_ikou": {
-    "id": "sorcery_harikitte_ikou",
-    "face": {
-      "front": {
-        "name": "harikitte ikou",
-        "type": "Sorcery",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Sorcery/harikitte%20ikou.jpg"
-      }
-    },
-    "name": "harikitte ikou",
-    "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
-  },
   "sorcery_i_always_come_back": {
     "id": "sorcery_i_always_come_back",
     "face": {
@@ -5754,24 +4989,6 @@
     "cost": 0,
     "isToken": false
   },
-  "land_abzan_s_biome": {
-    "id": "land_abzan_s_biome",
-    "face": {
-      "front": {
-        "name": "Abzan's Biome",
-        "type": "Land",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Terre/Abzan_s%20Biome.jpeg",
-        "_mana": [
-          ":{Any}"
-        ]
-      }
-    },
-    "name": "Abzan's Biome",
-    "type": "Land",
-    "cost": 0,
-    "isToken": false
-  },
   "land_azorius_border": {
     "id": "land_azorius_border",
     "face": {
@@ -5790,24 +5007,6 @@
     "cost": 0,
     "isToken": false
   },
-  "land_bant_s_biome": {
-    "id": "land_bant_s_biome",
-    "face": {
-      "front": {
-        "name": "Bant's Biome",
-        "type": "Land",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Terre/Bant_s%20Biome.jpeg",
-        "_mana": [
-          ":{Any}"
-        ]
-      }
-    },
-    "name": "Bant's Biome",
-    "type": "Land",
-    "cost": 0,
-    "isToken": false
-  },
   "land_boros_border": {
     "id": "land_boros_border",
     "face": {
@@ -5822,42 +5021,6 @@
       }
     },
     "name": "Boros Border",
-    "type": "Land",
-    "cost": 0,
-    "isToken": false
-  },
-  "land_bowser_s_castle": {
-    "id": "land_bowser_s_castle",
-    "face": {
-      "front": {
-        "name": "Bowser's Castle",
-        "type": "Land",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Terre/Bowser_s%20Castle.jpeg",
-        "_mana": [
-          ":{Any}"
-        ]
-      }
-    },
-    "name": "Bowser's Castle",
-    "type": "Land",
-    "cost": 0,
-    "isToken": false
-  },
-  "land_dk_s_snowboard_cross": {
-    "id": "land_dk_s_snowboard_cross",
-    "face": {
-      "front": {
-        "name": "DK's Snowboard Cross",
-        "type": "Land",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Terre/DK_s%20Snowboard%20Cross.jpeg",
-        "_mana": [
-          ":{Any}"
-        ]
-      }
-    },
-    "name": "DK's Snowboard Cross",
     "type": "Land",
     "cost": 0,
     "isToken": false
@@ -5952,24 +5115,6 @@
     "cost": 0,
     "isToken": false
   },
-  "land_esper_s_biome": {
-    "id": "land_esper_s_biome",
-    "face": {
-      "front": {
-        "name": "Esper's Biome",
-        "type": "Land",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Terre/Esper_s%20Biome.jpeg",
-        "_mana": [
-          ":{Any}"
-        ]
-      }
-    },
-    "name": "Esper's Biome",
-    "type": "Land",
-    "cost": 0,
-    "isToken": false
-  },
   "land_golgari_border": {
     "id": "land_golgari_border",
     "face": {
@@ -5984,24 +5129,6 @@
       }
     },
     "name": "Golgari Border",
-    "type": "Land",
-    "cost": 0,
-    "isToken": false
-  },
-  "land_grixis_s_biome": {
-    "id": "land_grixis_s_biome",
-    "face": {
-      "front": {
-        "name": "Grixis's Biome",
-        "type": "Land",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Terre/Grixis_s%20Biome.jpeg",
-        "_mana": [
-          ":{Any}"
-        ]
-      }
-    },
-    "name": "Grixis's Biome",
     "type": "Land",
     "cost": 0,
     "isToken": false
@@ -6096,42 +5223,6 @@
     "cost": 0,
     "isToken": false
   },
-  "land_jeskai_s_biome": {
-    "id": "land_jeskai_s_biome",
-    "face": {
-      "front": {
-        "name": "Jeskai's Biome",
-        "type": "Land",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Terre/Jeskai_s%20Biome.jpeg",
-        "_mana": [
-          ":{Any}"
-        ]
-      }
-    },
-    "name": "Jeskai's Biome",
-    "type": "Land",
-    "cost": 0,
-    "isToken": false
-  },
-  "land_jund_s_biome": {
-    "id": "land_jund_s_biome",
-    "face": {
-      "front": {
-        "name": "Jund's Biome",
-        "type": "Land",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Terre/Jund_s%20Biome.jpeg",
-        "_mana": [
-          ":{Any}"
-        ]
-      }
-    },
-    "name": "Jund's Biome",
-    "type": "Land",
-    "cost": 0,
-    "isToken": false
-  },
   "land_maple_treeway": {
     "id": "land_maple_treeway",
     "face": {
@@ -6146,24 +5237,6 @@
       }
     },
     "name": "Maple Treeway",
-    "type": "Land",
-    "cost": 0,
-    "isToken": false
-  },
-  "land_mardu_s_biome": {
-    "id": "land_mardu_s_biome",
-    "face": {
-      "front": {
-        "name": "Mardu's Biome",
-        "type": "Land",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Terre/Mardu_s%20Biome.jpeg",
-        "_mana": [
-          ":{Any}"
-        ]
-      }
-    },
-    "name": "Mardu's Biome",
     "type": "Land",
     "cost": 0,
     "isToken": false
@@ -6236,24 +5309,6 @@
       }
     },
     "name": "Mushroom Gorge",
-    "type": "Land",
-    "cost": 0,
-    "isToken": false
-  },
-  "land_naya_s_biome": {
-    "id": "land_naya_s_biome",
-    "face": {
-      "front": {
-        "name": "Naya's Biome",
-        "type": "Land",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Terre/Naya_s%20Biome.jpeg",
-        "_mana": [
-          ":{Any}"
-        ]
-      }
-    },
-    "name": "Naya's Biome",
     "type": "Land",
     "cost": 0,
     "isToken": false
@@ -6420,24 +5475,6 @@
     "cost": 0,
     "isToken": false
   },
-  "land_sultai_s_biome": {
-    "id": "land_sultai_s_biome",
-    "face": {
-      "front": {
-        "name": "Sultai's Biome",
-        "type": "Land",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Terre/Sultai_s%20Biome.jpeg",
-        "_mana": [
-          ":{Any}"
-        ]
-      }
-    },
-    "name": "Sultai's Biome",
-    "type": "Land",
-    "cost": 0,
-    "isToken": false
-  },
   "land_supermercati_tosano": {
     "id": "land_supermercati_tosano",
     "face": {
@@ -6452,42 +5489,6 @@
       }
     },
     "name": "Supermercati Tosano",
-    "type": "Land",
-    "cost": 0,
-    "isToken": false
-  },
-  "land_temur_s_biome": {
-    "id": "land_temur_s_biome",
-    "face": {
-      "front": {
-        "name": "Temur's Biome",
-        "type": "Land",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Terre/Temur_s%20Biome.jpeg",
-        "_mana": [
-          ":{Any}"
-        ]
-      }
-    },
-    "name": "Temur's Biome",
-    "type": "Land",
-    "cost": 0,
-    "isToken": false
-  },
-  "land_the_abyss": {
-    "id": "land_the_abyss",
-    "face": {
-      "front": {
-        "name": "The Abyss",
-        "type": "Land",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Terre/The%20Abyss.jpg",
-        "_mana": [
-          ":{Any}"
-        ]
-      }
-    },
-    "name": "The Abyss",
     "type": "Land",
     "cost": 0,
     "isToken": false
@@ -6524,24 +5525,6 @@
       }
     },
     "name": "Tracen Academy",
-    "type": "Land",
-    "cost": 0,
-    "isToken": false
-  },
-  "land_wario_s_gold_mine": {
-    "id": "land_wario_s_gold_mine",
-    "face": {
-      "front": {
-        "name": "Wario's Gold Mine",
-        "type": "Land",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Terre/Wario_s%20Gold%20Mine.jpeg",
-        "_mana": [
-          ":{Any}"
-        ]
-      }
-    },
-    "name": "Wario's Gold Mine",
     "type": "Land",
     "cost": 0,
     "isToken": false
