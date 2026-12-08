@@ -25,6 +25,7 @@ jobs:
         id: sync
         env:
           GDRIVE_API_KEY: ${{ secrets.GDRIVE_API_KEY }}
+          DRIVE_FOLDER_ID: ${{ secrets.DRIVE_FOLDER_ID }}
         run: python sync_drive.py
 
       - name: Rigenera cards.json
