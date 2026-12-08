@@ -2739,6 +2739,21 @@
     "cost": 0,
     "isToken": false
   },
+  "creature_charles_indigenous_rescuer": {
+    "id": "creature_charles_indigenous_rescuer",
+    "face": {
+      "front": {
+        "name": "Charles Indigenous Rescuer",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/charles-indigenous-rescuer.png"
+      }
+    },
+    "name": "Charles Indigenous Rescuer",
+    "type": "Creature",
+    "cost": 0,
+    "isToken": false
+  },
   "creature_clownpierce_king_of_the_nether": {
     "id": "creature_clownpierce_king_of_the_nether",
     "face": {
@@ -3185,6 +3200,21 @@
       }
     },
     "name": "Raiden White Devil",
+    "type": "Creature",
+    "cost": 0,
+    "isToken": false
+  },
+  "creature_redgi_king_of_rats": {
+    "id": "creature_redgi_king_of_rats",
+    "face": {
+      "front": {
+        "name": "Redgi King Of Rats",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/redgi-king-of-rats.png"
+      }
+    },
+    "name": "Redgi King Of Rats",
     "type": "Creature",
     "cost": 0,
     "isToken": false
@@ -4850,6 +4880,21 @@
       }
     },
     "name": "Ban Your Main",
+    "type": "Sorcery",
+    "cost": 0,
+    "isToken": false
+  },
+  "sorcery_decaded_reclamation": {
+    "id": "sorcery_decaded_reclamation",
+    "face": {
+      "front": {
+        "name": "Decaded Reclamation",
+        "type": "Sorcery",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Sorcery/decaded-reclamation.png"
+      }
+    },
+    "name": "Decaded Reclamation",
     "type": "Sorcery",
     "cost": 0,
     "isToken": false
