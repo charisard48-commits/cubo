@@ -1,0 +1,41 @@
+name: Aggiorna lista Draftmancer
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "cards.json"
+      - "convert_to_draftmancer.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-draftmancer-txt:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Configura Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Genera draftmancer_cube.txt
+        run: python convert_to_draftmancer.py
+
+      - name: Commit e push del file aggiornato
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add draftmancer_cube.txt
+          if ! git diff --staged --quiet; then
+            git commit -m "Aggiorna draftmancer_cube.txt da cards.json [skip ci]"
+            git push
+          else
+            echo "Nessuna modifica rilevata in draftmancer_cube.txt."
+          fi
