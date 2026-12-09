@@ -1,0 +1,4203 @@
+[CustomCards]
+[
+  {
+    "name": "AE86 Trueno",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/AE86%20Trueno%20%283%29.jpg"
+    }
+  },
+  {
+    "name": "Apecar",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Apecar.jpg"
+    }
+  },
+  {
+    "name": "Berserk Armor",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Berserk%20Armor.jpeg"
+    }
+  },
+  {
+    "name": "Crest of the Architect",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Crest%20of%20the%20Architect.jpeg"
+    }
+  },
+  {
+    "name": "Crest of the Beast",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Crest%20of%20the%20Beast.jpeg"
+    }
+  },
+  {
+    "name": "Crest of the Hunter",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Crest%20of%20the%20Hunter.jpeg"
+    }
+  },
+  {
+    "name": "Crest of the Reaper",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Crest%20of%20the%20Reaper.jpeg"
+    }
+  },
+  {
+    "name": "Crest of the Shaman",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Crest%20of%20the%20Shaman.jpeg"
+    }
+  },
+  {
+    "name": "Crest of the Wanderer",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Crest%20of%20the%20Wanderer.jpeg"
+    }
+  },
+  {
+    "name": "Crest of the Witch",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Crest%20of%20the%20Witch.jpeg"
+    }
+  },
+  {
+    "name": "Drain Fafnir",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Drain%20Fafnir.jpeg"
+    }
+  },
+  {
+    "name": "Elytra",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Elytra.png"
+    }
+  },
+  {
+    "name": "Lost Longinus",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Lost%20Longinus.jpeg"
+    }
+  },
+  {
+    "name": "Mob Spawner",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Mob%20Spawner.jpeg"
+    }
+  },
+  {
+    "name": "Monsuno",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Monsuno%20%282%29.png"
+    }
+  },
+  {
+    "name": "Ocarina of Time",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Ocarina%20of%20Time.jpeg"
+    }
+  },
+  {
+    "name": "Subaru Baracca",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Subaru%20Baracca.png"
+    }
+  },
+  {
+    "name": "The British Empire",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/The%20British%20Empire%20%282%29.png"
+    }
+  },
+  {
+    "name": "The Triforce",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/The%20Triforce.jpeg"
+    }
+  },
+  {
+    "name": "Totally Normal Box",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Totally%20Normal%20Box.jpeg"
+    }
+  },
+  {
+    "name": "Victory Valkyrie",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Victory%20Valkyrie.jpeg"
+    }
+  },
+  {
+    "name": "Wild Wyvern",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Wild%20Wyvern.jpeg"
+    }
+  },
+  {
+    "name": "XenoXcalibur",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/XenoXcalibur.jpeg"
+    }
+  },
+  {
+    "name": "Chalice Of Eternal Rot",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/chalice-of-eternal-rot.png"
+    }
+  },
+  {
+    "name": "Chalice Of Fluid Mutation",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/chalice-of-fluid-mutation.png"
+    }
+  },
+  {
+    "name": "Chalice Of The Ferina Root Ball",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/chalice-of-the-ferina-root-ball.png"
+    }
+  },
+  {
+    "name": "Chalice Of The Fiery Rite",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/chalice-of-the-fiery-rite.png"
+    }
+  },
+  {
+    "name": "Chalice Of The Funeral Oath",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/chalice-of-the-funeral-oath.png"
+    }
+  },
+  {
+    "name": "Chalice Of The Solar Spear",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/chalice-of-the-solar-spear.png"
+    }
+  },
+  {
+    "name": "Chalice Of The Vital Seed",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/chalice-of-the-vital-seed.png"
+    }
+  },
+  {
+    "name": "Devotion Mox",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/devotion-mox.png"
+    }
+  },
+  {
+    "name": "Galvanic Spark Chalice",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/galvanic-spark-chalice.png"
+    }
+  },
+  {
+    "name": "Inked Shadow Chalice",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/inked-shadow-chalice.png"
+    }
+  },
+  {
+    "name": "Insight Core",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/insight-core.png"
+    }
+  },
+  {
+    "name": "Master Sword",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/master-sword.png"
+    }
+  },
+  {
+    "name": "Mox Netherite",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/mox-netherite.png"
+    }
+  },
+  {
+    "name": "Mox Quartz",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/mox-quartz.png"
+    }
+  },
+  {
+    "name": "Nature Core",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/nature-core.png"
+    }
+  },
+  {
+    "name": "Not A Black Lotus Or A Lotus Petal",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/not-a-black-lotus-or-a-lotus-petal.png"
+    }
+  },
+  {
+    "name": "nuke",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/nuke.png"
+    }
+  },
+  {
+    "name": "Orbital Strike Cannon",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/orbital-strike-cannon.png"
+    }
+  },
+  {
+    "name": "Sacred Core",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/sacred-core.png"
+    }
+  },
+  {
+    "name": "Suspended Blue Chalice",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/suspended-blue-chalice.png"
+    }
+  },
+  {
+    "name": "The Multiverse Tree",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/the-multiverse-tree.png"
+    }
+  },
+  {
+    "name": "unkwon mox",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/unkwon%20mox.png"
+    }
+  },
+  {
+    "name": "Unstable Economy",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/unstable-economy.png"
+    }
+  },
+  {
+    "name": "Void Core",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/void-core.png"
+    }
+  },
+  {
+    "name": "Volcanic Core",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/volcanic-core.png"
+    }
+  },
+  {
+    "name": "Lan Party",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Battle",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Battle/Lan%20Party/Lan%20Party%20%283%29.png"
+    },
+    "back": {
+      "name": "MVP",
+      "type": "Creature",
+      "image_uris": {
+        "en": "https://charisard48-commits.github.io/cubo/Battle/Lan%20Party/MVP.png"
+      }
+    }
+  },
+  {
+    "name": "Aatrox, Darkin Blade",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Aatrox%2C%20Darkin%20Blade.jpeg"
+    }
+  },
+  {
+    "name": "Agnes Tachyon",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Agnes%20Tachyon.jpg"
+    }
+  },
+  {
+    "name": "Akali, Rogue Assassin",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Akali%2C%20Rogue%20Assassin.jpeg"
+    }
+  },
+  {
+    "name": "Akshan, Rogue Sentinel",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Akshan%2C%20Rogue%20Sentinel.jpeg"
+    }
+  },
+  {
+    "name": "Ambessa, Matriarch of War",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Ambessa%2C%20Matriarch%20of%20War.jpeg"
+    }
+  },
+  {
+    "name": "Amon, Go Nagai’s Devilman",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Amon%2C%20Go%20Nagai%E2%80%99s%20Devilman%20%282%29.png"
+    }
+  },
+  {
+    "name": "Anahori Simon",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Anahori%20Simon.jpeg"
+    }
+  },
+  {
+    "name": "Anastasya, Cryo Archon",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Anastasya%2C%20Cryo%20Archon%20%281%29.png"
+    }
+  },
+  {
+    "name": "Aphelios, Weapon of the Faithful",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Aphelios%2C%20Weapon%20of%20the%20Faithful.jpeg"
+    }
+  },
+  {
+    "name": "Arthur Morgan",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Arthur%20Morgan.jpeg"
+    }
+  },
+  {
+    "name": "Azir, Emperor of the Sands",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Azir%2C%20Emperor%20of%20the%20Sands.jpeg"
+    }
+  },
+  {
+    "name": "Badang, Protector of the Ocean",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Badang%2C%20Protector%20of%20the%20Ocean%20%283%29.png"
+    }
+  },
+  {
+    "name": "Biological Researcher",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Biological%20Researcher.jpeg"
+    }
+  },
+  {
+    "name": "Blaster Blade",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Blaster%20Blade%20%281%29.jpg"
+    }
+  },
+  {
+    "name": "Bob Ross, Beloved Painter",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Bob%20Ross%2C%20Beloved%20Painter.jpeg"
+    }
+  },
+  {
+    "name": "Briar, Restrained Hunger",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Briar%2C%20Restrained%20Hunger.jpeg"
+    }
+  },
+  {
+    "name": "Columbina, Nod-Krai Saviour",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Columbina%2C%20Nod-Krai%20Saviour.jpeg"
+    }
+  },
+  {
+    "name": "Dark Link",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Dark%20Link.jpeg"
+    }
+  },
+  {
+    "name": "Dragonic Overlord",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Dragonic%20Overlord.jpg"
+    }
+  },
+  {
+    "name": "The Dung Defender",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Dugg%20Defender/the-dung-defender.png"
+    },
+    "back": {
+      "name": "The White Defender",
+      "type": "Creature",
+      "image_uris": {
+        "en": "https://charisard48-commits.github.io/cubo/Creature/Dugg%20Defender/the-white-defender.png"
+      }
+    }
+  },
+  {
+    "name": "Eevee, Multifaced Vulpine",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Eevee/Eevee%2C%20Multifaced%20Vulpine.png"
+    }
+  },
+  {
+    "name": "Eigong",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Eigong.jpeg"
+    }
+  },
+  {
+    "name": "Evil Nature",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Evil%20Nature.jpg"
+    }
+  },
+  {
+    "name": "Faker, Unkillable Demon King",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Faker%2C%20Unkillable%20Demon%20King.jpeg"
+    }
+  },
+  {
+    "name": "False Knight",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/False%20Knight/false-knight.png"
+    },
+    "back": {
+      "name": "Failed Champion",
+      "type": "Creature",
+      "image_uris": {
+        "en": "https://charisard48-commits.github.io/cubo/Creature/False%20Knight/failed-champion.png"
+      }
+    }
+  },
+  {
+    "name": "Feldon",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Feldon.jpg"
+    }
+  },
+  {
+    "name": "Five Colossal Dreadmaws",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Five%20Colossal%20Dreadmaws%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20.png"
+    }
+  },
+  {
+    "name": "Flowey The Flower",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Flowey%20the%20Flower/flowey-the-flower.png"
+    },
+    "back": {
+      "name": "Omega Flowey",
+      "type": "Creature",
+      "image_uris": {
+        "en": "https://charisard48-commits.github.io/cubo/Creature/Flowey%20the%20Flower/omega-flowey.png"
+      }
+    }
+  },
+  {
+    "name": "Franz Hermann",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Franz%20Hermann/Franz%20Hermann.jpg"
+    },
+    "back": {
+      "name": "Max Verstappen",
+      "type": "Creature",
+      "image_uris": {
+        "en": "https://charisard48-commits.github.io/cubo/Creature/Franz%20Hermann/Max%20Verstappen%20%281%29.jpg"
+      }
+    }
+  },
+  {
+    "name": "Fuji Kiseki, Phantom Triple Crown",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Fuji%20Kiseki%2C%20Phantom%20Triple%20Crown.jpeg"
+    }
+  },
+  {
+    "name": "Furina, Hydro Archon",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Furina%2C%20Hydro%20Archon.jpeg"
+    }
+  },
+  {
+    "name": "Ganondorf, Great King of Evil",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Ganondorf%2C%20Great%20King%20of%20Evil.jpeg"
+    }
+  },
+  {
+    "name": "Giorgio",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Giorgio%20%281%29.jpg"
+    }
+  },
+  {
+    "name": "Gold Ship",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Gold%20Ship.jpg"
+    }
+  },
+  {
+    "name": "Grand Mother Silk",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Grand%20Mother%20Silk.jpeg"
+    }
+  },
+  {
+    "name": "Green Prince, Clover Dancer",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Green%20Prince%2C%20Clover%20Dancer.jpeg"
+    }
+  },
+  {
+    "name": "Troupe Master Grimm",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Grimm/troupe-master-grimm.png"
+    },
+    "back": {
+      "name": "Nightmare Grimm",
+      "type": "Creature",
+      "image_uris": {
+        "en": "https://charisard48-commits.github.io/cubo/Creature/Grimm/nightmare-grimm.png"
+      }
+    }
+  },
+  {
+    "name": "Haru Urara",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Haru%20Urara.jpg"
+    }
+  },
+  {
+    "name": "Hianata Shoyo",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Hianata%20Shoyo%20%281%29.jpg"
+    }
+  },
+  {
+    "name": "IMG-20261024-WA0003",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Hollow%20Knight/IMG-20261024-WA0003.jpg"
+    },
+    "back": {
+      "name": "IMG-20261024-WA0005",
+      "type": "Creature",
+      "image_uris": {
+        "en": "https://charisard48-commits.github.io/cubo/Creature/Hollow%20Knight/IMG-20261024-WA0005.jpg"
+      }
+    }
+  },
+  {
+    "name": "Hoshimi Miyabi Void Hunter",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Hoshimi%20Miyabi/hoshimi-miyabi-void-hunter.png"
+    },
+    "back": {
+      "name": "Hoshimi Miyabi, Void Hunter",
+      "type": "Creature",
+      "image_uris": {
+        "en": "https://charisard48-commits.github.io/cubo/Creature/Hoshimi%20Miyabi/Hoshimi%20Miyabi%2C%20Void%20Hunter.jpeg"
+      }
+    }
+  },
+  {
+    "name": "Il Mona",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Il%20Mona.png"
+    }
+  },
+  {
+    "name": "Incubo Talebano",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Incubo%20Talebano.png"
+    }
+  },
+  {
+    "name": "Irelia, Blade Dancer",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Irelia%2C%20Blade%20Dancer.jpeg"
+    }
+  },
+  {
+    "name": "It That Tells a Story",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/It%20That%20Tells%20a%20Story.png"
+    }
+  },
+  {
+    "name": "Jhin, the Virtuoso",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Jhin%2C%20the%20Virtuoso%20%281%29.jpg"
+    }
+  },
+  {
+    "name": "John Marston,",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/John%20Marston%2C.jpeg"
+    }
+  },
+  {
+    "name": "Jungle Pocket, Kiseki's Redemption",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Jungle%20Pocket%2C%20Kiseki%27s%20Redemption.jpeg"
+    }
+  },
+  {
+    "name": "Kageyama Tobio",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Kageyama%20Tobio.jpg"
+    }
+  },
+  {
+    "name": "Kai'sa, Daughter of the Void",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Kai%27sa%2C%20Daughter%20of%20the%20Void.jpeg"
+    }
+  },
+  {
+    "name": "Kamina, Fearless Demon Leader",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Kamina%2C%20Fearless%20Demon%20Leader.jpeg"
+    }
+  },
+  {
+    "name": "IMG-20261028-WA0004",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Kayn/IMG-20261028-WA0004.jpg"
+    },
+    "back": {
+      "name": "IMG-20261028-WA0006",
+      "type": "Creature",
+      "image_uris": {
+        "en": "https://charisard48-commits.github.io/cubo/Creature/Kayn/IMG-20261028-WA0006.jpg"
+      }
+    }
+  },
+  {
+    "name": "King Halo",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/King%20Halo.jpg"
+    }
+  },
+  {
+    "name": "King Julien",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/King%20Julien.png"
+    }
+  },
+  {
+    "name": "Kitasan Black, Everyone's Favorite",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Kitasan%20Black%2C%20Everyone%27s%20Favorite.jpeg"
+    }
+  },
+  {
+    "name": "Kotaro Bokuto",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Kotaro%20Bokuto.jpg"
+    }
+  },
+  {
+    "name": "Lace, Child Spun Mad",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Lace/Lace%2C%20Child%20Spun%20Mad.png"
+    },
+    "back": {
+      "name": "IMG-20261117-WA0005",
+      "type": "Creature",
+      "image_uris": {
+        "en": "https://charisard48-commits.github.io/cubo/Creature/Lace/IMG-20261117-WA0005.jpg"
+      }
+    }
+  },
+  {
+    "name": "Lee Sin, Blind Monk",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Lee%20Sin%2C%20Blind%20Monk.jpeg"
+    }
+  },
+  {
+    "name": "Link, Hero of Time",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Link%2C%20Hero%20of%20Time.jpeg"
+    }
+  },
+  {
+    "name": "Link-1",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Link-1.jpg"
+    }
+  },
+  {
+    "name": "Lozenge Magus",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Lozenge%20Magus%20%282%29.jpg"
+    }
+  },
+  {
+    "name": "Maguu Kenki",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Maguu%20Kenki.jpg"
+    }
+  },
+  {
+    "name": "Malon",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Malon.jpeg"
+    }
+  },
+  {
+    "name": "Manhattan Cafe, Jet Black Phantom",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Manhattan%20Cafe%2C%20Jet%20Black%20Phantom.jpeg"
+    }
+  },
+  {
+    "name": "Matikanetannhauser A.K.A. _Mambo_",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Matikanetannhauser%20A.K.A.%20_Mambo_.jpg"
+    }
+  },
+  {
+    "name": "Mavuika, Pyro Archom",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Mavuika%2C%20Pyro%20Archom.jpeg"
+    }
+  },
+  {
+    "name": "Mishra",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Mishra.jpg"
+    }
+  },
+  {
+    "name": "Nahida, Dendro Archon",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Nahida%2C%20Dendro%20Archon.jpeg"
+    }
+  },
+  {
+    "name": "Nasus, Curator of the Sands",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Nasus%2C%20Curator%20of%20the%20Sands.jpeg"
+    }
+  },
+  {
+    "name": "Nice Nature",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Nice%20Nature.jpg"
+    }
+  },
+  {
+    "name": "Nicola",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Nicola.png"
+    }
+  },
+  {
+    "name": "Noelle(genshin)",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Noelle%28genshin%29.jpg"
+    }
+  },
+  {
+    "name": "Obamna",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Obama/Obamna.png"
+    },
+    "back": {
+      "name": "Obama Triangle",
+      "type": "Creature",
+      "image_uris": {
+        "en": "https://charisard48-commits.github.io/cubo/Creature/Obama/Obama%20Triangle.png"
+      }
+    }
+  },
+  {
+    "name": "Oguri Cap, Hungry Eater",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Oguri%20Cap%2C%20Hungry%20Eater.jpeg"
+    }
+  },
+  {
+    "name": "Po, Dragon Warrior",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Po%2C%20Dragon%20Warrior.jpeg"
+    }
+  },
+  {
+    "name": "Primal Aspid",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Primal%20Aspid.jpg"
+    }
+  },
+  {
+    "name": "Raiden Shogun, Electro Archon",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Raiden%20Shogun%2C%20Electro%20Archon.jpeg"
+    }
+  },
+  {
+    "name": "Razor, Legend of Wolvendom",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Razor%2C%20Legend%20of%20Wolvendom.jpeg"
+    }
+  },
+  {
+    "name": "Rell, Iron Maiden",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Rell%2C%20Iron%20Maiden.jpeg"
+    }
+  },
+  {
+    "name": "Schilvio",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Schilvio/Schilvio.jpg"
+    },
+    "back": {
+      "name": "Noelle(dog)",
+      "type": "Creature",
+      "image_uris": {
+        "en": "https://charisard48-commits.github.io/cubo/Creature/Schilvio/Noelle%28dog%29.jpg"
+      }
+    }
+  },
+  {
+    "name": "Shadow Wizard Money Gang",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Shadow%20Wizard%20Money%20Gang%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20.png"
+    }
+  },
+  {
+    "name": "Shakra, Ringwielder",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Shakra%2C%20Ringwielder.jpeg"
+    }
+  },
+  {
+    "name": "Sherma, Little Pilgrim",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Sherma%2C%20Little%20Pilgrim.jpeg"
+    }
+  },
+  {
+    "name": "Skye, Great Reclaimer",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Skye%2C%20Great%20Reclaimer.jpeg"
+    }
+  },
+  {
+    "name": "Smolder, Fiery Fledgling",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Smolder%2C%20Fiery%20Fledgling.jpeg"
+    }
+  },
+  {
+    "name": "Soul Master",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Soul%20Master/soul-master.png"
+    },
+    "back": {
+      "name": "Soul Tyrant",
+      "type": "Creature",
+      "image_uris": {
+        "en": "https://charisard48-commits.github.io/cubo/Creature/Soul%20Master/soul-tyrant.png"
+      }
+    }
+  },
+  {
+    "name": "Stay Gold, Terrorist",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Stay%20Gold%2C%20Terrorist.jpeg"
+    }
+  },
+  {
+    "name": "Syndra, the Dark Sovereign",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Syndra%2C%20the%20Dark%20Sovereign%20%283%29.jpg"
+    }
+  },
+  {
+    "name": "T.M. Opera O",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/T.M.%20Opera%20O.jpg"
+    }
+  },
+  {
+    "name": "Talon, Blade's Shadow",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Talon%2C%20Blade%27s%20Shadow.jpeg"
+    }
+  },
+  {
+    "name": "Teemo, Swift Scout",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Teemo%2C%20Swift%20Scout.jpeg"
+    }
+  },
+  {
+    "name": "Terrifying fish",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Terrifying%20fish%20%281%29.png"
+    }
+  },
+  {
+    "name": "The Gamer Girl",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/The%20Gamer%20Girl%20%282%29.png"
+    }
+  },
+  {
+    "name": "IMG-20261024-WA0002",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/The%20Knight/IMG-20261024-WA0002.jpg"
+    },
+    "back": {
+      "name": "Photo_2026 11 19_17 10 28",
+      "type": "Creature",
+      "image_uris": {
+        "en": "https://charisard48-commits.github.io/cubo/Creature/The%20Knight/photo_2026-11-19_17-10-28.jpg"
+      }
+    }
+  },
+  {
+    "name": "Tokai Teio, Miracle Horse",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Tokai%20Teio%2C%20Miracle%20Horse.jpeg"
+    }
+  },
+  {
+    "name": "Trobbio, Master of the Stage",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Trobbio/Trobbio%2C%20Master%20of%20the%20Stage.png"
+    },
+    "back": {
+      "name": "Trobbio, Tormented One",
+      "type": "Creature",
+      "image_uris": {
+        "en": "https://charisard48-commits.github.io/cubo/Creature/Trobbio/Trobbio%2C%20Tormented%20One.png"
+      }
+    }
+  },
+  {
+    "name": "Undyne Royal Guard",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Undyne%2C%20Royal%20Guard/undyne-royal-guard.png"
+    },
+    "back": {
+      "name": "Undyne The Undying",
+      "type": "Creature",
+      "image_uris": {
+        "en": "https://charisard48-commits.github.io/cubo/Creature/Undyne%2C%20Royal%20Guard/undyne-the-undying.png"
+      }
+    }
+  },
+  {
+    "name": "Urza and Mishra",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Urza%20and%20Mishra.jpg"
+    }
+  },
+  {
+    "name": "Venti, Anemo Archon",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Venti%2C%20Anemo%20Archon.jpeg"
+    }
+  },
+  {
+    "name": "Viego, Ruined King",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Viego%2C%20Ruined%20King%20%281%29.jpeg"
+    }
+  },
+  {
+    "name": "Wide Putin",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Wide%20Putin%20%281%29.png"
+    }
+  },
+  {
+    "name": "Yasuo, Unforgiven",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Yasuo%2C%20Unforgiven.jpeg"
+    }
+  },
+  {
+    "name": "Yi, Solarians' Hope",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Yi%2C%20Solarians%27%20Hope.jpeg"
+    }
+  },
+  {
+    "name": "Yunara, Unbroken Faith",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Yunara%2C%20Unbroken%20Faith.jpeg"
+    }
+  },
+  {
+    "name": "Zelda, Princess of Destiny",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Zelda%2C%20Princess%20of%20Destiny.jpeg"
+    }
+  },
+  {
+    "name": "Zeri, Spark of Zaun",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Zeri%2C%20Spark%20of%20Zaun.jpeg"
+    }
+  },
+  {
+    "name": "Zhongli, Geo Archon",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Zhongli%2C%20Geo%20Archon.jpeg"
+    }
+  },
+  {
+    "name": "Zote The Mighty",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Zote%20the%20Mighty/zote-the-mighty.png"
+    },
+    "back": {
+      "name": "Grey Prince Zote",
+      "type": "Creature",
+      "image_uris": {
+        "en": "https://charisard48-commits.github.io/cubo/Creature/Zote%20the%20Mighty/grey-prince-zote.png"
+      }
+    }
+  },
+  {
+    "name": "Absolute Radiance",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/absolute-radiance.png"
+    }
+  },
+  {
+    "name": "Alphys Royal Scientist",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/alphys-royal-scientist.png"
+    }
+  },
+  {
+    "name": "Asgore Dreemurr",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/asgore-dreemurr.png"
+    }
+  },
+  {
+    "name": "Ashe Frost Archer",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/ashe-frost-archer.png"
+    }
+  },
+  {
+    "name": "Ashswag Leader Of The Invisible Mafia",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/ashswag-leader-of-the-invisible-mafia.png"
+    }
+  },
+  {
+    "name": "Asriel Dreemurr",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/asriel-dreemurr.png"
+    }
+  },
+  {
+    "name": "Aurora Witch Between Worlds",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/aurora-witch-between-worlds.png"
+    }
+  },
+  {
+    "name": "Blade Wolf If Prototype Lq 84I",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/blade-wolf-if-prototype-lq-84i.png"
+    }
+  },
+  {
+    "name": "Broken Vessel",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/broken-vessel.png"
+    }
+  },
+  {
+    "name": "Brother Oro  Mato",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/brother-oro--mato.png"
+    }
+  },
+  {
+    "name": "Bt 7274",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/bt-7274.png"
+    }
+  },
+  {
+    "name": "Carmelita Skarrsinger",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/carmelita-skarrsinger.png"
+    }
+  },
+  {
+    "name": "Charles Indigenous Rescuer",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/charles-indigenous-rescuer.png"
+    }
+  },
+  {
+    "name": "Clownpierce King Of The Nether",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/clownpierce-king-of-the-nether.png"
+    }
+  },
+  {
+    "name": "Cornifer Map Expert",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/cornifer-map-expert.png"
+    }
+  },
+  {
+    "name": "D3Rlord3 The One Who Deceive God",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/d3rlord3-the-one-who-deceive-god.png"
+    }
+  },
+  {
+    "name": "Dante Sparda Successor",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/dante-sparda-successor.png"
+    }
+  },
+  {
+    "name": "Dutch Van Der Linde",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/dutch-van-der-linde.png"
+    }
+  },
+  {
+    "name": "Evelynn Agonys Embrace",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/evelynn-agonys-embrace.png"
+    }
+  },
+  {
+    "name": "Ezreal Prodigal Explorer",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/ezreal-prodigal-explorer.png"
+    }
+  },
+  {
+    "name": "Fencing Fire Ferret",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/fencing-fire-ferret.png"
+    }
+  },
+  {
+    "name": "Fiora Grand Duelist",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/fiora-grand-duelist.png"
+    }
+  },
+  {
+    "name": "Flamefrags Immortal Demon",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/flamefrags-immortal-demon.png"
+    }
+  },
+  {
+    "name": "Great Nailsage Sly",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/great-nailsage-sly.png"
+    }
+  },
+  {
+    "name": "griselbranch",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/griselbranch.png"
+    }
+  },
+  {
+    "name": "grub",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/grub.png"
+    }
+  },
+  {
+    "name": "Hornet Hero Of Pharloom",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/hornet-hero-of-pharloom.png"
+    }
+  },
+  {
+    "name": "Iselda Map Merchant",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/iselda-map-merchant.png"
+    }
+  },
+  {
+    "name": "Jetstream Sam",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/jetstream-sam.png"
+    }
+  },
+  {
+    "name": "Kalea Surging Wave",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/kalea-surging-wave.png"
+    }
+  },
+  {
+    "name": "Lettucek Leader Of Law",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/lettucek-leader-of-law.png"
+    }
+  },
+  {
+    "name": "Lifes Light",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/lifes-light.png"
+    }
+  },
+  {
+    "name": "Markoth Dream Warriors",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/markoth-dream-warriors.png"
+    }
+  },
+  {
+    "name": "Mettaton Ex",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/mettaton-ex.png"
+    }
+  },
+  {
+    "name": "Mistral Ltranger",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/mistral-ltranger.png"
+    }
+  },
+  {
+    "name": "Monsoon Cyborg Ninja",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/monsoon-cyborg-ninja.png"
+    }
+  },
+  {
+    "name": "Nero Knight Of Order Of The Sword",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/nero-knight-of-order-of-the-sword.png"
+    }
+  },
+  {
+    "name": "Ori Spirit Tree Protector",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/ori-spirit-tree-protector.png"
+    }
+  },
+  {
+    "name": "pablo",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/pablo.jpg"
+    }
+  },
+  {
+    "name": "Parrotx2 Unstable Genius",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/parrotx2-unstable-genius.png"
+    }
+  },
+  {
+    "name": "Paul Petta Maniac Inventor",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/paul-petta-maniac-inventor.png"
+    }
+  },
+  {
+    "name": "Quirrel Monomon Apprendice",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/quirrel-monomon-apprendice.png"
+    }
+  },
+  {
+    "name": "Raiden White Devil",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/raiden-white-devil.png"
+    }
+  },
+  {
+    "name": "Redgi King Of Rats",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/redgi-king-of-rats.png"
+    }
+  },
+  {
+    "name": "Rozar Lupical Expert Taunter",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/rozar-lupical-expert-taunter.png"
+    }
+  },
+  {
+    "name": "Senator Armstrong",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/senator-armstrong.png"
+    }
+  },
+  {
+    "name": "Sphinxs Calm Channeler",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/sphinxs-calm-channeler.png"
+    }
+  },
+  {
+    "name": "Spokeishere Word Manipulator",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/spokeishere-word-manipulator.png"
+    }
+  },
+  {
+    "name": "Steve Notch Creation",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/steve-notch-creation.png"
+    }
+  },
+  {
+    "name": "Sundowner Leader Of Desperado",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/sundowner-leader-of-desperado.png"
+    }
+  },
+  {
+    "name": "The Director",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/the-director.png"
+    }
+  },
+  {
+    "name": "The Ender Dragon",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/the-ender-dragon.png"
+    }
+  },
+  {
+    "name": "The Great Papyrus",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/the-great-papyrus.png"
+    }
+  },
+  {
+    "name": "The Seer",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/the-seer.png"
+    }
+  },
+  {
+    "name": "Traitor Lord",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/traitor-lord.png"
+    }
+  },
+  {
+    "name": "Vergil The Alpha And The Omega",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/vergil-the-alpha-and-the-omega.png"
+    }
+  },
+  {
+    "name": "Vi Piltover Enforcer",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/vi-piltover-enforcer.png"
+    }
+  },
+  {
+    "name": "Wemmbu The Bravest Warrior",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/wemmbu-the-bravest-warrior.png"
+    }
+  },
+  {
+    "name": "White Lady",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/white-lady.png"
+    }
+  },
+  {
+    "name": "X Borg Firaga Armor",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/x-borg-firaga-armor.png"
+    }
+  },
+  {
+    "name": "Alaska King Size Bed",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Alaska%20King%20Size%20Bed.png"
+    }
+  },
+  {
+    "name": "Awww Hell Nah!!!",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Awww%20Hell%20Nah%21%21%21.jpeg"
+    }
+  },
+  {
+    "name": "Back Form Injury",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Back%20Form%20Injury.jpeg"
+    }
+  },
+  {
+    "name": "Coincidence",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Coincidence.jpeg"
+    }
+  },
+  {
+    "name": "Comb the Desert",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Comb%20the%20Desert.png"
+    }
+  },
+  {
+    "name": "Critical  Misplay",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Critical%20%20Misplay.jpeg"
+    }
+  },
+  {
+    "name": "Dancing Granade",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Dancing%20Granade%20%281%29.jpg"
+    }
+  },
+  {
+    "name": "Dateko Iron Wall",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Dateko%20Iron%20Wall.jpg"
+    }
+  },
+  {
+    "name": "Dead Eye, Lethal Weapon",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Dead%20Eye%2C%20Lethal%20Weapon.jpeg"
+    }
+  },
+  {
+    "name": "Deadly Flourish",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Deadly%20Flourish.jpg"
+    }
+  },
+  {
+    "name": "Grizzly's Sloth",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Grizzly%27s%20Sloth.jpeg"
+    }
+  },
+  {
+    "name": "Inertial Drift",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Inertial%20Drift%20%283%29.jpg"
+    }
+  },
+  {
+    "name": "I’m going to turn into a truck now",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/I%E2%80%99m%20going%20to%20turn%20into%20a%20truck%20now%20%20%20%20%20%20%20%20%20%20.png"
+    }
+  },
+  {
+    "name": "Kratos Falling",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Kratos%20Falling.jpeg"
+    }
+  },
+  {
+    "name": "Last Moment of Glory",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Last%20Moment%20of%20Glory.jpeg"
+    }
+  },
+  {
+    "name": "Lo siento Wilson",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Lo%20siento%20Wilson.jpeg"
+    }
+  },
+  {
+    "name": "Mayonnaise on an Escalator (S.I.M.P.)",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Mayonnaise%20on%20an%20Escalator%20%28S.I.M.P.%29%20%283%29.png"
+    }
+  },
+  {
+    "name": "Medicine Pipe",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Medicine%20Pipe.jpeg"
+    }
+  },
+  {
+    "name": "Nuh Uh",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Nuh%20Uh.jpeg"
+    }
+  },
+  {
+    "name": "Pale Nails",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Pale%20Nails.jpeg"
+    }
+  },
+  {
+    "name": "Perfect Parry",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Perfect%20Parry.jpeg"
+    }
+  },
+  {
+    "name": "Plunging Strike",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Plunging%20Strike.jpeg"
+    }
+  },
+  {
+    "name": "Rune rage",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Rune%20rage.jpeg"
+    }
+  },
+  {
+    "name": "Seal of Approval",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Seal%20of%20Approval.png"
+    }
+  },
+  {
+    "name": "Serpent's Envy",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Serpent%27s%20Envy.jpeg"
+    }
+  },
+  {
+    "name": "Sharp Dart",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Sharp%20Dart.jpeg"
+    }
+  },
+  {
+    "name": "Silkspear",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Silkspear.jpeg"
+    }
+  },
+  {
+    "name": "Substitution",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Substitution.jpg"
+    }
+  },
+  {
+    "name": "Thread Storm",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Thread%20Storm.jpeg"
+    }
+  },
+  {
+    "name": "Topolino",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Topolino.png"
+    }
+  },
+  {
+    "name": "Try Not To Laugh",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Try%20Not%20To%20Laugh.jpeg"
+    }
+  },
+  {
+    "name": "Unatural Confidence",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Unatural%20Confidence.jpeg"
+    }
+  },
+  {
+    "name": "What's your Genda",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/What%27s%20your%20Genda.jpeg"
+    }
+  },
+  {
+    "name": "Biological Growth",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/biological-growth.png"
+    }
+  },
+  {
+    "name": "black blast",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/black%20blast.jpg"
+    }
+  },
+  {
+    "name": "blue blast",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/blue%20blast.jpg"
+    }
+  },
+  {
+    "name": "Definitely A Boss Fight",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/definitely-a-boss-fight.png"
+    }
+  },
+  {
+    "name": "Dont Look Back Or Far Ahead",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/dont-look-back-or-far-ahead.png"
+    }
+  },
+  {
+    "name": "Drunk Driving",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/drunk-driving.png"
+    }
+  },
+  {
+    "name": "Encrypted Command",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/encrypted-command.png"
+    }
+  },
+  {
+    "name": "flashbang",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/flashbang.jpg"
+    }
+  },
+  {
+    "name": "get in the car",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/get%20in%20the%20car.jpg"
+    }
+  },
+  {
+    "name": "Go And Dont Look Back",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/go-and-dont-look-back.png"
+    }
+  },
+  {
+    "name": "green blast",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/green%20blast.jpg"
+    }
+  },
+  {
+    "name": "gunslinger",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/gunslinger.png"
+    }
+  },
+  {
+    "name": "Mercy Or Fight",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/mercy-or-fight.png"
+    }
+  },
+  {
+    "name": "Nature Recall",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/nature-recall.png"
+    }
+  },
+  {
+    "name": "necro fusion",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/necro%20fusion.jpg"
+    }
+  },
+  {
+    "name": "Outstanding Issue",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/outstanding-issue.png"
+    }
+  },
+  {
+    "name": "Overcoming Yourself",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/overcoming-yourself.png"
+    }
+  },
+  {
+    "name": "pills",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/pills.jpg"
+    }
+  },
+  {
+    "name": "Qi Talisman Detonation",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/qi-talisman-detonation.png"
+    }
+  },
+  {
+    "name": "red blast",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/red%20blast.jpg"
+    }
+  },
+  {
+    "name": "royalguard",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/royalguard.png"
+    }
+  },
+  {
+    "name": "Show And Take",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/show-and-take.png"
+    }
+  },
+  {
+    "name": "sisifo",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/sisifo.jpg"
+    }
+  },
+  {
+    "name": "Steam Support",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/steam-support.png"
+    }
+  },
+  {
+    "name": "swordmaster",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/swordmaster.png"
+    }
+  },
+  {
+    "name": "trickster",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/trickster.png"
+    }
+  },
+  {
+    "name": "unbounded counter",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/unbounded%20counter.jpg"
+    }
+  },
+  {
+    "name": "white blast",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/white%20blast.jpg"
+    }
+  },
+  {
+    "name": "Andrea",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Planeswalker",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Planeswalker/Andrea.jpg"
+    }
+  },
+  {
+    "name": "Dirty Deeds Done Dirt Cheap",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Planeswalker",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Planeswalker/Dirty%20Deeds%20Done%20Dirt%20Cheap.jpeg"
+    }
+  },
+  {
+    "name": "Sans the Skeleton",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Planeswalker",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Planeswalker/Sans%20the%20Skeleton%20%281%29.png"
+    }
+  },
+  {
+    "name": "aldà",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Planeswalker",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Planeswalker/ald%C3%A0.jpg"
+    }
+  },
+  {
+    "name": "chetto",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Planeswalker",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Planeswalker/chetto.jpg"
+    }
+  },
+  {
+    "name": "diego",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Planeswalker",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Planeswalker/diego.jpg"
+    }
+  },
+  {
+    "name": "francesco",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Planeswalker",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Planeswalker/francesco.jpg"
+    }
+  },
+  {
+    "name": "furio",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Planeswalker",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Planeswalker/furio.jpg"
+    }
+  },
+  {
+    "name": "lisa",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Planeswalker",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Planeswalker/lisa.jpg"
+    }
+  },
+  {
+    "name": "signo",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Planeswalker",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Planeswalker/signo.jpg"
+    }
+  },
+  {
+    "name": "Absorbed in the Darkness",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/Absorbed%20in%20the%20Darkness.jpeg"
+    }
+  },
+  {
+    "name": "Another One",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/Another%20One.jpeg"
+    }
+  },
+  {
+    "name": "Briscola",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/Briscola.png"
+    }
+  },
+  {
+    "name": "Copy Strategy",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/Copy%20Strategy.jpeg"
+    }
+  },
+  {
+    "name": "Double or Nothing",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/Double%20or%20Nothing.jpeg"
+    }
+  },
+  {
+    "name": "Dragon's Wrath",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/Dragon%27s%20Wrath.jpeg"
+    }
+  },
+  {
+    "name": "Fight or Flight",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/Fight%20or%20Flight.png"
+    }
+  },
+  {
+    "name": "Fox's Greed",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/Fox%27s%20Greed.jpeg"
+    }
+  },
+  {
+    "name": "Goat's Lust",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/Goat%27s%20Lust.jpeg"
+    }
+  },
+  {
+    "name": "God is with Me!",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/God%20is%20with%20Me%21.jpeg"
+    }
+  },
+  {
+    "name": "Golden Scar",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/Golden%20Scar.jpeg"
+    }
+  },
+  {
+    "name": "Heated Rivalry",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/Heated%20Rivalry.jpeg"
+    }
+  },
+  {
+    "name": "Injection of Trenbolone",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/Injection%20of%20Trenbolone.jpeg"
+    }
+  },
+  {
+    "name": "Keep going",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/Keep%20going.jpeg"
+    }
+  },
+  {
+    "name": "Listen to John Pork",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/Listen%20to%20John%20Pork.jpeg"
+    }
+  },
+  {
+    "name": "Nostalgic Times",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/Nostalgic%20Times.jpeg"
+    }
+  },
+  {
+    "name": "PK Fire",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/PK%20Fire.jpeg"
+    }
+  },
+  {
+    "name": "Reaching La Peace",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/Reaching%20La%20Peace.jpeg"
+    }
+  },
+  {
+    "name": "Substitute",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/Substitute.jpg"
+    }
+  },
+  {
+    "name": "Training Together",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/Training%20Together.jpeg"
+    }
+  },
+  {
+    "name": "Travel in the Map",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/Travel%20in%20the%20Map.jpeg"
+    }
+  },
+  {
+    "name": "Vengo a Empeñar a Mi Hijo_",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/Vengo%20a%20Empe%C3%B1ar%20a%20Mi%20Hijo_.png"
+    }
+  },
+  {
+    "name": "A Storm Is Approaching",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/a-storm-is-approaching.png"
+    }
+  },
+  {
+    "name": "Ban Your Main",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/ban-your-main.png"
+    }
+  },
+  {
+    "name": "Decaded Reclamation",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/decaded-reclamation.png"
+    }
+  },
+  {
+    "name": "Doktor Turn Off My Pain Inhibitors",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/doktor-turn-off-my-pain-inhibitors.png"
+    }
+  },
+  {
+    "name": "Faithless Rummaging",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/faithless-rummaging.png"
+    }
+  },
+  {
+    "name": "Financial Irresponsible",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/financial-irresponsible.png"
+    }
+  },
+  {
+    "name": "Getting Ahead",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/getting-ahead.png"
+    }
+  },
+  {
+    "name": "Gold Lead",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/gold-lead.png"
+    }
+  },
+  {
+    "name": "growth",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/growth.png"
+    }
+  },
+  {
+    "name": "I Always Come Back",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/i-always-come-back.png"
+    }
+  },
+  {
+    "name": "Keep Comboing",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/keep-comboing.png"
+    }
+  },
+  {
+    "name": "Last Command",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/last-command.png"
+    }
+  },
+  {
+    "name": "Lucky Streak",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/lucky-streak.png"
+    }
+  },
+  {
+    "name": "mambosis",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/mambosis.png"
+    }
+  },
+  {
+    "name": "Natural Law",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/natural-law.png"
+    }
+  },
+  {
+    "name": "Perfect Dap",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/perfect-dap.png"
+    }
+  },
+  {
+    "name": "Reckless Incoursion",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/reckless-incoursion.png"
+    }
+  },
+  {
+    "name": "Respawn The Ender Dragon",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/respawn-the-ender-dragon.png"
+    }
+  },
+  {
+    "name": "Returned From The Ashes",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/returned-from-the-ashes.png"
+    }
+  },
+  {
+    "name": "Search For A Sign",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/search-for-a-sign.png"
+    }
+  },
+  {
+    "name": "Snail Projection",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/snail-projection.png"
+    }
+  },
+  {
+    "name": "Time Walk From Temu",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/time-walk-from-temu.png"
+    }
+  },
+  {
+    "name": "timereset",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/timereset.png"
+    }
+  },
+  {
+    "name": "Witness The Limit",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/witness-the-limit.png"
+    }
+  },
+  {
+    "name": "Yamatos Awakening",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/yamatos-awakening.png"
+    }
+  },
+  {
+    "name": "Abzan's Biome",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Abzan%27s%20Biome.jpeg"
+    }
+  },
+  {
+    "name": "Azorius Border",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Azorius%20Border.jpeg"
+    }
+  },
+  {
+    "name": "Bant's Biome",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Bant%27s%20Biome.jpeg"
+    }
+  },
+  {
+    "name": "Boros Border",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Boros%20Border.jpeg"
+    }
+  },
+  {
+    "name": "Bowser's Castle",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Bowser%27s%20Castle.jpeg"
+    }
+  },
+  {
+    "name": "DK's Snowboard Cross",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/DK%27s%20Snowboard%20Cross.jpeg"
+    }
+  },
+  {
+    "name": "DS Desert Hills",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/DS%20Desert%20Hills.jpeg"
+    }
+  },
+  {
+    "name": "DS Peach Gardens",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/DS%20Peach%20Gardens.jpeg"
+    }
+  },
+  {
+    "name": "DS Yoshi Falls",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/DS%20Yoshi%20Falls.jpeg"
+    }
+  },
+  {
+    "name": "Dimir Border",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Dimir%20Border.jpeg"
+    }
+  },
+  {
+    "name": "Elfhelm",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Elfhelm.jpeg"
+    }
+  },
+  {
+    "name": "Esper's Biome",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Esper%27s%20Biome.jpeg"
+    }
+  },
+  {
+    "name": "Golgari Border",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Golgari%20Border.jpeg"
+    }
+  },
+  {
+    "name": "Grand Prix",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Grand%20Prix.jpg"
+    }
+  },
+  {
+    "name": "Grixis's Biome",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Grixis%27s%20Biome.jpeg"
+    }
+  },
+  {
+    "name": "Gruul Border",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Gruul%20Border.jpeg"
+    }
+  },
+  {
+    "name": "Hidden Leaf Village",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Hidden%20Leaf%20Village.jpeg"
+    }
+  },
+  {
+    "name": "Hueco Mundo",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Hueco%20Mundo.jpeg"
+    }
+  },
+  {
+    "name": "Israel",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Israel.png"
+    }
+  },
+  {
+    "name": "Izzet Border",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Izzet%20Border.jpeg"
+    }
+  },
+  {
+    "name": "Jeskai's Biome",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Jeskai%27s%20Biome.jpeg"
+    }
+  },
+  {
+    "name": "Jund's Biome",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Jund%27s%20Biome.jpeg"
+    }
+  },
+  {
+    "name": "Maple Treeway",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Maple%20Treeway.jpeg"
+    }
+  },
+  {
+    "name": "Mardu's Biome",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Mardu%27s%20Biome.jpeg"
+    }
+  },
+  {
+    "name": "Mishra_s_Saga",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Mishra_s_Saga.jpeg"
+    }
+  },
+  {
+    "name": "Moo Moo Meadows",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Moo%20Moo%20Meadows.jpeg"
+    }
+  },
+  {
+    "name": "Moonwiew Highway",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Moonwiew%20Highway.jpeg"
+    }
+  },
+  {
+    "name": "Mushroom Gorge",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Mushroom%20Gorge.jpeg"
+    }
+  },
+  {
+    "name": "Naya's Biome",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Naya%27s%20Biome.jpeg"
+    }
+  },
+  {
+    "name": "Orzhov Border",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Orzhov%20Border.jpeg"
+    }
+  },
+  {
+    "name": "Palestine",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Palestine.png"
+    }
+  },
+  {
+    "name": "Perfect Mana Base",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Perfect%20Mana%20Base.jpeg"
+    }
+  },
+  {
+    "name": "Pianura Padana",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Pianura%20Padana.jpeg"
+    }
+  },
+  {
+    "name": "Rainbow Road",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Rainbow%20Road%20%281%29.jpeg"
+    }
+  },
+  {
+    "name": "Rakdos Border",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Rakdos%20Border.jpeg"
+    }
+  },
+  {
+    "name": "Seism",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Seism.png"
+    }
+  },
+  {
+    "name": "Selesnya Border",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Selesnya%20Border.jpeg"
+    }
+  },
+  {
+    "name": "Simic Border",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Simic%20Border.jpeg"
+    }
+  },
+  {
+    "name": "Sultai's Biome",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Sultai%27s%20Biome.jpeg"
+    }
+  },
+  {
+    "name": "Supermercati Tosano",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Supermercati%20Tosano.jpeg"
+    }
+  },
+  {
+    "name": "Temur's Biome",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Temur%27s%20Biome.jpeg"
+    }
+  },
+  {
+    "name": "The Demon World",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/The%20Demon%20World.jpeg"
+    }
+  },
+  {
+    "name": "Tracen Academy",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Tracen%20Academy.jpeg"
+    }
+  },
+  {
+    "name": "Wario's Gold Mine",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Wario%27s%20Gold%20Mine.jpeg"
+    }
+  },
+  {
+    "name": "Alds House",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/alds-house.png"
+    }
+  },
+  {
+    "name": "Arcane Tower",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/arcane-tower.png"
+    }
+  },
+  {
+    "name": "Astral Fjord",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/astral-fjord.png"
+    }
+  },
+  {
+    "name": "Bilewater Citadels Shadow",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/bilewater-citadels-shadow.png"
+    }
+  },
+  {
+    "name": "Bivouac Tower",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/bivouac-tower.png"
+    }
+  },
+  {
+    "name": "Chettos House",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/chettos-house.png"
+    }
+  },
+  {
+    "name": "Crown Valley",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/crown-valley.png"
+    }
+  },
+  {
+    "name": "Crumbling Tower",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/crumbling-tower.png"
+    }
+  },
+  {
+    "name": "Cryptic Cove",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/cryptic-cove.png"
+    }
+  },
+  {
+    "name": "Floating Spire",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/floating-spire.png"
+    }
+  },
+  {
+    "name": "Francescos House",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/francescos-house.png"
+    }
+  },
+  {
+    "name": "Furinis House",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/furinis-house.png"
+    }
+  },
+  {
+    "name": "Jungle Tower",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/jungle-tower.png"
+    }
+  },
+  {
+    "name": "Moras House",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/moras-house.png"
+    }
+  },
+  {
+    "name": "Mystic Tower",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/mystic-tower.png"
+    }
+  },
+  {
+    "name": "Nomad Tower",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/nomad-tower.png"
+    }
+  },
+  {
+    "name": "Opulent Tower",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/opulent-tower.png"
+    }
+  },
+  {
+    "name": "Saccomans Mansion",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/saccomans-mansion.png"
+    }
+  },
+  {
+    "name": "Sandsteppe Tower",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/sandsteppe-tower.png"
+    }
+  },
+  {
+    "name": "Savage Tower",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/savage-tower.png"
+    }
+  },
+  {
+    "name": "Scan2Go Track",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/scan2go-track.png"
+    }
+  },
+  {
+    "name": "Seaside Tower",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/seaside-tower.png"
+    }
+  },
+  {
+    "name": "Starfall Lake",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/starfall-lake.png"
+    }
+  },
+  {
+    "name": "Starlight Bay",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/starlight-bay.png"
+    }
+  },
+  {
+    "name": "Starlight Hollow",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/starlight-hollow.png"
+    }
+  },
+  {
+    "name": "Sunken Bloom",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/sunken-bloom.png"
+    }
+  },
+  {
+    "name": "Sunlit Reach",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/sunlit-reach.png"
+    }
+  },
+  {
+    "name": "undertale",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/undertale.png"
+    }
+  },
+  {
+    "name": "Verdant Pass",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/verdant-pass.png"
+    }
+  }
+]
+[MainSlot]
+1 AE86 Trueno
+1 Apecar
+1 Berserk Armor
+1 Crest of the Architect
+1 Crest of the Beast
+1 Crest of the Hunter
+1 Crest of the Reaper
+1 Crest of the Shaman
+1 Crest of the Wanderer
+1 Crest of the Witch
+1 Drain Fafnir
+1 Elytra
+1 Lost Longinus
+1 Mob Spawner
+1 Monsuno
+1 Ocarina of Time
+1 Subaru Baracca
+1 The British Empire
+1 The Triforce
+1 Totally Normal Box
+1 Victory Valkyrie
+1 Wild Wyvern
+1 XenoXcalibur
+1 Chalice Of Eternal Rot
+1 Chalice Of Fluid Mutation
+1 Chalice Of The Ferina Root Ball
+1 Chalice Of The Fiery Rite
+1 Chalice Of The Funeral Oath
+1 Chalice Of The Solar Spear
+1 Chalice Of The Vital Seed
+1 Devotion Mox
+1 Galvanic Spark Chalice
+1 Inked Shadow Chalice
+1 Insight Core
+1 Master Sword
+1 Mox Netherite
+1 Mox Quartz
+1 Nature Core
+1 Not A Black Lotus Or A Lotus Petal
+1 nuke
+1 Orbital Strike Cannon
+1 Sacred Core
+1 Suspended Blue Chalice
+1 The Multiverse Tree
+1 unkwon mox
+1 Unstable Economy
+1 Void Core
+1 Volcanic Core
+1 Lan Party
+1 Aatrox, Darkin Blade
+1 Agnes Tachyon
+1 Akali, Rogue Assassin
+1 Akshan, Rogue Sentinel
+1 Ambessa, Matriarch of War
+1 Amon, Go Nagai’s Devilman
+1 Anahori Simon
+1 Anastasya, Cryo Archon
+1 Aphelios, Weapon of the Faithful
+1 Arthur Morgan
+1 Azir, Emperor of the Sands
+1 Badang, Protector of the Ocean
+1 Biological Researcher
+1 Blaster Blade
+1 Bob Ross, Beloved Painter
+1 Briar, Restrained Hunger
+1 Columbina, Nod-Krai Saviour
+1 Dark Link
+1 Dragonic Overlord
+1 The Dung Defender
+1 Eevee, Multifaced Vulpine
+1 Eigong
+1 Evil Nature
+1 Faker, Unkillable Demon King
+1 False Knight
+1 Feldon
+1 Five Colossal Dreadmaws
+1 Flowey The Flower
+1 Franz Hermann
+1 Fuji Kiseki, Phantom Triple Crown
+1 Furina, Hydro Archon
+1 Ganondorf, Great King of Evil
+1 Giorgio
+1 Gold Ship
+1 Grand Mother Silk
+1 Green Prince, Clover Dancer
+1 Troupe Master Grimm
+1 Haru Urara
+1 Hianata Shoyo
+1 IMG-20261024-WA0003
+1 Hoshimi Miyabi Void Hunter
+1 Il Mona
+1 Incubo Talebano
+1 Irelia, Blade Dancer
+1 It That Tells a Story
+1 Jhin, the Virtuoso
+1 John Marston,
+1 Jungle Pocket, Kiseki's Redemption
+1 Kageyama Tobio
+1 Kai'sa, Daughter of the Void
+1 Kamina, Fearless Demon Leader
+1 IMG-20261028-WA0004
+1 King Halo
+1 King Julien
+1 Kitasan Black, Everyone's Favorite
+1 Kotaro Bokuto
+1 Lace, Child Spun Mad
+1 Lee Sin, Blind Monk
+1 Link, Hero of Time
+1 Link-1
+1 Lozenge Magus
+1 Maguu Kenki
+1 Malon
+1 Manhattan Cafe, Jet Black Phantom
+1 Matikanetannhauser A.K.A. _Mambo_
+1 Mavuika, Pyro Archom
+1 Mishra
+1 Nahida, Dendro Archon
+1 Nasus, Curator of the Sands
+1 Nice Nature
+1 Nicola
+1 Noelle(genshin)
+1 Obamna
+1 Oguri Cap, Hungry Eater
+1 Po, Dragon Warrior
+1 Primal Aspid
+1 Raiden Shogun, Electro Archon
+1 Razor, Legend of Wolvendom
+1 Rell, Iron Maiden
+1 Schilvio
+1 Shadow Wizard Money Gang
+1 Shakra, Ringwielder
+1 Sherma, Little Pilgrim
+1 Skye, Great Reclaimer
+1 Smolder, Fiery Fledgling
+1 Soul Master
+1 Stay Gold, Terrorist
+1 Syndra, the Dark Sovereign
+1 T.M. Opera O
+1 Talon, Blade's Shadow
+1 Teemo, Swift Scout
+1 Terrifying fish
+1 The Gamer Girl
+1 IMG-20261024-WA0002
+1 Tokai Teio, Miracle Horse
+1 Trobbio, Master of the Stage
+1 Undyne Royal Guard
+1 Urza and Mishra
+1 Venti, Anemo Archon
+1 Viego, Ruined King
+1 Wide Putin
+1 Yasuo, Unforgiven
+1 Yi, Solarians' Hope
+1 Yunara, Unbroken Faith
+1 Zelda, Princess of Destiny
+1 Zeri, Spark of Zaun
+1 Zhongli, Geo Archon
+1 Zote The Mighty
+1 Absolute Radiance
+1 Alphys Royal Scientist
+1 Asgore Dreemurr
+1 Ashe Frost Archer
+1 Ashswag Leader Of The Invisible Mafia
+1 Asriel Dreemurr
+1 Aurora Witch Between Worlds
+1 Blade Wolf If Prototype Lq 84I
+1 Broken Vessel
+1 Brother Oro  Mato
+1 Bt 7274
+1 Carmelita Skarrsinger
+1 Charles Indigenous Rescuer
+1 Clownpierce King Of The Nether
+1 Cornifer Map Expert
+1 D3Rlord3 The One Who Deceive God
+1 Dante Sparda Successor
+1 Dutch Van Der Linde
+1 Evelynn Agonys Embrace
+1 Ezreal Prodigal Explorer
+1 Fencing Fire Ferret
+1 Fiora Grand Duelist
+1 Flamefrags Immortal Demon
+1 Great Nailsage Sly
+1 griselbranch
+1 grub
+1 Hornet Hero Of Pharloom
+1 Iselda Map Merchant
+1 Jetstream Sam
+1 Kalea Surging Wave
+1 Lettucek Leader Of Law
+1 Lifes Light
+1 Markoth Dream Warriors
+1 Mettaton Ex
+1 Mistral Ltranger
+1 Monsoon Cyborg Ninja
+1 Nero Knight Of Order Of The Sword
+1 Ori Spirit Tree Protector
+1 pablo
+1 Parrotx2 Unstable Genius
+1 Paul Petta Maniac Inventor
+1 Quirrel Monomon Apprendice
+1 Raiden White Devil
+1 Redgi King Of Rats
+1 Rozar Lupical Expert Taunter
+1 Senator Armstrong
+1 Sphinxs Calm Channeler
+1 Spokeishere Word Manipulator
+1 Steve Notch Creation
+1 Sundowner Leader Of Desperado
+1 The Director
+1 The Ender Dragon
+1 The Great Papyrus
+1 The Seer
+1 Traitor Lord
+1 Vergil The Alpha And The Omega
+1 Vi Piltover Enforcer
+1 Wemmbu The Bravest Warrior
+1 White Lady
+1 X Borg Firaga Armor
+1 Alaska King Size Bed
+1 Awww Hell Nah!!!
+1 Back Form Injury
+1 Coincidence
+1 Comb the Desert
+1 Critical  Misplay
+1 Dancing Granade
+1 Dateko Iron Wall
+1 Dead Eye, Lethal Weapon
+1 Deadly Flourish
+1 Grizzly's Sloth
+1 Inertial Drift
+1 I’m going to turn into a truck now
+1 Kratos Falling
+1 Last Moment of Glory
+1 Lo siento Wilson
+1 Mayonnaise on an Escalator (S.I.M.P.)
+1 Medicine Pipe
+1 Nuh Uh
+1 Pale Nails
+1 Perfect Parry
+1 Plunging Strike
+1 Rune rage
+1 Seal of Approval
+1 Serpent's Envy
+1 Sharp Dart
+1 Silkspear
+1 Substitution
+1 Thread Storm
+1 Topolino
+1 Try Not To Laugh
+1 Unatural Confidence
+1 What's your Genda
+1 Biological Growth
+1 black blast
+1 blue blast
+1 Definitely A Boss Fight
+1 Dont Look Back Or Far Ahead
+1 Drunk Driving
+1 Encrypted Command
+1 flashbang
+1 get in the car
+1 Go And Dont Look Back
+1 green blast
+1 gunslinger
+1 Mercy Or Fight
+1 Nature Recall
+1 necro fusion
+1 Outstanding Issue
+1 Overcoming Yourself
+1 pills
+1 Qi Talisman Detonation
+1 red blast
+1 royalguard
+1 Show And Take
+1 sisifo
+1 Steam Support
+1 swordmaster
+1 trickster
+1 unbounded counter
+1 white blast
+1 Andrea
+1 Dirty Deeds Done Dirt Cheap
+1 Sans the Skeleton
+1 aldà
+1 chetto
+1 diego
+1 francesco
+1 furio
+1 lisa
+1 signo
+1 Absorbed in the Darkness
+1 Another One
+1 Briscola
+1 Copy Strategy
+1 Double or Nothing
+1 Dragon's Wrath
+1 Fight or Flight
+1 Fox's Greed
+1 Goat's Lust
+1 God is with Me!
+1 Golden Scar
+1 Heated Rivalry
+1 Injection of Trenbolone
+1 Keep going
+1 Listen to John Pork
+1 Nostalgic Times
+1 PK Fire
+1 Reaching La Peace
+1 Substitute
+1 Training Together
+1 Travel in the Map
+1 Vengo a Empeñar a Mi Hijo_
+1 A Storm Is Approaching
+1 Ban Your Main
+1 Decaded Reclamation
+1 Doktor Turn Off My Pain Inhibitors
+1 Faithless Rummaging
+1 Financial Irresponsible
+1 Getting Ahead
+1 Gold Lead
+1 growth
+1 I Always Come Back
+1 Keep Comboing
+1 Last Command
+1 Lucky Streak
+1 mambosis
+1 Natural Law
+1 Perfect Dap
+1 Reckless Incoursion
+1 Respawn The Ender Dragon
+1 Returned From The Ashes
+1 Search For A Sign
+1 Snail Projection
+1 Time Walk From Temu
+1 timereset
+1 Witness The Limit
+1 Yamatos Awakening
+1 Abzan's Biome
+1 Azorius Border
+1 Bant's Biome
+1 Boros Border
+1 Bowser's Castle
+1 DK's Snowboard Cross
+1 DS Desert Hills
+1 DS Peach Gardens
+1 DS Yoshi Falls
+1 Dimir Border
+1 Elfhelm
+1 Esper's Biome
+1 Golgari Border
+1 Grand Prix
+1 Grixis's Biome
+1 Gruul Border
+1 Hidden Leaf Village
+1 Hueco Mundo
+1 Israel
+1 Izzet Border
+1 Jeskai's Biome
+1 Jund's Biome
+1 Maple Treeway
+1 Mardu's Biome
+1 Mishra_s_Saga
+1 Moo Moo Meadows
+1 Moonwiew Highway
+1 Mushroom Gorge
+1 Naya's Biome
+1 Orzhov Border
+1 Palestine
+1 Perfect Mana Base
+1 Pianura Padana
+1 Rainbow Road
+1 Rakdos Border
+1 Seism
+1 Selesnya Border
+1 Simic Border
+1 Sultai's Biome
+1 Supermercati Tosano
+1 Temur's Biome
+1 The Demon World
+1 Tracen Academy
+1 Wario's Gold Mine
+1 Alds House
+1 Arcane Tower
+1 Astral Fjord
+1 Bilewater Citadels Shadow
+1 Bivouac Tower
+1 Chettos House
+1 Crown Valley
+1 Crumbling Tower
+1 Cryptic Cove
+1 Floating Spire
+1 Francescos House
+1 Furinis House
+1 Jungle Tower
+1 Moras House
+1 Mystic Tower
+1 Nomad Tower
+1 Opulent Tower
+1 Saccomans Mansion
+1 Sandsteppe Tower
+1 Savage Tower
+1 Scan2Go Track
+1 Seaside Tower
+1 Starfall Lake
+1 Starlight Bay
+1 Starlight Hollow
+1 Sunken Bloom
+1 Sunlit Reach
+1 undertale
+1 Verdant Pass
