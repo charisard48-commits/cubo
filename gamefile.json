@@ -1,7 +1,7 @@
 {
   "name": "Cubo Custom MTG",
   "cardRotation": 90,
-  "customHelp": "COMANDI RAPIDI MTG:\n- Clic sinistro su una carta in mano: la gioca automaticamente (Terre -> Zona Terre, Permanenti -> Campo, Istantanei/Stregonerie -> Pila).\n- Clic su una carta in Pila: la risolve mandandola al Cimitero.\n- Tasto T / Doppio clic: TAP / UNTAP (90°).\n- Tasto F / Menu carta: Gira carta (per le carte Bifronte).\n- Menu rapido su una carta: Crea Pedina (Token/Evoluzioni di Eevee) o trascina segnalini +1/+1, -1/-1, Fedeltà.",
+  "customHelp": "COMANDI RAPIDI MTG:\n- Clic sinistro su una carta in mano: la gioca sul campo.\n- Tasto T / Doppio clic: TAP / UNTAP (90°).\n- Tasto F / Menu carta: Gira carta (per le carte Bifronte).\n- Menu rapido su una carta: Crea Pedina (Token/Evoluzioni di Eevee) o trascina segnalini +1/+1, -1/-1, Fedeltà, Tassa Comandante.",
   "deckBuilding": {
     "mainFilters": ["type", "cost"],
     "formats": [
@@ -48,47 +48,15 @@
           "content": [
             {
               "section": "Battlefield"
-            },
-            {
-              "section": "Lands"
             }
           ]
         },
         "sectionsDict": {
           "Battlefield": {
-            "displayedTitle": "Campo di Battaglia",
+            "displayedTitle": "",
             "isHidden": "no",
             "height": "LARGE",
             "alignment": "CENTER"
-          },
-          "Lands": {
-            "displayedTitle": "Terre & Mana",
-            "isHidden": "no",
-            "height": "SMALL",
-            "alignment": "LEFT"
-          },
-          "Hand": {
-            "autoPlayFromHand": {
-              "Creature": "Battlefield",
-              "Artifact": "Battlefield",
-              "Enchantment": "Battlefield",
-              "Planeswalker": "Battlefield",
-              "Battle": "Battlefield",
-              "Land": "Lands",
-              "Instant": "Stack",
-              "Sorcery": "Stack"
-            }
-          },
-          "Stack": {
-            "autoPlayFromStack": {
-              "Instant": "Discard",
-              "Sorcery": "Discard",
-              "Creature": "Battlefield",
-              "Artifact": "Battlefield",
-              "Enchantment": "Battlefield",
-              "Planeswalker": "Battlefield",
-              "Battle": "Battlefield"
-            }
           }
         }
       }
@@ -117,6 +85,11 @@
           "id": "loyalty",
           "name": "Fedeltà / Carica",
           "image": "https://game-icons.net/icons/ffffff/000000/1x1/lorc/shield.png"
+        },
+        {
+          "id": "tax",
+          "name": "Tassa Comandante (2)",
+          "image": "https://game-icons.net/icons/ffffff/000000/1x1/delapouite/crown.png"
         }
       ],
       "sections": {
@@ -125,61 +98,15 @@
           "content": [
             {
               "section": "Battlefield"
-            },
-            {
-              "direction": "row",
-              "content": [
-                {
-                  "section": "Lands"
-                },
-                {
-                  "section": "CommandZone"
-                }
-              ]
             }
           ]
         },
         "sectionsDict": {
           "Battlefield": {
-            "displayedTitle": "Campo di Battaglia",
+            "displayedTitle": "",
             "isHidden": "no",
             "height": "LARGE",
             "alignment": "CENTER"
-          },
-          "Lands": {
-            "displayedTitle": "Terre & Mana",
-            "isHidden": "no",
-            "height": "SMALL",
-            "alignment": "LEFT"
-          },
-          "CommandZone": {
-            "displayedTitle": "Zona Comando",
-            "isHidden": "no",
-            "height": "SMALL",
-            "alignment": "CENTER"
-          },
-          "Hand": {
-            "autoPlayFromHand": {
-              "Creature": "Battlefield",
-              "Artifact": "Battlefield",
-              "Enchantment": "Battlefield",
-              "Planeswalker": "Battlefield",
-              "Battle": "Battlefield",
-              "Land": "Lands",
-              "Instant": "Stack",
-              "Sorcery": "Stack"
-            }
-          },
-          "Stack": {
-            "autoPlayFromStack": {
-              "Instant": "Discard",
-              "Sorcery": "Discard",
-              "Creature": "Battlefield",
-              "Artifact": "Battlefield",
-              "Enchantment": "Battlefield",
-              "Planeswalker": "Battlefield",
-              "Battle": "Battlefield"
-            }
           }
         }
       }
@@ -196,3 +123,4 @@
     "cardBackColor": "#1b1410"
   }
 }
+```[cite: 1]
