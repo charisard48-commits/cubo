@@ -21,7 +21,7 @@
         "name": "Apecar",
         "type": "Artifact",
         "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Artefatti/Apecar.jpg"
+        "image": "https://charisard48-commits.github.io/cubo/Artefatti/Apecar.png"
       }
     },
     "name": "Apecar",
@@ -40,6 +40,111 @@
       }
     },
     "name": "Berserk Armor",
+    "type": "Artifact",
+    "cost": 0,
+    "isToken": false
+  },
+  "artifact_chalice_of_eternal_rot": {
+    "id": "artifact_chalice_of_eternal_rot",
+    "face": {
+      "front": {
+        "name": "Chalice of Eternal Rot",
+        "type": "Artifact",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Artefatti/Chalice%20of%20Eternal%20Rot.png"
+      }
+    },
+    "name": "Chalice of Eternal Rot",
+    "type": "Artifact",
+    "cost": 0,
+    "isToken": false
+  },
+  "artifact_chalice_of_fluid_mutation": {
+    "id": "artifact_chalice_of_fluid_mutation",
+    "face": {
+      "front": {
+        "name": "Chalice of Fluid Mutation",
+        "type": "Artifact",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Artefatti/Chalice%20of%20Fluid%20Mutation%20%281%29.png"
+      }
+    },
+    "name": "Chalice of Fluid Mutation",
+    "type": "Artifact",
+    "cost": 0,
+    "isToken": false
+  },
+  "artifact_chalice_of_the_ferina_root_ball": {
+    "id": "artifact_chalice_of_the_ferina_root_ball",
+    "face": {
+      "front": {
+        "name": "Chalice of the Ferina Root Ball",
+        "type": "Artifact",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Artefatti/Chalice%20of%20the%20Ferina%20Root%20Ball.png"
+      }
+    },
+    "name": "Chalice of the Ferina Root Ball",
+    "type": "Artifact",
+    "cost": 0,
+    "isToken": false
+  },
+  "artifact_chalice_of_the_fiery_rite": {
+    "id": "artifact_chalice_of_the_fiery_rite",
+    "face": {
+      "front": {
+        "name": "Chalice of the Fiery Rite",
+        "type": "Artifact",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Artefatti/Chalice%20of%20the%20Fiery%20Rite%20%281%29.png"
+      }
+    },
+    "name": "Chalice of the Fiery Rite",
+    "type": "Artifact",
+    "cost": 0,
+    "isToken": false
+  },
+  "artifact_chalice_of_the_funeral_oath": {
+    "id": "artifact_chalice_of_the_funeral_oath",
+    "face": {
+      "front": {
+        "name": "Chalice of the Funeral Oath",
+        "type": "Artifact",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Artefatti/Chalice%20of%20the%20Funeral%20Oath.png"
+      }
+    },
+    "name": "Chalice of the Funeral Oath",
+    "type": "Artifact",
+    "cost": 0,
+    "isToken": false
+  },
+  "artifact_chalice_of_the_solar_spear": {
+    "id": "artifact_chalice_of_the_solar_spear",
+    "face": {
+      "front": {
+        "name": "Chalice of the Solar Spear",
+        "type": "Artifact",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Artefatti/Chalice%20of%20the%20Solar%20Spear.png"
+      }
+    },
+    "name": "Chalice of the Solar Spear",
+    "type": "Artifact",
+    "cost": 0,
+    "isToken": false
+  },
+  "artifact_chalice_of_the_vital_seed": {
+    "id": "artifact_chalice_of_the_vital_seed",
+    "face": {
+      "front": {
+        "name": "Chalice of the Vital Seed",
+        "type": "Artifact",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Artefatti/Chalice%20of%20the%20Vital%20Seed.png"
+      }
+    },
+    "name": "Chalice of the Vital Seed",
     "type": "Artifact",
     "cost": 0,
     "isToken": false
@@ -179,6 +284,51 @@
     "cost": 0,
     "isToken": false
   },
+  "artifact_galvanic_spark_chalice": {
+    "id": "artifact_galvanic_spark_chalice",
+    "face": {
+      "front": {
+        "name": "Galvanic Spark Chalice",
+        "type": "Artifact",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Artefatti/Galvanic%20Spark%20Chalice.png"
+      }
+    },
+    "name": "Galvanic Spark Chalice",
+    "type": "Artifact",
+    "cost": 0,
+    "isToken": false
+  },
+  "artifact_inked_shadow_chalice": {
+    "id": "artifact_inked_shadow_chalice",
+    "face": {
+      "front": {
+        "name": "Inked Shadow Chalice",
+        "type": "Artifact",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Artefatti/Inked%20Shadow%20Chalice.png"
+      }
+    },
+    "name": "Inked Shadow Chalice",
+    "type": "Artifact",
+    "cost": 0,
+    "isToken": false
+  },
+  "artifact_insight_core": {
+    "id": "artifact_insight_core",
+    "face": {
+      "front": {
+        "name": "Insight Core",
+        "type": "Artifact",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Artefatti/Insight%20Core.png"
+      }
+    },
+    "name": "Insight Core",
+    "type": "Artifact",
+    "cost": 0,
+    "isToken": false
+  },
   "artifact_lost_longinus": {
     "id": "artifact_lost_longinus",
     "face": {
@@ -224,6 +374,21 @@
     "cost": 0,
     "isToken": false
   },
+  "artifact_nature_core": {
+    "id": "artifact_nature_core",
+    "face": {
+      "front": {
+        "name": "Nature Core",
+        "type": "Artifact",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Artefatti/Nature%20Core.png"
+      }
+    },
+    "name": "Nature Core",
+    "type": "Artifact",
+    "cost": 0,
+    "isToken": false
+  },
   "artifact_ocarina_of_time": {
     "id": "artifact_ocarina_of_time",
     "face": {
@@ -235,6 +400,21 @@
       }
     },
     "name": "Ocarina of Time",
+    "type": "Artifact",
+    "cost": 0,
+    "isToken": false
+  },
+  "artifact_sacred_core": {
+    "id": "artifact_sacred_core",
+    "face": {
+      "front": {
+        "name": "Sacred Core",
+        "type": "Artifact",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Artefatti/Sacred%20Core.png"
+      }
+    },
+    "name": "Sacred Core",
     "type": "Artifact",
     "cost": 0,
     "isToken": false
@@ -254,6 +434,21 @@
     "cost": 0,
     "isToken": false
   },
+  "artifact_suspended_blue_chalice": {
+    "id": "artifact_suspended_blue_chalice",
+    "face": {
+      "front": {
+        "name": "Suspended Blue Chalice",
+        "type": "Artifact",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Artefatti/Suspended%20Blue%20Chalice.png"
+      }
+    },
+    "name": "Suspended Blue Chalice",
+    "type": "Artifact",
+    "cost": 0,
+    "isToken": false
+  },
   "artifact_the_british_empire": {
     "id": "artifact_the_british_empire",
     "face": {
@@ -261,7 +456,7 @@
         "name": "The British Empire",
         "type": "Artifact",
         "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Artefatti/The%20British%20Empire%20%282%29.png"
+        "image": "https://charisard48-commits.github.io/cubo/Artefatti/The%20British%20Empire%20%283%29.png"
       }
     },
     "name": "The British Empire",
@@ -314,6 +509,36 @@
     "cost": 0,
     "isToken": false
   },
+  "artifact_void_core": {
+    "id": "artifact_void_core",
+    "face": {
+      "front": {
+        "name": "Void Core",
+        "type": "Artifact",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Artefatti/Void%20Core.png"
+      }
+    },
+    "name": "Void Core",
+    "type": "Artifact",
+    "cost": 0,
+    "isToken": false
+  },
+  "artifact_volcanic_core": {
+    "id": "artifact_volcanic_core",
+    "face": {
+      "front": {
+        "name": "Volcanic Core",
+        "type": "Artifact",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Artefatti/Volcanic%20Core.png"
+      }
+    },
+    "name": "Volcanic Core",
+    "type": "Artifact",
+    "cost": 0,
+    "isToken": false
+  },
   "artifact_wild_wyvern": {
     "id": "artifact_wild_wyvern",
     "face": {
@@ -344,111 +569,6 @@
     "cost": 0,
     "isToken": false
   },
-  "artifact_chalice_of_eternal_rot": {
-    "id": "artifact_chalice_of_eternal_rot",
-    "face": {
-      "front": {
-        "name": "Chalice Of Eternal Rot",
-        "type": "Artifact",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Artefatti/chalice-of-eternal-rot.png"
-      }
-    },
-    "name": "Chalice Of Eternal Rot",
-    "type": "Artifact",
-    "cost": 0,
-    "isToken": false
-  },
-  "artifact_chalice_of_fluid_mutation": {
-    "id": "artifact_chalice_of_fluid_mutation",
-    "face": {
-      "front": {
-        "name": "Chalice Of Fluid Mutation",
-        "type": "Artifact",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Artefatti/chalice-of-fluid-mutation.png"
-      }
-    },
-    "name": "Chalice Of Fluid Mutation",
-    "type": "Artifact",
-    "cost": 0,
-    "isToken": false
-  },
-  "artifact_chalice_of_the_ferina_root_ball": {
-    "id": "artifact_chalice_of_the_ferina_root_ball",
-    "face": {
-      "front": {
-        "name": "Chalice Of The Ferina Root Ball",
-        "type": "Artifact",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Artefatti/chalice-of-the-ferina-root-ball.png"
-      }
-    },
-    "name": "Chalice Of The Ferina Root Ball",
-    "type": "Artifact",
-    "cost": 0,
-    "isToken": false
-  },
-  "artifact_chalice_of_the_fiery_rite": {
-    "id": "artifact_chalice_of_the_fiery_rite",
-    "face": {
-      "front": {
-        "name": "Chalice Of The Fiery Rite",
-        "type": "Artifact",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Artefatti/chalice-of-the-fiery-rite.png"
-      }
-    },
-    "name": "Chalice Of The Fiery Rite",
-    "type": "Artifact",
-    "cost": 0,
-    "isToken": false
-  },
-  "artifact_chalice_of_the_funeral_oath": {
-    "id": "artifact_chalice_of_the_funeral_oath",
-    "face": {
-      "front": {
-        "name": "Chalice Of The Funeral Oath",
-        "type": "Artifact",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Artefatti/chalice-of-the-funeral-oath.png"
-      }
-    },
-    "name": "Chalice Of The Funeral Oath",
-    "type": "Artifact",
-    "cost": 0,
-    "isToken": false
-  },
-  "artifact_chalice_of_the_solar_spear": {
-    "id": "artifact_chalice_of_the_solar_spear",
-    "face": {
-      "front": {
-        "name": "Chalice Of The Solar Spear",
-        "type": "Artifact",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Artefatti/chalice-of-the-solar-spear.png"
-      }
-    },
-    "name": "Chalice Of The Solar Spear",
-    "type": "Artifact",
-    "cost": 0,
-    "isToken": false
-  },
-  "artifact_chalice_of_the_vital_seed": {
-    "id": "artifact_chalice_of_the_vital_seed",
-    "face": {
-      "front": {
-        "name": "Chalice Of The Vital Seed",
-        "type": "Artifact",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Artefatti/chalice-of-the-vital-seed.png"
-      }
-    },
-    "name": "Chalice Of The Vital Seed",
-    "type": "Artifact",
-    "cost": 0,
-    "isToken": false
-  },
   "artifact_devotion_mox": {
     "id": "artifact_devotion_mox",
     "face": {
@@ -460,51 +580,6 @@
       }
     },
     "name": "Devotion Mox",
-    "type": "Artifact",
-    "cost": 0,
-    "isToken": false
-  },
-  "artifact_galvanic_spark_chalice": {
-    "id": "artifact_galvanic_spark_chalice",
-    "face": {
-      "front": {
-        "name": "Galvanic Spark Chalice",
-        "type": "Artifact",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Artefatti/galvanic-spark-chalice.png"
-      }
-    },
-    "name": "Galvanic Spark Chalice",
-    "type": "Artifact",
-    "cost": 0,
-    "isToken": false
-  },
-  "artifact_inked_shadow_chalice": {
-    "id": "artifact_inked_shadow_chalice",
-    "face": {
-      "front": {
-        "name": "Inked Shadow Chalice",
-        "type": "Artifact",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Artefatti/inked-shadow-chalice.png"
-      }
-    },
-    "name": "Inked Shadow Chalice",
-    "type": "Artifact",
-    "cost": 0,
-    "isToken": false
-  },
-  "artifact_insight_core": {
-    "id": "artifact_insight_core",
-    "face": {
-      "front": {
-        "name": "Insight Core",
-        "type": "Artifact",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Artefatti/insight-core.png"
-      }
-    },
-    "name": "Insight Core",
     "type": "Artifact",
     "cost": 0,
     "isToken": false
@@ -554,21 +629,6 @@
     "cost": 0,
     "isToken": false
   },
-  "artifact_nature_core": {
-    "id": "artifact_nature_core",
-    "face": {
-      "front": {
-        "name": "Nature Core",
-        "type": "Artifact",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Artefatti/nature-core.png"
-      }
-    },
-    "name": "Nature Core",
-    "type": "Artifact",
-    "cost": 0,
-    "isToken": false
-  },
   "artifact_not_a_black_lotus_or_a_lotus_petal": {
     "id": "artifact_not_a_black_lotus_or_a_lotus_petal",
     "face": {
@@ -614,36 +674,6 @@
     "cost": 0,
     "isToken": false
   },
-  "artifact_sacred_core": {
-    "id": "artifact_sacred_core",
-    "face": {
-      "front": {
-        "name": "Sacred Core",
-        "type": "Artifact",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Artefatti/sacred-core.png"
-      }
-    },
-    "name": "Sacred Core",
-    "type": "Artifact",
-    "cost": 0,
-    "isToken": false
-  },
-  "artifact_suspended_blue_chalice": {
-    "id": "artifact_suspended_blue_chalice",
-    "face": {
-      "front": {
-        "name": "Suspended Blue Chalice",
-        "type": "Artifact",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Artefatti/suspended-blue-chalice.png"
-      }
-    },
-    "name": "Suspended Blue Chalice",
-    "type": "Artifact",
-    "cost": 0,
-    "isToken": false
-  },
   "artifact_the_multiverse_tree": {
     "id": "artifact_the_multiverse_tree",
     "face": {
@@ -685,36 +715,6 @@
       }
     },
     "name": "Unstable Economy",
-    "type": "Artifact",
-    "cost": 0,
-    "isToken": false
-  },
-  "artifact_void_core": {
-    "id": "artifact_void_core",
-    "face": {
-      "front": {
-        "name": "Void Core",
-        "type": "Artifact",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Artefatti/void-core.png"
-      }
-    },
-    "name": "Void Core",
-    "type": "Artifact",
-    "cost": 0,
-    "isToken": false
-  },
-  "artifact_volcanic_core": {
-    "id": "artifact_volcanic_core",
-    "face": {
-      "front": {
-        "name": "Volcanic Core",
-        "type": "Artifact",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Artefatti/volcanic-core.png"
-      }
-    },
-    "name": "Volcanic Core",
     "type": "Artifact",
     "cost": 0,
     "isToken": false
@@ -821,7 +821,7 @@
         "name": "Amon, Go Nagai’s Devilman",
         "type": "Creature",
         "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/Amon%2C%20Go%20Nagai%E2%80%99s%20Devilman%20%282%29.png"
+        "image": "https://charisard48-commits.github.io/cubo/Creature/Amon%2C%20Go%20Nagai%E2%80%99s%20Devilman%20%283%29.png"
       }
     },
     "name": "Amon, Go Nagai’s Devilman",
@@ -836,7 +836,7 @@
         "name": "Anahori Simon",
         "type": "Creature",
         "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/Anahori%20Simon.jpeg"
+        "image": "https://charisard48-commits.github.io/cubo/Creature/Anahori%20Simon.png"
       }
     },
     "name": "Anahori Simon",
@@ -1209,6 +1209,21 @@
     "cost": 0,
     "isToken": false
   },
+  "creature_five_colossal_dreadmaws": {
+    "id": "creature_five_colossal_dreadmaws",
+    "face": {
+      "front": {
+        "name": "FIVE COLOSSAL DREADMAWS",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/FIVE%20COLOSSAL%20DREADMAWS.png"
+      }
+    },
+    "name": "FIVE COLOSSAL DREADMAWS",
+    "type": "Creature",
+    "cost": 0,
+    "isToken": false
+  },
   "creature_faker_unkillable_demon_king": {
     "id": "creature_faker_unkillable_demon_king",
     "face": {
@@ -1255,21 +1270,6 @@
       }
     },
     "name": "Feldon",
-    "type": "Creature",
-    "cost": 0,
-    "isToken": false
-  },
-  "creature_five_colossal_dreadmaws": {
-    "id": "creature_five_colossal_dreadmaws",
-    "face": {
-      "front": {
-        "name": "Five Colossal Dreadmaws",
-        "type": "Creature",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/Five%20Colossal%20Dreadmaws%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20.png"
-      }
-    },
-    "name": "Five Colossal Dreadmaws",
     "type": "Creature",
     "cost": 0,
     "isToken": false
@@ -1651,7 +1651,7 @@
         "name": "Kamina, Fearless Demon Leader",
         "type": "Creature",
         "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/Kamina%2C%20Fearless%20Demon%20Leader.jpeg"
+        "image": "https://charisard48-commits.github.io/cubo/Creature/Kamina%2C%20Fearless%20Demon%20Leader.png"
       }
     },
     "name": "Kamina, Fearless Demon Leader",
@@ -2441,7 +2441,7 @@
         "name": "Wide Putin",
         "type": "Creature",
         "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/Wide%20Putin%20%281%29.png"
+        "image": "https://charisard48-commits.github.io/cubo/Creature/Wide%20Putin%20%282%29.png"
       }
     },
     "name": "Wide Putin",
@@ -3609,6 +3609,21 @@
     "cost": 0,
     "isToken": false
   },
+  "instant_definitely_a_boss_fight": {
+    "id": "instant_definitely_a_boss_fight",
+    "face": {
+      "front": {
+        "name": "Definitely a Boss Fight",
+        "type": "Instant",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Instant/Definitely%20a%20Boss%20Fight.png"
+      }
+    },
+    "name": "Definitely a Boss Fight",
+    "type": "Instant",
+    "cost": 0,
+    "isToken": false
+  },
   "instant_grizzly_s_sloth": {
     "id": "instant_grizzly_s_sloth",
     "face": {
@@ -3995,21 +4010,6 @@
       }
     },
     "name": "blue blast",
-    "type": "Instant",
-    "cost": 0,
-    "isToken": false
-  },
-  "instant_definitely_a_boss_fight": {
-    "id": "instant_definitely_a_boss_fight",
-    "face": {
-      "front": {
-        "name": "Definitely A Boss Fight",
-        "type": "Instant",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Instant/definitely-a-boss-fight.png"
-      }
-    },
-    "name": "Definitely A Boss Fight",
     "type": "Instant",
     "cost": 0,
     "isToken": false
@@ -6719,6 +6719,21 @@
       }
     },
     "name": "Epona",
+    "type": "Token",
+    "cost": 0,
+    "isToken": true
+  },
+  "token_fatui": {
+    "id": "token_fatui",
+    "face": {
+      "front": {
+        "name": "Fatui",
+        "type": "Token",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Token/Fatui%20%282%29.png"
+      }
+    },
+    "name": "Fatui",
     "type": "Token",
     "cost": 0,
     "isToken": true
