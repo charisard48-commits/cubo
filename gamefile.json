@@ -47,16 +47,10 @@
           "direction": "column",
           "content": [
             {
-              "section": "Battlefield",
-              "style": { "height": "48%" }
+              "section": "Battlefield"
             },
             {
-              "section": "Lands",
-              "style": { "height": "27%" }
-            },
-            {
-              "section": "Hand",
-              "style": { "height": "25%" }
+              "section": "Lands"
             }
           ]
         },
@@ -64,7 +58,7 @@
           "Battlefield": {
             "displayedTitle": "Campo di Battaglia",
             "isHidden": "no",
-            "height": "MEDIUM",
+            "height": "LARGE",
             "alignment": "CENTER"
           },
           "Lands": {
@@ -74,10 +68,6 @@
             "alignment": "LEFT"
           },
           "Hand": {
-            "displayedTitle": "Mano",
-            "isHidden": "no",
-            "height": "SMALL",
-            "alignment": "CENTER",
             "autoPlayFromHand": {
               "Creature": "Battlefield",
               "Artifact": "Battlefield",
@@ -90,8 +80,6 @@
             }
           },
           "Stack": {
-            "displayedTitle": "Pila",
-            "isHidden": "yes",
             "autoPlayFromStack": {
               "Instant": "Discard",
               "Sorcery": "Discard",
@@ -101,18 +89,6 @@
               "Planeswalker": "Battlefield",
               "Battle": "Battlefield"
             }
-          },
-          "Discard": {
-            "displayedTitle": "Cimitero",
-            "isHidden": "no"
-          },
-          "Exile": {
-            "displayedTitle": "Esilio",
-            "isHidden": "no"
-          },
-          "Deck": {
-            "displayedTitle": "Mazzo",
-            "isHidden": "no"
           }
         }
       }
@@ -148,26 +124,18 @@
           "direction": "column",
           "content": [
             {
-              "section": "Battlefield",
-              "style": { "height": "46%" }
+              "section": "Battlefield"
             },
             {
               "direction": "row",
-              "style": { "height": "29%" },
               "content": [
                 {
-                  "section": "Lands",
-                  "style": { "width": "82%" }
+                  "section": "Lands"
                 },
                 {
-                  "section": "CommandZone",
-                  "style": { "width": "18%" }
+                  "section": "CommandZone"
                 }
               ]
-            },
-            {
-              "section": "Hand",
-              "style": { "height": "25%" }
             }
           ]
         },
@@ -175,7 +143,7 @@
           "Battlefield": {
             "displayedTitle": "Campo di Battaglia",
             "isHidden": "no",
-            "height": "MEDIUM",
+            "height": "LARGE",
             "alignment": "CENTER"
           },
           "Lands": {
@@ -191,10 +159,6 @@
             "alignment": "CENTER"
           },
           "Hand": {
-            "displayedTitle": "Mano",
-            "isHidden": "no",
-            "height": "SMALL",
-            "alignment": "CENTER",
             "autoPlayFromHand": {
               "Creature": "Battlefield",
               "Artifact": "Battlefield",
@@ -207,8 +171,6 @@
             }
           },
           "Stack": {
-            "displayedTitle": "Pila",
-            "isHidden": "yes",
             "autoPlayFromStack": {
               "Instant": "Discard",
               "Sorcery": "Discard",
@@ -218,18 +180,6 @@
               "Planeswalker": "Battlefield",
               "Battle": "Battlefield"
             }
-          },
-          "Discard": {
-            "displayedTitle": "Cimitero",
-            "isHidden": "no"
-          },
-          "Exile": {
-            "displayedTitle": "Esilio",
-            "isHidden": "no"
-          },
-          "Deck": {
-            "displayedTitle": "Mazzo",
-            "isHidden": "no"
           }
         }
       }
