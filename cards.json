@@ -949,6 +949,21 @@
     "cost": 0,
     "isToken": false
   },
+  "creature_blue_lobster": {
+    "id": "creature_blue_lobster",
+    "face": {
+      "front": {
+        "name": "Blue Lobster",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/Blue%20Lobster.png"
+      }
+    },
+    "name": "Blue Lobster",
+    "type": "Creature",
+    "cost": 0,
+    "isToken": false
+  },
   "creature_bob_ross_beloved_painter": {
     "id": "creature_bob_ross_beloved_painter",
     "face": {
@@ -1190,6 +1205,21 @@
       }
     },
     "name": "Eigong",
+    "type": "Creature",
+    "cost": 0,
+    "isToken": false
+  },
+  "creature_el_se_or_fureto": {
+    "id": "creature_el_se_or_fureto",
+    "face": {
+      "front": {
+        "name": "El Señor Fureto",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/El%20Se%C3%B1or%20Fureto.png"
+      }
+    },
+    "name": "El Señor Fureto",
     "type": "Creature",
     "cost": 0,
     "isToken": false
@@ -3504,6 +3534,21 @@
     "cost": 0,
     "isToken": false
   },
+  "instant_biden_blast": {
+    "id": "instant_biden_blast",
+    "face": {
+      "front": {
+        "name": "Biden Blast",
+        "type": "Instant",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Instant/Biden%20Blast.png"
+      }
+    },
+    "name": "Biden Blast",
+    "type": "Instant",
+    "cost": 0,
+    "isToken": false
+  },
   "instant_coincidence": {
     "id": "instant_coincidence",
     "face": {
@@ -3545,6 +3590,21 @@
       }
     },
     "name": "Critical  Misplay",
+    "type": "Instant",
+    "cost": 0,
+    "isToken": false
+  },
+  "instant_curse_of_ra": {
+    "id": "instant_curse_of_ra",
+    "face": {
+      "front": {
+        "name": "Curse of Ra",
+        "type": "Instant",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Instant/Curse%20of%20Ra%20%281%29.png"
+      }
+    },
+    "name": "Curse of Ra",
     "type": "Instant",
     "cost": 0,
     "isToken": false
@@ -3740,6 +3800,21 @@
       }
     },
     "name": "Medicine Pipe",
+    "type": "Instant",
+    "cost": 0,
+    "isToken": false
+  },
+  "instant_miku_miku_beam": {
+    "id": "instant_miku_miku_beam",
+    "face": {
+      "front": {
+        "name": "Miku Miku Beam",
+        "type": "Instant",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Instant/Miku%20Miku%20Beam%20.png"
+      }
+    },
+    "name": "Miku Miku Beam",
     "type": "Instant",
     "cost": 0,
     "isToken": false
