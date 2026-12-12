@@ -2619,6 +2619,21 @@
     "cost": 0,
     "isToken": false
   },
+  "creature_armstrong": {
+    "id": "creature_armstrong",
+    "face": {
+      "front": {
+        "name": "armstrong",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/armstrong.jpg"
+      }
+    },
+    "name": "armstrong",
+    "type": "Creature",
+    "cost": 0,
+    "isToken": false
+  },
   "creature_asgore_dreemurr": {
     "id": "creature_asgore_dreemurr",
     "face": {
@@ -2694,17 +2709,17 @@
     "cost": 0,
     "isToken": false
   },
-  "creature_blade_wolf_if_prototype_lq_84i": {
-    "id": "creature_blade_wolf_if_prototype_lq_84i",
+  "creature_blade_wolf": {
+    "id": "creature_blade_wolf",
     "face": {
       "front": {
-        "name": "Blade Wolf If Prototype Lq 84I",
+        "name": "blade wolf",
         "type": "Creature",
         "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/blade-wolf-if-prototype-lq-84i.png"
+        "image": "https://charisard48-commits.github.io/cubo/Creature/blade%20wolf.jpg"
       }
     },
-    "name": "Blade Wolf If Prototype Lq 84I",
+    "name": "blade wolf",
     "type": "Creature",
     "cost": 0,
     "isToken": false
@@ -3013,13 +3028,13 @@
     "id": "creature_jetstream_sam",
     "face": {
       "front": {
-        "name": "Jetstream Sam",
+        "name": "jetstream sam",
         "type": "Creature",
         "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/jetstream-sam.png"
+        "image": "https://charisard48-commits.github.io/cubo/Creature/jetstream%20sam.jpg"
       }
     },
-    "name": "Jetstream Sam",
+    "name": "jetstream sam",
     "type": "Creature",
     "cost": 0,
     "isToken": false
@@ -3099,32 +3114,32 @@
     "cost": 0,
     "isToken": false
   },
-  "creature_mistral_ltranger": {
-    "id": "creature_mistral_ltranger",
+  "creature_mistral": {
+    "id": "creature_mistral",
     "face": {
       "front": {
-        "name": "Mistral Ltranger",
+        "name": "mistral",
         "type": "Creature",
         "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/mistral-ltranger.png"
+        "image": "https://charisard48-commits.github.io/cubo/Creature/mistral.jpg"
       }
     },
-    "name": "Mistral Ltranger",
+    "name": "mistral",
     "type": "Creature",
     "cost": 0,
     "isToken": false
   },
-  "creature_monsoon_cyborg_ninja": {
-    "id": "creature_monsoon_cyborg_ninja",
+  "creature_monsoon": {
+    "id": "creature_monsoon",
     "face": {
       "front": {
-        "name": "Monsoon Cyborg Ninja",
+        "name": "monsoon",
         "type": "Creature",
         "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/monsoon-cyborg-ninja.png"
+        "image": "https://charisard48-commits.github.io/cubo/Creature/monsoon.jpg"
       }
     },
-    "name": "Monsoon Cyborg Ninja",
+    "name": "monsoon",
     "type": "Creature",
     "cost": 0,
     "isToken": false
@@ -3219,17 +3234,17 @@
     "cost": 0,
     "isToken": false
   },
-  "creature_raiden_white_devil": {
-    "id": "creature_raiden_white_devil",
+  "creature_raiden": {
+    "id": "creature_raiden",
     "face": {
       "front": {
-        "name": "Raiden White Devil",
+        "name": "raiden",
         "type": "Creature",
         "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/raiden-white-devil.png"
+        "image": "https://charisard48-commits.github.io/cubo/Creature/raiden.jpg"
       }
     },
-    "name": "Raiden White Devil",
+    "name": "raiden",
     "type": "Creature",
     "cost": 0,
     "isToken": false
@@ -3264,17 +3279,17 @@
     "cost": 0,
     "isToken": false
   },
-  "creature_senator_armstrong": {
-    "id": "creature_senator_armstrong",
+  "creature_sadie_adler_hellfire": {
+    "id": "creature_sadie_adler_hellfire",
     "face": {
       "front": {
-        "name": "Senator Armstrong",
+        "name": "Sadie Adler Hellfire",
         "type": "Creature",
         "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/senator-armstrong.png"
+        "image": "https://charisard48-commits.github.io/cubo/Creature/sadie-adler-hellfire.png"
       }
     },
-    "name": "Senator Armstrong",
+    "name": "Sadie Adler Hellfire",
     "type": "Creature",
     "cost": 0,
     "isToken": false
@@ -3324,17 +3339,17 @@
     "cost": 0,
     "isToken": false
   },
-  "creature_sundowner_leader_of_desperado": {
-    "id": "creature_sundowner_leader_of_desperado",
+  "creature_sundowner": {
+    "id": "creature_sundowner",
     "face": {
       "front": {
-        "name": "Sundowner Leader Of Desperado",
+        "name": "sundowner",
         "type": "Creature",
         "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/sundowner-leader-of-desperado.png"
+        "image": "https://charisard48-commits.github.io/cubo/Creature/sundowner.jpg"
       }
     },
-    "name": "Sundowner Leader Of Desperado",
+    "name": "sundowner",
     "type": "Creature",
     "cost": 0,
     "isToken": false
