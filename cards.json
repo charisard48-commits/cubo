@@ -1523,21 +1523,16 @@
     "id": "creature_hoshimi_miyabi_void_hunter",
     "face": {
       "front": {
-        "name": "Hoshimi Miyabi Void Hunter",
-        "type": "Creature",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/Hoshimi%20Miyabi/hoshimi-miyabi-void-hunter.png"
-      },
-      "back": {
         "name": "Hoshimi Miyabi, Void Hunter",
         "type": "Creature",
         "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/Hoshimi%20Miyabi/Hoshimi%20Miyabi%2C%20Void%20Hunter.jpeg"
+        "image": "https://charisard48-commits.github.io/cubo/Creature/Hoshimi%20Miyabi%2C%20Void%20Hunter.jpeg"
       }
     },
-    "name": "Hoshimi Miyabi Void Hunter // Hoshimi Miyabi, Void Hunter",
+    "name": "Hoshimi Miyabi, Void Hunter",
     "type": "Creature",
-    "cost": 0
+    "cost": 0,
+    "isToken": false
   },
   "creature_il_mona": {
     "id": "creature_il_mona",
@@ -2144,6 +2139,21 @@
     "type": "Creature",
     "cost": 0
   },
+  "creature_seth_shrine_guardian": {
+    "id": "creature_seth_shrine_guardian",
+    "face": {
+      "front": {
+        "name": "Seth, Shrine Guardian",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/Seth%2C%20Shrine%20Guardian.jpeg"
+      }
+    },
+    "name": "Seth, Shrine Guardian",
+    "type": "Creature",
+    "cost": 0,
+    "isToken": false
+  },
   "creature_shadow_wizard_money_gang": {
     "id": "creature_shadow_wizard_money_gang",
     "face": {
@@ -2604,6 +2614,21 @@
     "cost": 0,
     "isToken": false
   },
+  "creature_aldo_giovanni_e_giacomo": {
+    "id": "creature_aldo_giovanni_e_giacomo",
+    "face": {
+      "front": {
+        "name": "Aldo Giovanni E Giacomo",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/aldo-giovanni-e-giacomo.png"
+      }
+    },
+    "name": "Aldo Giovanni E Giacomo",
+    "type": "Creature",
+    "cost": 0,
+    "isToken": false
+  },
   "creature_alphys_royal_scientist": {
     "id": "creature_alphys_royal_scientist",
     "face": {
@@ -2709,6 +2734,21 @@
     "cost": 0,
     "isToken": false
   },
+  "creature_baron_de_pettenis_to_the_crusades": {
+    "id": "creature_baron_de_pettenis_to_the_crusades",
+    "face": {
+      "front": {
+        "name": "Baron De Pettenis To The Crusades",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/baron-de-pettenis-to-the-crusades.png"
+      }
+    },
+    "name": "Baron De Pettenis To The Crusades",
+    "type": "Creature",
+    "cost": 0,
+    "isToken": false
+  },
   "creature_blade_wolf": {
     "id": "creature_blade_wolf",
     "face": {
@@ -2810,6 +2850,21 @@
       }
     },
     "name": "Clownpierce King Of The Nether",
+    "type": "Creature",
+    "cost": 0,
+    "isToken": false
+  },
+  "creature_connor_cyberlife_detective": {
+    "id": "creature_connor_cyberlife_detective",
+    "face": {
+      "front": {
+        "name": "Connor Cyberlife Detective",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/connor-cyberlife-detective.png"
+      }
+    },
+    "name": "Connor Cyberlife Detective",
     "type": "Creature",
     "cost": 0,
     "isToken": false
@@ -3054,6 +3109,21 @@
     "cost": 0,
     "isToken": false
   },
+  "creature_kara_housemaid_deviant": {
+    "id": "creature_kara_housemaid_deviant",
+    "face": {
+      "front": {
+        "name": "Kara Housemaid Deviant",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/kara-housemaid-deviant.png"
+      }
+    },
+    "name": "Kara Housemaid Deviant",
+    "type": "Creature",
+    "cost": 0,
+    "isToken": false
+  },
   "creature_lettucek_leader_of_law": {
     "id": "creature_lettucek_leader_of_law",
     "face": {
@@ -3095,6 +3165,21 @@
       }
     },
     "name": "Markoth Dream Warriors",
+    "type": "Creature",
+    "cost": 0,
+    "isToken": false
+  },
+  "creature_markus_leader_of_jericho": {
+    "id": "creature_markus_leader_of_jericho",
+    "face": {
+      "front": {
+        "name": "Markus Leader Of Jericho",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/markus-leader-of-jericho.png"
+      }
+    },
+    "name": "Markus Leader Of Jericho",
     "type": "Creature",
     "cost": 0,
     "isToken": false
@@ -5075,6 +5160,21 @@
       }
     },
     "name": "growth",
+    "type": "Sorcery",
+    "cost": 0,
+    "isToken": false
+  },
+  "sorcery_how_did_we_get_here": {
+    "id": "sorcery_how_did_we_get_here",
+    "face": {
+      "front": {
+        "name": "How Did We Get Here",
+        "type": "Sorcery",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Sorcery/how-did-we-get-here.png"
+      }
+    },
+    "name": "How Did We Get Here",
     "type": "Sorcery",
     "cost": 0,
     "isToken": false
