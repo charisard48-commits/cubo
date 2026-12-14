@@ -1534,6 +1534,26 @@
     "cost": 0,
     "isToken": false
   },
+  "creature_iginio": {
+    "id": "creature_iginio",
+    "face": {
+      "front": {
+        "name": "Iginio",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/Iginio/Iginio%20%281%29.png"
+      },
+      "back": {
+        "name": "Palpatine",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/Iginio/Palpatine.png"
+      }
+    },
+    "name": "Iginio // Palpatine",
+    "type": "Creature",
+    "cost": 0
+  },
   "creature_il_mona": {
     "id": "creature_il_mona",
     "face": {
