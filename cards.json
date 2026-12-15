@@ -1849,6 +1849,21 @@
     "cost": 0,
     "isToken": false
   },
+  "creature_lord_shen": {
+    "id": "creature_lord_shen",
+    "face": {
+      "front": {
+        "name": "Lord Shen",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/Lord%20Shen.png"
+      }
+    },
+    "name": "Lord Shen",
+    "type": "Creature",
+    "cost": 0,
+    "isToken": false
+  },
   "creature_lozenge_magus": {
     "id": "creature_lozenge_magus",
     "face": {
@@ -3114,6 +3129,21 @@
     "cost": 0,
     "isToken": false
   },
+  "creature_kai": {
+    "id": "creature_kai",
+    "face": {
+      "front": {
+        "name": "kai",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/kai.jpg"
+      }
+    },
+    "name": "kai",
+    "type": "Creature",
+    "cost": 0,
+    "isToken": false
+  },
   "creature_kalea_surging_wave": {
     "id": "creature_kalea_surging_wave",
     "face": {
@@ -3455,6 +3485,21 @@
       }
     },
     "name": "sundowner",
+    "type": "Creature",
+    "cost": 0,
+    "isToken": false
+  },
+  "creature_tai_lung": {
+    "id": "creature_tai_lung",
+    "face": {
+      "front": {
+        "name": "tai lung",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/tai%20lung.jpg"
+      }
+    },
+    "name": "tai lung",
     "type": "Creature",
     "cost": 0,
     "isToken": false
@@ -6105,6 +6150,24 @@
     "cost": 0,
     "isToken": false
   },
+  "land_signo_s_house": {
+    "id": "land_signo_s_house",
+    "face": {
+      "front": {
+        "name": "Signo’s House",
+        "type": "Land",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Terre/Signo%E2%80%99s%20House.png",
+        "_mana": [
+          ":{Any}"
+        ]
+      }
+    },
+    "name": "Signo’s House",
+    "type": "Land",
+    "cost": 0,
+    "isToken": false
+  },
   "land_simic_border": {
     "id": "land_simic_border",
     "face": {
@@ -6974,6 +7037,21 @@
       }
     },
     "name": "Gravitum",
+    "type": "Token",
+    "cost": 0,
+    "isToken": true
+  },
+  "token_gun": {
+    "id": "token_gun",
+    "face": {
+      "front": {
+        "name": "Gun",
+        "type": "Token",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Token/Gun.png"
+      }
+    },
+    "name": "Gun",
     "type": "Token",
     "cost": 0,
     "isToken": true
