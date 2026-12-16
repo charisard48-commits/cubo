@@ -3076,7 +3076,7 @@
         "name": "Fiora Grand Duelist",
         "type": "Creature",
         "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/fiora-grand-duelist.png"
+        "image": "https://charisard48-commits.github.io/cubo/Creature/fiora-grand-duelist-.png"
       }
     },
     "name": "Fiora Grand Duelist",
@@ -6936,6 +6936,21 @@
     "cost": 0,
     "isToken": true
   },
+  "token_cat": {
+    "id": "token_cat",
+    "face": {
+      "front": {
+        "name": "Cat",
+        "type": "Token",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Token/Cat.jpeg"
+      }
+    },
+    "name": "Cat",
+    "type": "Token",
+    "cost": 0,
+    "isToken": true
+  },
   "token_chomp": {
     "id": "token_chomp",
     "face": {
@@ -7026,6 +7041,21 @@
     "cost": 0,
     "isToken": true
   },
+  "token_end_crystal": {
+    "id": "token_end_crystal",
+    "face": {
+      "front": {
+        "name": "End Crystal",
+        "type": "Token",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Token/End%20Crystal.jpeg"
+      }
+    },
+    "name": "End Crystal",
+    "type": "Token",
+    "cost": 0,
+    "isToken": true
+  },
   "token_epona": {
     "id": "token_epona",
     "face": {
@@ -7082,6 +7112,21 @@
       }
     },
     "name": "Gravitum",
+    "type": "Token",
+    "cost": 0,
+    "isToken": true
+  },
+  "token_grimmchild": {
+    "id": "token_grimmchild",
+    "face": {
+      "front": {
+        "name": "Grimmchild",
+        "type": "Token",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Token/Grimmchild.jpeg"
+      }
+    },
+    "name": "Grimmchild",
     "type": "Token",
     "cost": 0,
     "isToken": true
@@ -7146,6 +7191,21 @@
     "cost": 0,
     "isToken": true
   },
+  "token_horse": {
+    "id": "token_horse",
+    "face": {
+      "front": {
+        "name": "Horse",
+        "type": "Token",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Token/Horse.jpeg"
+      }
+    },
+    "name": "Horse",
+    "type": "Token",
+    "cost": 0,
+    "isToken": true
+  },
   "token_ice_golem": {
     "id": "token_ice_golem",
     "face": {
@@ -7187,6 +7247,21 @@
       }
     },
     "name": "Imaginary Friend",
+    "type": "Token",
+    "cost": 0,
+    "isToken": true
+  },
+  "token_infected_baloon": {
+    "id": "token_infected_baloon",
+    "face": {
+      "front": {
+        "name": "Infected Baloon",
+        "type": "Token",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Token/Infected%20Baloon.jpeg"
+      }
+    },
+    "name": "Infected Baloon",
     "type": "Token",
     "cost": 0,
     "isToken": true
@@ -7307,6 +7382,21 @@
       }
     },
     "name": "Soldier",
+    "type": "Token",
+    "cost": 0,
+    "isToken": true
+  },
+  "token_spear": {
+    "id": "token_spear",
+    "face": {
+      "front": {
+        "name": "Spear",
+        "type": "Token",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Token/Spear.jpeg"
+      }
+    },
+    "name": "Spear",
     "type": "Token",
     "cost": 0,
     "isToken": true
