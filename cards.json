@@ -7281,6 +7281,21 @@
     "cost": 0,
     "isToken": true
   },
+  "token_law_soldier": {
+    "id": "token_law_soldier",
+    "face": {
+      "front": {
+        "name": "Law_Soldier",
+        "type": "Token",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Token/Law_Soldier.jpg"
+      }
+    },
+    "name": "Law_Soldier",
+    "type": "Token",
+    "cost": 0,
+    "isToken": true
+  },
   "token_musketeer": {
     "id": "token_musketeer",
     "face": {
@@ -7292,6 +7307,21 @@
       }
     },
     "name": "Musketeer",
+    "type": "Token",
+    "cost": 0,
+    "isToken": true
+  },
+  "token_nether_soldier": {
+    "id": "token_nether_soldier",
+    "face": {
+      "front": {
+        "name": "Nether Soldier",
+        "type": "Token",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Token/Nether%20Soldier.jpg"
+      }
+    },
+    "name": "Nether Soldier",
     "type": "Token",
     "cost": 0,
     "isToken": true
