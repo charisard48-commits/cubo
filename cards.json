@@ -464,6 +464,21 @@
     "cost": 0,
     "isToken": false
   },
+  "artifact_the_multiverse_tree": {
+    "id": "artifact_the_multiverse_tree",
+    "face": {
+      "front": {
+        "name": "The Multiverse Tree",
+        "type": "Artifact",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Artefatti/The%20Multiverse%20Tree.png"
+      }
+    },
+    "name": "The Multiverse Tree",
+    "type": "Artifact",
+    "cost": 0,
+    "isToken": false
+  },
   "artifact_the_triforce": {
     "id": "artifact_the_triforce",
     "face": {
@@ -670,21 +685,6 @@
       }
     },
     "name": "Orbital Strike Cannon",
-    "type": "Artifact",
-    "cost": 0,
-    "isToken": false
-  },
-  "artifact_the_multiverse_tree": {
-    "id": "artifact_the_multiverse_tree",
-    "face": {
-      "front": {
-        "name": "The Multiverse Tree",
-        "type": "Artifact",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Artefatti/the-multiverse-tree.png"
-      }
-    },
-    "name": "The Multiverse Tree",
     "type": "Artifact",
     "cost": 0,
     "isToken": false
@@ -1005,6 +1005,21 @@
       }
     },
     "name": "Columbina, Nod-Krai Saviour",
+    "type": "Creature",
+    "cost": 0,
+    "isToken": false
+  },
+  "creature_connor_cyberlife_detective": {
+    "id": "creature_connor_cyberlife_detective",
+    "face": {
+      "front": {
+        "name": "Connor, Cyberlife Detective",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/Connor%2C%20Cyberlife%20Detective%20%281%29.png"
+      }
+    },
+    "name": "Connor, Cyberlife Detective",
     "type": "Creature",
     "cost": 0,
     "isToken": false
@@ -1484,17 +1499,17 @@
     "cost": 0,
     "isToken": false
   },
-  "creature_hianata_shoyo": {
-    "id": "creature_hianata_shoyo",
+  "creature_hinata_shoyo": {
+    "id": "creature_hinata_shoyo",
     "face": {
       "front": {
-        "name": "Hianata Shoyo",
+        "name": "Hinata Shoyo",
         "type": "Creature",
         "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/Hianata%20Shoyo%20%281%29.jpg"
+        "image": "https://charisard48-commits.github.io/cubo/Creature/Hinata%20Shoyo%20%281%29.jpg"
       }
     },
-    "name": "Hianata Shoyo",
+    "name": "Hinata Shoyo",
     "type": "Creature",
     "cost": 0,
     "isToken": false
@@ -1565,6 +1580,21 @@
       }
     },
     "name": "Il Mona",
+    "type": "Creature",
+    "cost": 0,
+    "isToken": false
+  },
+  "creature_imperial_thunder_dragon_siegwurm": {
+    "id": "creature_imperial_thunder_dragon_siegwurm",
+    "face": {
+      "front": {
+        "name": "Imperial Thunder Dragon Siegwurm",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/Imperial%20Thunder%20Dragon%20Siegwurm%20%281%29.jpg"
+      }
+    },
+    "name": "Imperial Thunder Dragon Siegwurm",
     "type": "Creature",
     "cost": 0,
     "isToken": false
@@ -1700,6 +1730,21 @@
       }
     },
     "name": "Kamina, Fearless Demon Leader",
+    "type": "Creature",
+    "cost": 0,
+    "isToken": false
+  },
+  "creature_kara_housemaid_deviant": {
+    "id": "creature_kara_housemaid_deviant",
+    "face": {
+      "front": {
+        "name": "Kara, Housemaid Deviant",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/Kara%2C%20Housemaid%20Deviant.png"
+      }
+    },
+    "name": "Kara, Housemaid Deviant",
     "type": "Creature",
     "cost": 0,
     "isToken": false
@@ -1920,6 +1965,21 @@
       }
     },
     "name": "Manhattan Cafe, Jet Black Phantom",
+    "type": "Creature",
+    "cost": 0,
+    "isToken": false
+  },
+  "creature_markus_leader_of_jericho": {
+    "id": "creature_markus_leader_of_jericho",
+    "face": {
+      "front": {
+        "name": "Markus, Leader of Jericho",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/Markus%2C%20Leader%20of%20Jericho.png"
+      }
+    },
+    "name": "Markus, Leader of Jericho",
     "type": "Creature",
     "cost": 0,
     "isToken": false
@@ -2409,6 +2469,21 @@
     "type": "Creature",
     "cost": 0
   },
+  "creature_the_moonlight_dragon_strikewurm": {
+    "id": "creature_the_moonlight_dragon_strikewurm",
+    "face": {
+      "front": {
+        "name": "The Moonlight Dragon Strikewurm",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/The%20Moonlight%20Dragon%20Strikewurm.png"
+      }
+    },
+    "name": "The Moonlight Dragon Strikewurm",
+    "type": "Creature",
+    "cost": 0,
+    "isToken": false
+  },
   "creature_tokai_teio_miracle_horse": {
     "id": "creature_tokai_teio_miracle_horse",
     "face": {
@@ -2694,17 +2769,17 @@
     "cost": 0,
     "isToken": false
   },
-  "creature_asgore_dreemurr": {
-    "id": "creature_asgore_dreemurr",
+  "creature_asgore_king_of_the_underground": {
+    "id": "creature_asgore_king_of_the_underground",
     "face": {
       "front": {
-        "name": "Asgore Dreemurr",
+        "name": "Asgore King Of The Underground",
         "type": "Creature",
         "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/asgore-dreemurr.png"
+        "image": "https://charisard48-commits.github.io/cubo/Creature/asgore-king-of-the-underground.png"
       }
     },
-    "name": "Asgore Dreemurr",
+    "name": "Asgore King Of The Underground",
     "type": "Creature",
     "cost": 0,
     "isToken": false
@@ -2885,21 +2960,6 @@
       }
     },
     "name": "Clownpierce King Of The Nether",
-    "type": "Creature",
-    "cost": 0,
-    "isToken": false
-  },
-  "creature_connor_cyberlife_detective": {
-    "id": "creature_connor_cyberlife_detective",
-    "face": {
-      "front": {
-        "name": "Connor Cyberlife Detective",
-        "type": "Creature",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/connor-cyberlife-detective.png"
-      }
-    },
-    "name": "Connor Cyberlife Detective",
     "type": "Creature",
     "cost": 0,
     "isToken": false
@@ -3159,21 +3219,6 @@
     "cost": 0,
     "isToken": false
   },
-  "creature_kara_housemaid_deviant": {
-    "id": "creature_kara_housemaid_deviant",
-    "face": {
-      "front": {
-        "name": "Kara Housemaid Deviant",
-        "type": "Creature",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/kara-housemaid-deviant.png"
-      }
-    },
-    "name": "Kara Housemaid Deviant",
-    "type": "Creature",
-    "cost": 0,
-    "isToken": false
-  },
   "creature_lettucek_leader_of_law": {
     "id": "creature_lettucek_leader_of_law",
     "face": {
@@ -3215,21 +3260,6 @@
       }
     },
     "name": "Markoth Dream Warriors",
-    "type": "Creature",
-    "cost": 0,
-    "isToken": false
-  },
-  "creature_markus_leader_of_jericho": {
-    "id": "creature_markus_leader_of_jericho",
-    "face": {
-      "front": {
-        "name": "Markus Leader Of Jericho",
-        "type": "Creature",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/markus-leader-of-jericho.png"
-      }
-    },
-    "name": "Markus Leader Of Jericho",
     "type": "Creature",
     "cost": 0,
     "isToken": false
@@ -3560,6 +3590,21 @@
       }
     },
     "name": "The Seer",
+    "type": "Creature",
+    "cost": 0,
+    "isToken": false
+  },
+  "creature_toriel_caring_mother": {
+    "id": "creature_toriel_caring_mother",
+    "face": {
+      "front": {
+        "name": "Toriel Caring Mother",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/toriel-caring-mother.png"
+      }
+    },
+    "name": "Toriel Caring Mother",
     "type": "Creature",
     "cost": 0,
     "isToken": false
@@ -7307,6 +7352,21 @@
       }
     },
     "name": "Vegetable",
+    "type": "Token",
+    "cost": 0,
+    "isToken": true
+  },
+  "token_wolf": {
+    "id": "token_wolf",
+    "face": {
+      "front": {
+        "name": "Wolf",
+        "type": "Token",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Token/Wolf.png"
+      }
+    },
+    "name": "Wolf",
     "type": "Token",
     "cost": 0,
     "isToken": true
