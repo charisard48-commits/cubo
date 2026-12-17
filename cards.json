@@ -1209,17 +1209,17 @@
     "cost": 0,
     "isToken": true
   },
-  "creature_eigong": {
-    "id": "creature_eigong",
+  "creature_eigong_leader_of_tiandao_s_counsil": {
+    "id": "creature_eigong_leader_of_tiandao_s_counsil",
     "face": {
       "front": {
-        "name": "Eigong",
+        "name": "Eigong, Leader of Tiandao's Counsil",
         "type": "Creature",
         "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/Eigong.jpeg"
+        "image": "https://charisard48-commits.github.io/cubo/Creature/Eigong%2C%20Leader%20of%20Tiandao%27s%20Counsil.jpeg"
       }
     },
-    "name": "Eigong",
+    "name": "Eigong, Leader of Tiandao's Counsil",
     "type": "Creature",
     "cost": 0,
     "isToken": false
@@ -1415,6 +1415,21 @@
       }
     },
     "name": "Giorgio",
+    "type": "Creature",
+    "cost": 0,
+    "isToken": false
+  },
+  "creature_gold_city_man_of_10_a_m": {
+    "id": "creature_gold_city_man_of_10_a_m",
+    "face": {
+      "front": {
+        "name": "Gold City, Man of 10 A.M",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/Gold%20City%2C%20Man%20of%2010%20A.M.jpg"
+      }
+    },
+    "name": "Gold City, Man of 10 A.M",
     "type": "Creature",
     "cost": 0,
     "isToken": false
@@ -2044,6 +2059,21 @@
     "cost": 0,
     "isToken": false
   },
+  "creature_narset_enlighttned_soul": {
+    "id": "creature_narset_enlighttned_soul",
+    "face": {
+      "front": {
+        "name": "Narset, Enlighttned Soul",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/Narset%2C%20Enlighttned%20Soul.jpeg"
+      }
+    },
+    "name": "Narset, Enlighttned Soul",
+    "type": "Creature",
+    "cost": 0,
+    "isToken": false
+  },
   "creature_nasus_curator_of_the_sands": {
     "id": "creature_nasus_curator_of_the_sands",
     "face": {
@@ -2135,6 +2165,21 @@
       }
     },
     "name": "Oguri Cap, Hungry Eater",
+    "type": "Creature",
+    "cost": 0,
+    "isToken": false
+  },
+  "creature_paul_petta_maniac_inventor": {
+    "id": "creature_paul_petta_maniac_inventor",
+    "face": {
+      "front": {
+        "name": "Paul Petta, Maniac Inventor",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/Paul%20Petta%2C%20Maniac%20Inventor.png"
+      }
+    },
+    "name": "Paul Petta, Maniac Inventor",
     "type": "Creature",
     "cost": 0,
     "isToken": false
@@ -2480,6 +2525,21 @@
       }
     },
     "name": "The Moonlight Dragon Strikewurm",
+    "type": "Creature",
+    "cost": 0,
+    "isToken": false
+  },
+  "creature_the_rogue": {
+    "id": "creature_the_rogue",
+    "face": {
+      "front": {
+        "name": "The Rogue",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/The%20Rogue.jpeg"
+      }
+    },
+    "name": "The Rogue",
     "type": "Creature",
     "cost": 0,
     "isToken": false
@@ -3369,21 +3429,6 @@
     "cost": 0,
     "isToken": false
   },
-  "creature_paul_petta_maniac_inventor": {
-    "id": "creature_paul_petta_maniac_inventor",
-    "face": {
-      "front": {
-        "name": "Paul Petta Maniac Inventor",
-        "type": "Creature",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/paul-petta-maniac-inventor.png"
-      }
-    },
-    "name": "Paul Petta Maniac Inventor",
-    "type": "Creature",
-    "cost": 0,
-    "isToken": false
-  },
   "creature_quirrel_monomon_apprendice": {
     "id": "creature_quirrel_monomon_apprendice",
     "face": {
@@ -4104,6 +4149,21 @@
     "cost": 0,
     "isToken": false
   },
+  "instant_screenshot_20261217_161518": {
+    "id": "instant_screenshot_20261217_161518",
+    "face": {
+      "front": {
+        "name": "Screenshot_20261217_161518",
+        "type": "Instant",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Instant/Screenshot_20261217_161518.jpg"
+      }
+    },
+    "name": "Screenshot_20261217_161518",
+    "type": "Instant",
+    "cost": 0,
+    "isToken": false
+  },
   "instant_seal_of_approval": {
     "id": "instant_seal_of_approval",
     "face": {
@@ -4550,6 +4610,21 @@
       }
     },
     "name": "royalguard",
+    "type": "Instant",
+    "cost": 0,
+    "isToken": false
+  },
+  "instant_seething_melody": {
+    "id": "instant_seething_melody",
+    "face": {
+      "front": {
+        "name": "Seething Melody",
+        "type": "Instant",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Instant/seething-melody.png"
+      }
+    },
+    "name": "Seething Melody",
     "type": "Instant",
     "cost": 0,
     "isToken": false
@@ -5079,6 +5154,51 @@
     "cost": 0,
     "isToken": false
   },
+  "sorcery_screenshot_20261217_161414": {
+    "id": "sorcery_screenshot_20261217_161414",
+    "face": {
+      "front": {
+        "name": "Screenshot_20261217_161414",
+        "type": "Sorcery",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Sorcery/Screenshot_20261217_161414.jpg"
+      }
+    },
+    "name": "Screenshot_20261217_161414",
+    "type": "Sorcery",
+    "cost": 0,
+    "isToken": false
+  },
+  "sorcery_screenshot_20261217_161435": {
+    "id": "sorcery_screenshot_20261217_161435",
+    "face": {
+      "front": {
+        "name": "Screenshot_20261217_161435",
+        "type": "Sorcery",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Sorcery/Screenshot_20261217_161435.jpg"
+      }
+    },
+    "name": "Screenshot_20261217_161435",
+    "type": "Sorcery",
+    "cost": 0,
+    "isToken": false
+  },
+  "sorcery_screenshot_20261217_161611": {
+    "id": "sorcery_screenshot_20261217_161611",
+    "face": {
+      "front": {
+        "name": "Screenshot_20261217_161611",
+        "type": "Sorcery",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Sorcery/Screenshot_20261217_161611.jpg"
+      }
+    },
+    "name": "Screenshot_20261217_161611",
+    "type": "Sorcery",
+    "cost": 0,
+    "isToken": false
+  },
   "sorcery_substitute": {
     "id": "sorcery_substitute",
     "face": {
@@ -5214,6 +5334,21 @@
     "cost": 0,
     "isToken": false
   },
+  "sorcery_fighting_for_a_better_future": {
+    "id": "sorcery_fighting_for_a_better_future",
+    "face": {
+      "front": {
+        "name": "Fighting For A Better Future",
+        "type": "Sorcery",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Sorcery/fighting-for-a-better-future.png"
+      }
+    },
+    "name": "Fighting For A Better Future",
+    "type": "Sorcery",
+    "cost": 0,
+    "isToken": false
+  },
   "sorcery_financial_irresponsible": {
     "id": "sorcery_financial_irresponsible",
     "face": {
@@ -5225,6 +5360,36 @@
       }
     },
     "name": "Financial Irresponsible",
+    "type": "Sorcery",
+    "cost": 0,
+    "isToken": false
+  },
+  "sorcery_fire_meteor": {
+    "id": "sorcery_fire_meteor",
+    "face": {
+      "front": {
+        "name": "Fire Meteor",
+        "type": "Sorcery",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Sorcery/fire-meteor.png"
+      }
+    },
+    "name": "Fire Meteor",
+    "type": "Sorcery",
+    "cost": 0,
+    "isToken": false
+  },
+  "sorcery_flooding_the_server": {
+    "id": "sorcery_flooding_the_server",
+    "face": {
+      "front": {
+        "name": "Flooding The Server",
+        "type": "Sorcery",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Sorcery/flooding-the-server.png"
+      }
+    },
+    "name": "Flooding The Server",
     "type": "Sorcery",
     "cost": 0,
     "isToken": false
@@ -5375,6 +5540,21 @@
       }
     },
     "name": "Natural Law",
+    "type": "Sorcery",
+    "cost": 0,
+    "isToken": false
+  },
+  "sorcery_open_the_gates_of_hell": {
+    "id": "sorcery_open_the_gates_of_hell",
+    "face": {
+      "front": {
+        "name": "Open The Gates Of Hell",
+        "type": "Sorcery",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Sorcery/open-the-gates-of-hell.png"
+      }
+    },
+    "name": "Open The Gates Of Hell",
     "type": "Sorcery",
     "cost": 0,
     "isToken": false
@@ -6988,7 +7168,7 @@
         "name": "Creeper",
         "type": "Token",
         "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Token/Creeper.jpeg"
+        "image": "https://charisard48-commits.github.io/cubo/Token/Creeper%20%281%29.jpeg"
       }
     },
     "name": "Creeper",
@@ -7472,6 +7652,21 @@
       }
     },
     "name": "Vegetable",
+    "type": "Token",
+    "cost": 0,
+    "isToken": true
+  },
+  "token_vehicle": {
+    "id": "token_vehicle",
+    "face": {
+      "front": {
+        "name": "Vehicle",
+        "type": "Token",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Token/Vehicle%20%281%29.jpeg"
+      }
+    },
+    "name": "Vehicle",
     "type": "Token",
     "cost": 0,
     "isToken": true
