@@ -4224,21 +4224,6 @@
     "cost": 0,
     "isToken": false
   },
-  "instant_substitution": {
-    "id": "instant_substitution",
-    "face": {
-      "front": {
-        "name": "Substitution",
-        "type": "Instant",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Instant/Substitution.jpg"
-      }
-    },
-    "name": "Substitution",
-    "type": "Instant",
-    "cost": 0,
-    "isToken": false
-  },
   "instant_thread_storm": {
     "id": "instant_thread_storm",
     "face": {
@@ -4670,6 +4655,21 @@
       }
     },
     "name": "Steam Support",
+    "type": "Instant",
+    "cost": 0,
+    "isToken": false
+  },
+  "instant_substitution": {
+    "id": "instant_substitution",
+    "face": {
+      "front": {
+        "name": "substitution",
+        "type": "Instant",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Instant/substitution.png"
+      }
+    },
+    "name": "substitution",
     "type": "Instant",
     "cost": 0,
     "isToken": false
@@ -7067,6 +7067,21 @@
       }
     },
     "name": "Black Sphere",
+    "type": "Token",
+    "cost": 0,
+    "isToken": true
+  },
+  "token_boar": {
+    "id": "token_boar",
+    "face": {
+      "front": {
+        "name": "Boar",
+        "type": "Token",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Token/Boar.jpeg"
+      }
+    },
+    "name": "Boar",
     "type": "Token",
     "cost": 0,
     "isToken": true
