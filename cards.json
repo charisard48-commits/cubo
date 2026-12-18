@@ -11,8 +11,7 @@
     },
     "name": "AE86 Trueno",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_apecar": {
     "id": "artifact_apecar",
@@ -26,8 +25,7 @@
     },
     "name": "Apecar",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_berserk_armor": {
     "id": "artifact_berserk_armor",
@@ -41,8 +39,7 @@
     },
     "name": "Berserk Armor",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_chalice_of_eternal_rot": {
     "id": "artifact_chalice_of_eternal_rot",
@@ -56,8 +53,7 @@
     },
     "name": "Chalice of Eternal Rot",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_chalice_of_fluid_mutation": {
     "id": "artifact_chalice_of_fluid_mutation",
@@ -71,8 +67,7 @@
     },
     "name": "Chalice of Fluid Mutation",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_chalice_of_the_ferina_root_ball": {
     "id": "artifact_chalice_of_the_ferina_root_ball",
@@ -86,8 +81,7 @@
     },
     "name": "Chalice of the Ferina Root Ball",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_chalice_of_the_fiery_rite": {
     "id": "artifact_chalice_of_the_fiery_rite",
@@ -101,8 +95,7 @@
     },
     "name": "Chalice of the Fiery Rite",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_chalice_of_the_funeral_oath": {
     "id": "artifact_chalice_of_the_funeral_oath",
@@ -116,8 +109,7 @@
     },
     "name": "Chalice of the Funeral Oath",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_chalice_of_the_solar_spear": {
     "id": "artifact_chalice_of_the_solar_spear",
@@ -131,8 +123,7 @@
     },
     "name": "Chalice of the Solar Spear",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_chalice_of_the_vital_seed": {
     "id": "artifact_chalice_of_the_vital_seed",
@@ -146,8 +137,7 @@
     },
     "name": "Chalice of the Vital Seed",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_crest_of_the_architect": {
     "id": "artifact_crest_of_the_architect",
@@ -161,8 +151,7 @@
     },
     "name": "Crest of the Architect",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_crest_of_the_beast": {
     "id": "artifact_crest_of_the_beast",
@@ -176,8 +165,7 @@
     },
     "name": "Crest of the Beast",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_crest_of_the_hunter": {
     "id": "artifact_crest_of_the_hunter",
@@ -191,8 +179,7 @@
     },
     "name": "Crest of the Hunter",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_crest_of_the_reaper": {
     "id": "artifact_crest_of_the_reaper",
@@ -206,8 +193,7 @@
     },
     "name": "Crest of the Reaper",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_crest_of_the_shaman": {
     "id": "artifact_crest_of_the_shaman",
@@ -221,8 +207,7 @@
     },
     "name": "Crest of the Shaman",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_crest_of_the_wanderer": {
     "id": "artifact_crest_of_the_wanderer",
@@ -236,8 +221,7 @@
     },
     "name": "Crest of the Wanderer",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_crest_of_the_witch": {
     "id": "artifact_crest_of_the_witch",
@@ -251,8 +235,7 @@
     },
     "name": "Crest of the Witch",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_drain_fafnir": {
     "id": "artifact_drain_fafnir",
@@ -266,8 +249,7 @@
     },
     "name": "Drain Fafnir",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_elytra": {
     "id": "artifact_elytra",
@@ -281,8 +263,7 @@
     },
     "name": "Elytra",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_galvanic_spark_chalice": {
     "id": "artifact_galvanic_spark_chalice",
@@ -296,8 +277,7 @@
     },
     "name": "Galvanic Spark Chalice",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_inked_shadow_chalice": {
     "id": "artifact_inked_shadow_chalice",
@@ -311,8 +291,7 @@
     },
     "name": "Inked Shadow Chalice",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_insight_core": {
     "id": "artifact_insight_core",
@@ -326,8 +305,7 @@
     },
     "name": "Insight Core",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_lost_longinus": {
     "id": "artifact_lost_longinus",
@@ -341,8 +319,7 @@
     },
     "name": "Lost Longinus",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_mob_spawner": {
     "id": "artifact_mob_spawner",
@@ -356,8 +333,7 @@
     },
     "name": "Mob Spawner",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_monsuno": {
     "id": "artifact_monsuno",
@@ -371,8 +347,7 @@
     },
     "name": "Monsuno",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_nature_core": {
     "id": "artifact_nature_core",
@@ -386,8 +361,7 @@
     },
     "name": "Nature Core",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_ocarina_of_time": {
     "id": "artifact_ocarina_of_time",
@@ -401,8 +375,7 @@
     },
     "name": "Ocarina of Time",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_sacred_core": {
     "id": "artifact_sacred_core",
@@ -416,8 +389,7 @@
     },
     "name": "Sacred Core",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_stand_arrow": {
     "id": "artifact_stand_arrow",
@@ -431,8 +403,7 @@
     },
     "name": "Stand Arrow",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_subaru_baracca": {
     "id": "artifact_subaru_baracca",
@@ -446,8 +417,7 @@
     },
     "name": "Subaru Baracca",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_suspended_blue_chalice": {
     "id": "artifact_suspended_blue_chalice",
@@ -461,8 +431,7 @@
     },
     "name": "Suspended Blue Chalice",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_the_british_empire": {
     "id": "artifact_the_british_empire",
@@ -476,8 +445,7 @@
     },
     "name": "The British Empire",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_the_multiverse_tree": {
     "id": "artifact_the_multiverse_tree",
@@ -491,8 +459,7 @@
     },
     "name": "The Multiverse Tree",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_the_triforce": {
     "id": "artifact_the_triforce",
@@ -506,8 +473,7 @@
     },
     "name": "The Triforce",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_totally_normal_box": {
     "id": "artifact_totally_normal_box",
@@ -521,8 +487,7 @@
     },
     "name": "Totally Normal Box",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_victory_valkyrie": {
     "id": "artifact_victory_valkyrie",
@@ -536,8 +501,7 @@
     },
     "name": "Victory Valkyrie",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_void_core": {
     "id": "artifact_void_core",
@@ -551,8 +515,7 @@
     },
     "name": "Void Core",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_volcanic_core": {
     "id": "artifact_volcanic_core",
@@ -566,8 +529,7 @@
     },
     "name": "Volcanic Core",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_wild_wyvern": {
     "id": "artifact_wild_wyvern",
@@ -581,8 +543,7 @@
     },
     "name": "Wild Wyvern",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_xenoxcalibur": {
     "id": "artifact_xenoxcalibur",
@@ -596,8 +557,7 @@
     },
     "name": "XenoXcalibur",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_devotion_mox": {
     "id": "artifact_devotion_mox",
@@ -611,8 +571,7 @@
     },
     "name": "Devotion Mox",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_master_sword": {
     "id": "artifact_master_sword",
@@ -626,8 +585,7 @@
     },
     "name": "Master Sword",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_mox_netherite": {
     "id": "artifact_mox_netherite",
@@ -641,8 +599,7 @@
     },
     "name": "Mox Netherite",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_mox_quartz": {
     "id": "artifact_mox_quartz",
@@ -656,8 +613,7 @@
     },
     "name": "Mox Quartz",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_not_a_black_lotus_or_a_lotus_petal": {
     "id": "artifact_not_a_black_lotus_or_a_lotus_petal",
@@ -671,8 +627,7 @@
     },
     "name": "Not A Black Lotus Or A Lotus Petal",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_nuke": {
     "id": "artifact_nuke",
@@ -686,8 +641,7 @@
     },
     "name": "nuke",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_orbital_strike_cannon": {
     "id": "artifact_orbital_strike_cannon",
@@ -701,8 +655,7 @@
     },
     "name": "Orbital Strike Cannon",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_unkwon_mox": {
     "id": "artifact_unkwon_mox",
@@ -716,8 +669,7 @@
     },
     "name": "unkwon mox",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "artifact_unstable_economy": {
     "id": "artifact_unstable_economy",
@@ -731,8 +683,7 @@
     },
     "name": "Unstable Economy",
     "type": "Artifact",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "battle_lan_party": {
     "id": "battle_lan_party",
@@ -750,7 +701,7 @@
         "image": "https://charisard48-commits.github.io/cubo/Battle/Lan%20Party/MVP.png"
       }
     },
-    "name": "Lan Party // MVP",
+    "name": "Lan Party",
     "type": "Battle",
     "cost": 0
   },
@@ -766,8 +717,7 @@
     },
     "name": "Aatrox, Darkin Blade",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_agnes_tachyon": {
     "id": "creature_agnes_tachyon",
@@ -781,8 +731,7 @@
     },
     "name": "Agnes Tachyon",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_akali_rogue_assassin": {
     "id": "creature_akali_rogue_assassin",
@@ -796,8 +745,7 @@
     },
     "name": "Akali, Rogue Assassin",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_akshan_rogue_sentinel": {
     "id": "creature_akshan_rogue_sentinel",
@@ -811,8 +759,7 @@
     },
     "name": "Akshan, Rogue Sentinel",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_ambessa_matriarch_of_war": {
     "id": "creature_ambessa_matriarch_of_war",
@@ -826,8 +773,7 @@
     },
     "name": "Ambessa, Matriarch of War",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_amon_go_nagai_s_devilman": {
     "id": "creature_amon_go_nagai_s_devilman",
@@ -841,8 +787,7 @@
     },
     "name": "Amon, Go Nagai’s Devilman",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_anahori_simon": {
     "id": "creature_anahori_simon",
@@ -856,8 +801,7 @@
     },
     "name": "Anahori Simon",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_anastasya_cryo_archon": {
     "id": "creature_anastasya_cryo_archon",
@@ -871,8 +815,7 @@
     },
     "name": "Anastasya, Cryo Archon",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_aphelios_weapon_of_the_faithful": {
     "id": "creature_aphelios_weapon_of_the_faithful",
@@ -886,8 +829,7 @@
     },
     "name": "Aphelios, Weapon of the Faithful",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_arthur_morgan": {
     "id": "creature_arthur_morgan",
@@ -901,8 +843,7 @@
     },
     "name": "Arthur Morgan",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_azir_emperor_of_the_sands": {
     "id": "creature_azir_emperor_of_the_sands",
@@ -916,8 +857,7 @@
     },
     "name": "Azir, Emperor of the Sands",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_badang_protector_of_the_ocean": {
     "id": "creature_badang_protector_of_the_ocean",
@@ -931,8 +871,7 @@
     },
     "name": "Badang, Protector of the Ocean",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_biological_researcher": {
     "id": "creature_biological_researcher",
@@ -946,8 +885,7 @@
     },
     "name": "Biological Researcher",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_blaster_blade": {
     "id": "creature_blaster_blade",
@@ -961,8 +899,7 @@
     },
     "name": "Blaster Blade",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_blue_lobster": {
     "id": "creature_blue_lobster",
@@ -976,8 +913,7 @@
     },
     "name": "Blue Lobster",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_bob_ross_beloved_painter": {
     "id": "creature_bob_ross_beloved_painter",
@@ -991,8 +927,7 @@
     },
     "name": "Bob Ross, Beloved Painter",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_briar_restrained_hunger": {
     "id": "creature_briar_restrained_hunger",
@@ -1006,8 +941,7 @@
     },
     "name": "Briar, Restrained Hunger",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_columbina_nod_krai_saviour": {
     "id": "creature_columbina_nod_krai_saviour",
@@ -1021,8 +955,7 @@
     },
     "name": "Columbina, Nod-Krai Saviour",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_connor_cyberlife_detective": {
     "id": "creature_connor_cyberlife_detective",
@@ -1036,8 +969,7 @@
     },
     "name": "Connor, Cyberlife Detective",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_dark_link": {
     "id": "creature_dark_link",
@@ -1051,8 +983,7 @@
     },
     "name": "Dark Link",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_dragonic_overlord": {
     "id": "creature_dragonic_overlord",
@@ -1066,8 +997,7 @@
     },
     "name": "Dragonic Overlord",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_the_dung_defender": {
     "id": "creature_the_dung_defender",
@@ -1085,7 +1015,7 @@
         "image": "https://charisard48-commits.github.io/cubo/Creature/Dugg%20Defender/the-white-defender.png"
       }
     },
-    "name": "The Dung Defender // The White Defender",
+    "name": "The Dung Defender",
     "type": "Creature",
     "cost": 0
   },
@@ -1101,8 +1031,7 @@
     },
     "name": "Eevee, Multifaced Vulpine",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_glaceon_vulpine_of_ice": {
     "id": "creature_glaceon_vulpine_of_ice",
@@ -1236,8 +1165,7 @@
     },
     "name": "Eigong, Leader of Tiandao's Counsil",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_el_se_or_fureto": {
     "id": "creature_el_se_or_fureto",
@@ -1251,8 +1179,7 @@
     },
     "name": "El Señor Fureto",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_evil_nature": {
     "id": "creature_evil_nature",
@@ -1266,8 +1193,7 @@
     },
     "name": "Evil Nature",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_five_colossal_dreadmaws": {
     "id": "creature_five_colossal_dreadmaws",
@@ -1281,8 +1207,7 @@
     },
     "name": "FIVE COLOSSAL DREADMAWS",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_faker_unkillable_demon_king": {
     "id": "creature_faker_unkillable_demon_king",
@@ -1296,8 +1221,7 @@
     },
     "name": "Faker, Unkillable Demon King",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_false_knight": {
     "id": "creature_false_knight",
@@ -1315,7 +1239,7 @@
         "image": "https://charisard48-commits.github.io/cubo/Creature/False%20Knight/failed-champion.png"
       }
     },
-    "name": "False Knight // Failed Champion",
+    "name": "False Knight",
     "type": "Creature",
     "cost": 0
   },
@@ -1331,8 +1255,7 @@
     },
     "name": "Feldon",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_flowey_the_flower": {
     "id": "creature_flowey_the_flower",
@@ -1350,7 +1273,7 @@
         "image": "https://charisard48-commits.github.io/cubo/Creature/Flowey%20the%20Flower/omega-flowey.png"
       }
     },
-    "name": "Flowey The Flower // Omega Flowey",
+    "name": "Flowey The Flower",
     "type": "Creature",
     "cost": 0
   },
@@ -1370,7 +1293,7 @@
         "image": "https://charisard48-commits.github.io/cubo/Creature/Franz%20Hermann/Max%20Verstappen%20%281%29.jpg"
       }
     },
-    "name": "Franz Hermann // Max Verstappen",
+    "name": "Franz Hermann",
     "type": "Creature",
     "cost": 0
   },
@@ -1386,8 +1309,7 @@
     },
     "name": "Fuji Kiseki, Phantom Triple Crown",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_furina_hydro_archon": {
     "id": "creature_furina_hydro_archon",
@@ -1401,8 +1323,7 @@
     },
     "name": "Furina, Hydro Archon",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_ganondorf_great_king_of_evil": {
     "id": "creature_ganondorf_great_king_of_evil",
@@ -1416,8 +1337,7 @@
     },
     "name": "Ganondorf, Great King of Evil",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_giorgio": {
     "id": "creature_giorgio",
@@ -1431,8 +1351,7 @@
     },
     "name": "Giorgio",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_gold_city_man_of_10_a_m": {
     "id": "creature_gold_city_man_of_10_a_m",
@@ -1446,8 +1365,7 @@
     },
     "name": "Gold City, Man of 10 A.M",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_gold_ship": {
     "id": "creature_gold_ship",
@@ -1461,8 +1379,7 @@
     },
     "name": "Gold Ship",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_grand_mother_silk": {
     "id": "creature_grand_mother_silk",
@@ -1476,8 +1393,7 @@
     },
     "name": "Grand Mother Silk",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_green_prince_clover_dancer": {
     "id": "creature_green_prince_clover_dancer",
@@ -1491,8 +1407,7 @@
     },
     "name": "Green Prince, Clover Dancer",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_troupe_master_grimm": {
     "id": "creature_troupe_master_grimm",
@@ -1510,7 +1425,7 @@
         "image": "https://charisard48-commits.github.io/cubo/Creature/Grimm/nightmare-grimm.png"
       }
     },
-    "name": "Troupe Master Grimm // Nightmare Grimm",
+    "name": "Troupe Master Grimm",
     "type": "Creature",
     "cost": 0
   },
@@ -1526,8 +1441,7 @@
     },
     "name": "Haru Urara",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_hinata_shoyo": {
     "id": "creature_hinata_shoyo",
@@ -1541,8 +1455,7 @@
     },
     "name": "Hinata Shoyo",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_img_20261024_wa0003": {
     "id": "creature_img_20261024_wa0003",
@@ -1560,7 +1473,7 @@
         "image": "https://charisard48-commits.github.io/cubo/Creature/Hollow%20Knight/IMG-20261024-WA0005.jpg"
       }
     },
-    "name": "IMG-20261024-WA0003 // IMG-20261024-WA0005",
+    "name": "IMG-20261024-WA0003",
     "type": "Creature",
     "cost": 0
   },
@@ -1576,8 +1489,7 @@
     },
     "name": "Hoshimi Miyabi, Void Hunter",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_iginio": {
     "id": "creature_iginio",
@@ -1595,7 +1507,7 @@
         "image": "https://charisard48-commits.github.io/cubo/Creature/Iginio/Palpatine.png"
       }
     },
-    "name": "Iginio // Palpatine",
+    "name": "Iginio",
     "type": "Creature",
     "cost": 0
   },
@@ -1611,8 +1523,7 @@
     },
     "name": "Il Mona",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_imperial_thunder_dragon_siegwurm": {
     "id": "creature_imperial_thunder_dragon_siegwurm",
@@ -1626,8 +1537,7 @@
     },
     "name": "Imperial Thunder Dragon Siegwurm",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_incubo_talebano": {
     "id": "creature_incubo_talebano",
@@ -1641,8 +1551,7 @@
     },
     "name": "Incubo Talebano",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_irelia_blade_dancer": {
     "id": "creature_irelia_blade_dancer",
@@ -1656,8 +1565,7 @@
     },
     "name": "Irelia, Blade Dancer",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_it_that_tells_a_story": {
     "id": "creature_it_that_tells_a_story",
@@ -1671,8 +1579,7 @@
     },
     "name": "It That Tells a Story",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_jhin_the_virtuoso": {
     "id": "creature_jhin_the_virtuoso",
@@ -1686,8 +1593,7 @@
     },
     "name": "Jhin, the Virtuoso",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_john_marston": {
     "id": "creature_john_marston",
@@ -1701,8 +1607,7 @@
     },
     "name": "John Marston,",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_jungle_pocket_kiseki_s_redemption": {
     "id": "creature_jungle_pocket_kiseki_s_redemption",
@@ -1716,8 +1621,7 @@
     },
     "name": "Jungle Pocket, Kiseki's Redemption",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_kageyama_tobio": {
     "id": "creature_kageyama_tobio",
@@ -1731,8 +1635,7 @@
     },
     "name": "Kageyama Tobio",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_kai_sa_daughter_of_the_void": {
     "id": "creature_kai_sa_daughter_of_the_void",
@@ -1746,8 +1649,7 @@
     },
     "name": "Kai'sa, Daughter of the Void",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_kamina_fearless_demon_leader": {
     "id": "creature_kamina_fearless_demon_leader",
@@ -1761,8 +1663,7 @@
     },
     "name": "Kamina, Fearless Demon Leader",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_kara_housemaid_deviant": {
     "id": "creature_kara_housemaid_deviant",
@@ -1776,8 +1677,7 @@
     },
     "name": "Kara, Housemaid Deviant",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_img_20261028_wa0004": {
     "id": "creature_img_20261028_wa0004",
@@ -1795,7 +1695,7 @@
         "image": "https://charisard48-commits.github.io/cubo/Creature/Kayn/IMG-20261028-WA0006.jpg"
       }
     },
-    "name": "IMG-20261028-WA0004 // IMG-20261028-WA0006",
+    "name": "IMG-20261028-WA0004",
     "type": "Creature",
     "cost": 0
   },
@@ -1811,8 +1711,7 @@
     },
     "name": "King Halo",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_king_julien": {
     "id": "creature_king_julien",
@@ -1826,8 +1725,7 @@
     },
     "name": "King Julien",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_kitasan_black_everyone_s_favorite": {
     "id": "creature_kitasan_black_everyone_s_favorite",
@@ -1841,8 +1739,7 @@
     },
     "name": "Kitasan Black, Everyone's Favorite",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_kotaro_bokuto": {
     "id": "creature_kotaro_bokuto",
@@ -1856,8 +1753,7 @@
     },
     "name": "Kotaro Bokuto",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_lace_child_spun_mad": {
     "id": "creature_lace_child_spun_mad",
@@ -1875,7 +1771,7 @@
         "image": "https://charisard48-commits.github.io/cubo/Creature/Lace/IMG-20261117-WA0005.jpg"
       }
     },
-    "name": "Lace, Child Spun Mad // IMG-20261117-WA0005",
+    "name": "Lace, Child Spun Mad",
     "type": "Creature",
     "cost": 0
   },
@@ -1891,8 +1787,7 @@
     },
     "name": "Lee Sin, Blind Monk",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_link_hero_of_time": {
     "id": "creature_link_hero_of_time",
@@ -1906,8 +1801,7 @@
     },
     "name": "Link, Hero of Time",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_link_1": {
     "id": "creature_link_1",
@@ -1921,8 +1815,7 @@
     },
     "name": "Link-1",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_lord_shen": {
     "id": "creature_lord_shen",
@@ -1936,8 +1829,7 @@
     },
     "name": "Lord Shen",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_lozenge_magus": {
     "id": "creature_lozenge_magus",
@@ -1951,8 +1843,7 @@
     },
     "name": "Lozenge Magus",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_maguu_kenki": {
     "id": "creature_maguu_kenki",
@@ -1966,8 +1857,7 @@
     },
     "name": "Maguu Kenki",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_malon": {
     "id": "creature_malon",
@@ -1981,8 +1871,7 @@
     },
     "name": "Malon",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_manhattan_cafe_jet_black_phantom": {
     "id": "creature_manhattan_cafe_jet_black_phantom",
@@ -1996,8 +1885,7 @@
     },
     "name": "Manhattan Cafe, Jet Black Phantom",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_markus_leader_of_jericho": {
     "id": "creature_markus_leader_of_jericho",
@@ -2011,8 +1899,7 @@
     },
     "name": "Markus, Leader of Jericho",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_matikanetannhauser_a_k_a_mambo": {
     "id": "creature_matikanetannhauser_a_k_a_mambo",
@@ -2026,8 +1913,7 @@
     },
     "name": "Matikanetannhauser A.K.A. _Mambo_",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_mavuika_pyro_archom": {
     "id": "creature_mavuika_pyro_archom",
@@ -2041,8 +1927,7 @@
     },
     "name": "Mavuika, Pyro Archom",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_mishra": {
     "id": "creature_mishra",
@@ -2056,8 +1941,7 @@
     },
     "name": "Mishra",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_nahida_dendro_archon": {
     "id": "creature_nahida_dendro_archon",
@@ -2071,8 +1955,7 @@
     },
     "name": "Nahida, Dendro Archon",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_narset_enlighttned_soul": {
     "id": "creature_narset_enlighttned_soul",
@@ -2086,8 +1969,7 @@
     },
     "name": "Narset, Enlighttned Soul",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_nasus_curator_of_the_sands": {
     "id": "creature_nasus_curator_of_the_sands",
@@ -2101,8 +1983,7 @@
     },
     "name": "Nasus, Curator of the Sands",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_nice_nature": {
     "id": "creature_nice_nature",
@@ -2116,8 +1997,7 @@
     },
     "name": "Nice Nature",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_nicola": {
     "id": "creature_nicola",
@@ -2131,8 +2011,7 @@
     },
     "name": "Nicola",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_noelle_genshin": {
     "id": "creature_noelle_genshin",
@@ -2146,8 +2025,7 @@
     },
     "name": "Noelle(genshin)",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_obamna": {
     "id": "creature_obamna",
@@ -2165,7 +2043,7 @@
         "image": "https://charisard48-commits.github.io/cubo/Creature/Obama/Obama%20Triangle.png"
       }
     },
-    "name": "Obamna // Obama Triangle",
+    "name": "Obamna",
     "type": "Creature",
     "cost": 0
   },
@@ -2181,8 +2059,7 @@
     },
     "name": "Oguri Cap, Hungry Eater",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_paul_petta_maniac_inventor": {
     "id": "creature_paul_petta_maniac_inventor",
@@ -2196,8 +2073,7 @@
     },
     "name": "Paul Petta, Maniac Inventor",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_po_dragon_warrior": {
     "id": "creature_po_dragon_warrior",
@@ -2211,8 +2087,7 @@
     },
     "name": "Po, Dragon Warrior",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_primal_aspid": {
     "id": "creature_primal_aspid",
@@ -2226,8 +2101,7 @@
     },
     "name": "Primal Aspid",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_raiden_shogun_electro_archon": {
     "id": "creature_raiden_shogun_electro_archon",
@@ -2241,8 +2115,7 @@
     },
     "name": "Raiden Shogun, Electro Archon",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_razor_legend_of_wolvendom": {
     "id": "creature_razor_legend_of_wolvendom",
@@ -2256,8 +2129,7 @@
     },
     "name": "Razor, Legend of Wolvendom",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_rell_iron_maiden": {
     "id": "creature_rell_iron_maiden",
@@ -2271,8 +2143,7 @@
     },
     "name": "Rell, Iron Maiden",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_schilvio": {
     "id": "creature_schilvio",
@@ -2290,7 +2161,7 @@
         "image": "https://charisard48-commits.github.io/cubo/Creature/Schilvio/Noelle%28dog%29.jpg"
       }
     },
-    "name": "Schilvio // Noelle(dog)",
+    "name": "Schilvio",
     "type": "Creature",
     "cost": 0
   },
@@ -2306,8 +2177,7 @@
     },
     "name": "Seth, Shrine Guardian",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_shadow_wizard_money_gang": {
     "id": "creature_shadow_wizard_money_gang",
@@ -2321,8 +2191,7 @@
     },
     "name": "Shadow Wizard Money Gang",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_shakra_ringwielder": {
     "id": "creature_shakra_ringwielder",
@@ -2336,8 +2205,7 @@
     },
     "name": "Shakra, Ringwielder",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_sherma_little_pilgrim": {
     "id": "creature_sherma_little_pilgrim",
@@ -2351,8 +2219,7 @@
     },
     "name": "Sherma, Little Pilgrim",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_skye_great_reclaimer": {
     "id": "creature_skye_great_reclaimer",
@@ -2366,8 +2233,7 @@
     },
     "name": "Skye, Great Reclaimer",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_smolder_fiery_fledgling": {
     "id": "creature_smolder_fiery_fledgling",
@@ -2381,8 +2247,7 @@
     },
     "name": "Smolder, Fiery Fledgling",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_soul_master": {
     "id": "creature_soul_master",
@@ -2400,7 +2265,7 @@
         "image": "https://charisard48-commits.github.io/cubo/Creature/Soul%20Master/soul-tyrant.png"
       }
     },
-    "name": "Soul Master // Soul Tyrant",
+    "name": "Soul Master",
     "type": "Creature",
     "cost": 0
   },
@@ -2416,8 +2281,7 @@
     },
     "name": "Stay Gold, Terrorist",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_syndra_the_dark_sovereign": {
     "id": "creature_syndra_the_dark_sovereign",
@@ -2431,8 +2295,7 @@
     },
     "name": "Syndra, the Dark Sovereign",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_t_m_opera_o": {
     "id": "creature_t_m_opera_o",
@@ -2446,8 +2309,7 @@
     },
     "name": "T.M. Opera O",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_talon_blade_s_shadow": {
     "id": "creature_talon_blade_s_shadow",
@@ -2461,8 +2323,7 @@
     },
     "name": "Talon, Blade's Shadow",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_teemo_swift_scout": {
     "id": "creature_teemo_swift_scout",
@@ -2476,8 +2337,7 @@
     },
     "name": "Teemo, Swift Scout",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_terrifying_fish": {
     "id": "creature_terrifying_fish",
@@ -2491,8 +2351,7 @@
     },
     "name": "Terrifying fish",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_the_gamer_girl": {
     "id": "creature_the_gamer_girl",
@@ -2506,8 +2365,7 @@
     },
     "name": "The Gamer Girl",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_img_20261024_wa0002": {
     "id": "creature_img_20261024_wa0002",
@@ -2525,7 +2383,7 @@
         "image": "https://charisard48-commits.github.io/cubo/Creature/The%20Knight/photo_2026-11-19_17-10-28.jpg"
       }
     },
-    "name": "IMG-20261024-WA0002 // Photo_2026 11 19_17 10 28",
+    "name": "IMG-20261024-WA0002",
     "type": "Creature",
     "cost": 0
   },
@@ -2541,8 +2399,7 @@
     },
     "name": "The Moonlight Dragon Strikewurm",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_the_rogue": {
     "id": "creature_the_rogue",
@@ -2556,8 +2413,7 @@
     },
     "name": "The Rogue",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_tokai_teio_miracle_horse": {
     "id": "creature_tokai_teio_miracle_horse",
@@ -2571,8 +2427,7 @@
     },
     "name": "Tokai Teio, Miracle Horse",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_trobbio_master_of_the_stage": {
     "id": "creature_trobbio_master_of_the_stage",
@@ -2590,7 +2445,7 @@
         "image": "https://charisard48-commits.github.io/cubo/Creature/Trobbio/Trobbio%2C%20Tormented%20One.png"
       }
     },
-    "name": "Trobbio, Master of the Stage // Trobbio, Tormented One",
+    "name": "Trobbio, Master of the Stage",
     "type": "Creature",
     "cost": 0
   },
@@ -2610,7 +2465,7 @@
         "image": "https://charisard48-commits.github.io/cubo/Creature/Undyne%2C%20Royal%20Guard/undyne-the-undying.png"
       }
     },
-    "name": "Undyne Royal Guard // Undyne The Undying",
+    "name": "Undyne Royal Guard",
     "type": "Creature",
     "cost": 0
   },
@@ -2626,8 +2481,7 @@
     },
     "name": "Urza and Mishra",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_venti_anemo_archon": {
     "id": "creature_venti_anemo_archon",
@@ -2641,8 +2495,7 @@
     },
     "name": "Venti, Anemo Archon",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_viego_ruined_king": {
     "id": "creature_viego_ruined_king",
@@ -2656,8 +2509,7 @@
     },
     "name": "Viego, Ruined King",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_wide_putin": {
     "id": "creature_wide_putin",
@@ -2671,8 +2523,7 @@
     },
     "name": "Wide Putin",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_yasuo_unforgiven": {
     "id": "creature_yasuo_unforgiven",
@@ -2686,8 +2537,7 @@
     },
     "name": "Yasuo, Unforgiven",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_yi_solarians_hope": {
     "id": "creature_yi_solarians_hope",
@@ -2701,8 +2551,7 @@
     },
     "name": "Yi, Solarians' Hope",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_yunara_unbroken_faith": {
     "id": "creature_yunara_unbroken_faith",
@@ -2716,8 +2565,7 @@
     },
     "name": "Yunara, Unbroken Faith",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_zelda_princess_of_destiny": {
     "id": "creature_zelda_princess_of_destiny",
@@ -2731,8 +2579,7 @@
     },
     "name": "Zelda, Princess of Destiny",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_zeri_spark_of_zaun": {
     "id": "creature_zeri_spark_of_zaun",
@@ -2746,8 +2593,7 @@
     },
     "name": "Zeri, Spark of Zaun",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_zhongli_geo_archon": {
     "id": "creature_zhongli_geo_archon",
@@ -2761,8 +2607,7 @@
     },
     "name": "Zhongli, Geo Archon",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_zote_the_mighty": {
     "id": "creature_zote_the_mighty",
@@ -2780,7 +2625,7 @@
         "image": "https://charisard48-commits.github.io/cubo/Creature/Zote%20the%20Mighty/grey-prince-zote.png"
       }
     },
-    "name": "Zote The Mighty // Grey Prince Zote",
+    "name": "Zote The Mighty",
     "type": "Creature",
     "cost": 0
   },
@@ -2796,8 +2641,7 @@
     },
     "name": "Absolute Radiance",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_aldo_giovanni_e_giacomo": {
     "id": "creature_aldo_giovanni_e_giacomo",
@@ -2811,8 +2655,7 @@
     },
     "name": "Aldo Giovanni E Giacomo",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_alphys_royal_scientist": {
     "id": "creature_alphys_royal_scientist",
@@ -2826,8 +2669,7 @@
     },
     "name": "Alphys Royal Scientist",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_armstrong": {
     "id": "creature_armstrong",
@@ -2841,8 +2683,7 @@
     },
     "name": "armstrong",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_asgore_king_of_the_underground": {
     "id": "creature_asgore_king_of_the_underground",
@@ -2856,8 +2697,7 @@
     },
     "name": "Asgore King Of The Underground",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_ashe_frost_archer": {
     "id": "creature_ashe_frost_archer",
@@ -2871,8 +2711,7 @@
     },
     "name": "Ashe Frost Archer",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_ashswag_leader_of_the_invisible_mafia": {
     "id": "creature_ashswag_leader_of_the_invisible_mafia",
@@ -2886,8 +2725,7 @@
     },
     "name": "Ashswag Leader Of The Invisible Mafia",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_asriel_dreemurr": {
     "id": "creature_asriel_dreemurr",
@@ -2901,8 +2739,7 @@
     },
     "name": "Asriel Dreemurr",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_aurora_witch_between_worlds": {
     "id": "creature_aurora_witch_between_worlds",
@@ -2916,8 +2753,7 @@
     },
     "name": "Aurora Witch Between Worlds",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_baron_de_pettenis_to_the_crusades": {
     "id": "creature_baron_de_pettenis_to_the_crusades",
@@ -2931,8 +2767,7 @@
     },
     "name": "Baron De Pettenis To The Crusades",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_blade_wolf": {
     "id": "creature_blade_wolf",
@@ -2946,8 +2781,7 @@
     },
     "name": "blade wolf",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_broken_vessel": {
     "id": "creature_broken_vessel",
@@ -2961,8 +2795,7 @@
     },
     "name": "Broken Vessel",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_brother_oro_mato": {
     "id": "creature_brother_oro_mato",
@@ -2976,8 +2809,7 @@
     },
     "name": "Brother Oro  Mato",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_bt_7274": {
     "id": "creature_bt_7274",
@@ -2991,8 +2823,7 @@
     },
     "name": "Bt 7274",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_carmelita_skarrsinger": {
     "id": "creature_carmelita_skarrsinger",
@@ -3006,8 +2837,7 @@
     },
     "name": "Carmelita Skarrsinger",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_charles_indigenous_rescuer": {
     "id": "creature_charles_indigenous_rescuer",
@@ -3021,8 +2851,7 @@
     },
     "name": "Charles Indigenous Rescuer",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_clownpierce_king_of_the_nether": {
     "id": "creature_clownpierce_king_of_the_nether",
@@ -3036,8 +2865,7 @@
     },
     "name": "Clownpierce King Of The Nether",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_cornifer_map_expert": {
     "id": "creature_cornifer_map_expert",
@@ -3051,8 +2879,7 @@
     },
     "name": "Cornifer Map Expert",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_d3rlord3_the_one_who_deceive_god": {
     "id": "creature_d3rlord3_the_one_who_deceive_god",
@@ -3066,8 +2893,7 @@
     },
     "name": "D3Rlord3 The One Who Deceive God",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_dante_sparda_successor": {
     "id": "creature_dante_sparda_successor",
@@ -3081,8 +2907,7 @@
     },
     "name": "Dante Sparda Successor",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_dutch_van_der_linde": {
     "id": "creature_dutch_van_der_linde",
@@ -3096,8 +2921,7 @@
     },
     "name": "Dutch Van Der Linde",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_evelynn_agonys_embrace": {
     "id": "creature_evelynn_agonys_embrace",
@@ -3111,8 +2935,7 @@
     },
     "name": "Evelynn Agonys Embrace",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_ezreal_prodigal_explorer": {
     "id": "creature_ezreal_prodigal_explorer",
@@ -3126,8 +2949,7 @@
     },
     "name": "Ezreal Prodigal Explorer",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_fencing_fire_ferret": {
     "id": "creature_fencing_fire_ferret",
@@ -3141,8 +2963,7 @@
     },
     "name": "Fencing Fire Ferret",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_fiora_grand_duelist": {
     "id": "creature_fiora_grand_duelist",
@@ -3156,8 +2977,7 @@
     },
     "name": "Fiora Grand Duelist",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_flamefrags_immortal_demon": {
     "id": "creature_flamefrags_immortal_demon",
@@ -3171,8 +2991,7 @@
     },
     "name": "Flamefrags Immortal Demon",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_great_nailsage_sly": {
     "id": "creature_great_nailsage_sly",
@@ -3186,8 +3005,7 @@
     },
     "name": "Great Nailsage Sly",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_griselbranch": {
     "id": "creature_griselbranch",
@@ -3201,8 +3019,7 @@
     },
     "name": "griselbranch",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_grub": {
     "id": "creature_grub",
@@ -3216,8 +3033,7 @@
     },
     "name": "grub",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_hornet_hero_of_pharloom": {
     "id": "creature_hornet_hero_of_pharloom",
@@ -3231,8 +3047,7 @@
     },
     "name": "Hornet Hero Of Pharloom",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_iselda_map_merchant": {
     "id": "creature_iselda_map_merchant",
@@ -3246,8 +3061,7 @@
     },
     "name": "Iselda Map Merchant",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_jetstream_sam": {
     "id": "creature_jetstream_sam",
@@ -3261,8 +3075,7 @@
     },
     "name": "jetstream sam",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_kai": {
     "id": "creature_kai",
@@ -3276,8 +3089,7 @@
     },
     "name": "kai",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_kalea_surging_wave": {
     "id": "creature_kalea_surging_wave",
@@ -3291,8 +3103,7 @@
     },
     "name": "Kalea Surging Wave",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_lettucek_leader_of_law": {
     "id": "creature_lettucek_leader_of_law",
@@ -3306,8 +3117,7 @@
     },
     "name": "Lettucek Leader Of Law",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_lifes_light": {
     "id": "creature_lifes_light",
@@ -3321,8 +3131,7 @@
     },
     "name": "Lifes Light",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_markoth_dream_warriors": {
     "id": "creature_markoth_dream_warriors",
@@ -3336,8 +3145,7 @@
     },
     "name": "Markoth Dream Warriors",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_mettaton_ex": {
     "id": "creature_mettaton_ex",
@@ -3351,8 +3159,7 @@
     },
     "name": "Mettaton Ex",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_mistral": {
     "id": "creature_mistral",
@@ -3366,8 +3173,7 @@
     },
     "name": "mistral",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_monsoon": {
     "id": "creature_monsoon",
@@ -3381,8 +3187,7 @@
     },
     "name": "monsoon",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_nero_knight_of_order_of_the_sword": {
     "id": "creature_nero_knight_of_order_of_the_sword",
@@ -3396,8 +3201,7 @@
     },
     "name": "Nero Knight Of Order Of The Sword",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_ori_spirit_tree_protector": {
     "id": "creature_ori_spirit_tree_protector",
@@ -3411,8 +3215,7 @@
     },
     "name": "Ori Spirit Tree Protector",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_pablo": {
     "id": "creature_pablo",
@@ -3426,8 +3229,7 @@
     },
     "name": "pablo",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_parrotx2_unstable_genius": {
     "id": "creature_parrotx2_unstable_genius",
@@ -3441,8 +3243,7 @@
     },
     "name": "Parrotx2 Unstable Genius",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_quirrel_monomon_apprendice": {
     "id": "creature_quirrel_monomon_apprendice",
@@ -3456,8 +3257,7 @@
     },
     "name": "Quirrel Monomon Apprendice",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_raiden": {
     "id": "creature_raiden",
@@ -3471,8 +3271,7 @@
     },
     "name": "raiden",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_redgi_king_of_rats": {
     "id": "creature_redgi_king_of_rats",
@@ -3486,8 +3285,7 @@
     },
     "name": "Redgi King Of Rats",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_rozar_lupical_expert_taunter": {
     "id": "creature_rozar_lupical_expert_taunter",
@@ -3501,8 +3299,7 @@
     },
     "name": "Rozar Lupical Expert Taunter",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_sadie_adler_hellfire": {
     "id": "creature_sadie_adler_hellfire",
@@ -3516,8 +3313,7 @@
     },
     "name": "Sadie Adler Hellfire",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_sphinxs_calm_channeler": {
     "id": "creature_sphinxs_calm_channeler",
@@ -3531,8 +3327,7 @@
     },
     "name": "Sphinxs Calm Channeler",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_spokeishere_word_manipulator": {
     "id": "creature_spokeishere_word_manipulator",
@@ -3546,8 +3341,7 @@
     },
     "name": "Spokeishere Word Manipulator",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_steve_notch_creation": {
     "id": "creature_steve_notch_creation",
@@ -3561,8 +3355,7 @@
     },
     "name": "Steve Notch Creation",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_sundowner": {
     "id": "creature_sundowner",
@@ -3576,8 +3369,7 @@
     },
     "name": "sundowner",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_tai_lung": {
     "id": "creature_tai_lung",
@@ -3591,8 +3383,7 @@
     },
     "name": "tai lung",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_the_director": {
     "id": "creature_the_director",
@@ -3606,8 +3397,7 @@
     },
     "name": "The Director",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_the_ender_dragon": {
     "id": "creature_the_ender_dragon",
@@ -3621,8 +3411,7 @@
     },
     "name": "The Ender Dragon",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_the_great_papyrus": {
     "id": "creature_the_great_papyrus",
@@ -3636,8 +3425,7 @@
     },
     "name": "The Great Papyrus",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_the_seer": {
     "id": "creature_the_seer",
@@ -3651,8 +3439,7 @@
     },
     "name": "The Seer",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_toriel_caring_mother": {
     "id": "creature_toriel_caring_mother",
@@ -3666,8 +3453,7 @@
     },
     "name": "Toriel Caring Mother",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_traitor_lord": {
     "id": "creature_traitor_lord",
@@ -3681,8 +3467,7 @@
     },
     "name": "Traitor Lord",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_vergil_the_alpha_and_the_omega": {
     "id": "creature_vergil_the_alpha_and_the_omega",
@@ -3696,8 +3481,7 @@
     },
     "name": "Vergil The Alpha And The Omega",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_vi_piltover_enforcer": {
     "id": "creature_vi_piltover_enforcer",
@@ -3711,8 +3495,7 @@
     },
     "name": "Vi Piltover Enforcer",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_wemmbu_the_bravest_warrior": {
     "id": "creature_wemmbu_the_bravest_warrior",
@@ -3726,8 +3509,7 @@
     },
     "name": "Wemmbu The Bravest Warrior",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_white_lady": {
     "id": "creature_white_lady",
@@ -3741,8 +3523,7 @@
     },
     "name": "White Lady",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "creature_x_borg_firaga_armor": {
     "id": "creature_x_borg_firaga_armor",
@@ -3756,8 +3537,7 @@
     },
     "name": "X Borg Firaga Armor",
     "type": "Creature",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_alaska_king_size_bed": {
     "id": "instant_alaska_king_size_bed",
@@ -3771,8 +3551,7 @@
     },
     "name": "Alaska King Size Bed",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_awww_hell_nah": {
     "id": "instant_awww_hell_nah",
@@ -3786,8 +3565,7 @@
     },
     "name": "Awww Hell Nah!!!",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_back_form_injury": {
     "id": "instant_back_form_injury",
@@ -3801,8 +3579,7 @@
     },
     "name": "Back Form Injury",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_biden_blast": {
     "id": "instant_biden_blast",
@@ -3816,8 +3593,7 @@
     },
     "name": "Biden Blast",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_coincidence": {
     "id": "instant_coincidence",
@@ -3831,8 +3607,7 @@
     },
     "name": "Coincidence",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_comb_the_desert": {
     "id": "instant_comb_the_desert",
@@ -3846,8 +3621,7 @@
     },
     "name": "Comb the Desert",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_critical_misplay": {
     "id": "instant_critical_misplay",
@@ -3861,8 +3635,7 @@
     },
     "name": "Critical  Misplay",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_curse_of_ra": {
     "id": "instant_curse_of_ra",
@@ -3876,8 +3649,7 @@
     },
     "name": "Curse of Ra",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_dancing_granade": {
     "id": "instant_dancing_granade",
@@ -3891,8 +3663,7 @@
     },
     "name": "Dancing Granade",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_dateko_iron_wall": {
     "id": "instant_dateko_iron_wall",
@@ -3906,8 +3677,7 @@
     },
     "name": "Dateko Iron Wall",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_dead_eye_lethal_weapon": {
     "id": "instant_dead_eye_lethal_weapon",
@@ -3921,8 +3691,7 @@
     },
     "name": "Dead Eye, Lethal Weapon",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_deadly_flourish": {
     "id": "instant_deadly_flourish",
@@ -3936,8 +3705,7 @@
     },
     "name": "Deadly Flourish",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_definitely_a_boss_fight": {
     "id": "instant_definitely_a_boss_fight",
@@ -3951,8 +3719,7 @@
     },
     "name": "Definitely a Boss Fight",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_get_rotated_idiot": {
     "id": "instant_get_rotated_idiot",
@@ -3966,8 +3733,7 @@
     },
     "name": "Get Rotated, Idiot",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_grizzly_s_sloth": {
     "id": "instant_grizzly_s_sloth",
@@ -3981,8 +3747,7 @@
     },
     "name": "Grizzly's Sloth",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_inertial_drift": {
     "id": "instant_inertial_drift",
@@ -3996,8 +3761,7 @@
     },
     "name": "Inertial Drift",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_i_m_going_to_turn_into_a_truck_now": {
     "id": "instant_i_m_going_to_turn_into_a_truck_now",
@@ -4011,8 +3775,7 @@
     },
     "name": "I’m going to turn into a truck now",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_kratos_falling": {
     "id": "instant_kratos_falling",
@@ -4026,8 +3789,7 @@
     },
     "name": "Kratos Falling",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_last_moment_of_glory": {
     "id": "instant_last_moment_of_glory",
@@ -4041,8 +3803,7 @@
     },
     "name": "Last Moment of Glory",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_lo_siento_wilson": {
     "id": "instant_lo_siento_wilson",
@@ -4056,8 +3817,7 @@
     },
     "name": "Lo siento Wilson",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_mayonnaise_on_an_escalator_s_i_m_p": {
     "id": "instant_mayonnaise_on_an_escalator_s_i_m_p",
@@ -4071,8 +3831,7 @@
     },
     "name": "Mayonnaise on an Escalator (S.I.M.P.)",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_medicine_pipe": {
     "id": "instant_medicine_pipe",
@@ -4086,8 +3845,7 @@
     },
     "name": "Medicine Pipe",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_miku_miku_beam": {
     "id": "instant_miku_miku_beam",
@@ -4101,8 +3859,7 @@
     },
     "name": "Miku Miku Beam",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_nuh_uh": {
     "id": "instant_nuh_uh",
@@ -4116,8 +3873,7 @@
     },
     "name": "Nuh Uh",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_pale_nails": {
     "id": "instant_pale_nails",
@@ -4131,8 +3887,7 @@
     },
     "name": "Pale Nails",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_perfect_parry": {
     "id": "instant_perfect_parry",
@@ -4146,8 +3901,7 @@
     },
     "name": "Perfect Parry",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_plunging_strike": {
     "id": "instant_plunging_strike",
@@ -4161,8 +3915,7 @@
     },
     "name": "Plunging Strike",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_rune_rage": {
     "id": "instant_rune_rage",
@@ -4176,8 +3929,7 @@
     },
     "name": "Rune rage",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_screenshot_20261217_161518": {
     "id": "instant_screenshot_20261217_161518",
@@ -4191,8 +3943,7 @@
     },
     "name": "Screenshot_20261217_161518",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_seal_of_approval": {
     "id": "instant_seal_of_approval",
@@ -4206,8 +3957,7 @@
     },
     "name": "Seal of Approval",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_serpent_s_envy": {
     "id": "instant_serpent_s_envy",
@@ -4221,8 +3971,7 @@
     },
     "name": "Serpent's Envy",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_sharp_dart": {
     "id": "instant_sharp_dart",
@@ -4236,8 +3985,7 @@
     },
     "name": "Sharp Dart",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_silkspear": {
     "id": "instant_silkspear",
@@ -4251,8 +3999,7 @@
     },
     "name": "Silkspear",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_thread_storm": {
     "id": "instant_thread_storm",
@@ -4266,8 +4013,7 @@
     },
     "name": "Thread Storm",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_topolino": {
     "id": "instant_topolino",
@@ -4281,8 +4027,7 @@
     },
     "name": "Topolino",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_try_not_to_laugh": {
     "id": "instant_try_not_to_laugh",
@@ -4296,8 +4041,7 @@
     },
     "name": "Try Not To Laugh",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_unatural_confidence": {
     "id": "instant_unatural_confidence",
@@ -4311,8 +4055,7 @@
     },
     "name": "Unatural Confidence",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_what_s_your_genda": {
     "id": "instant_what_s_your_genda",
@@ -4326,8 +4069,7 @@
     },
     "name": "What's your Genda",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_biological_growth": {
     "id": "instant_biological_growth",
@@ -4341,8 +4083,7 @@
     },
     "name": "Biological Growth",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_black_blast": {
     "id": "instant_black_blast",
@@ -4356,8 +4097,7 @@
     },
     "name": "black blast",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_blue_blast": {
     "id": "instant_blue_blast",
@@ -4371,8 +4111,7 @@
     },
     "name": "blue blast",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_dont_look_back_or_far_ahead": {
     "id": "instant_dont_look_back_or_far_ahead",
@@ -4386,8 +4125,7 @@
     },
     "name": "Dont Look Back Or Far Ahead",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_drunk_driving": {
     "id": "instant_drunk_driving",
@@ -4401,8 +4139,7 @@
     },
     "name": "Drunk Driving",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_encrypted_command": {
     "id": "instant_encrypted_command",
@@ -4416,8 +4153,7 @@
     },
     "name": "Encrypted Command",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_flashbang": {
     "id": "instant_flashbang",
@@ -4431,8 +4167,7 @@
     },
     "name": "flashbang",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_get_in_the_car": {
     "id": "instant_get_in_the_car",
@@ -4446,8 +4181,7 @@
     },
     "name": "get in the car",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_go_and_dont_look_back": {
     "id": "instant_go_and_dont_look_back",
@@ -4461,8 +4195,7 @@
     },
     "name": "Go And Dont Look Back",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_green_blast": {
     "id": "instant_green_blast",
@@ -4476,8 +4209,7 @@
     },
     "name": "green blast",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_gunslinger": {
     "id": "instant_gunslinger",
@@ -4491,8 +4223,7 @@
     },
     "name": "gunslinger",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_mercy_or_fight": {
     "id": "instant_mercy_or_fight",
@@ -4506,8 +4237,7 @@
     },
     "name": "Mercy Or Fight",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_nature_recall": {
     "id": "instant_nature_recall",
@@ -4521,8 +4251,7 @@
     },
     "name": "Nature Recall",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_necro_fusion": {
     "id": "instant_necro_fusion",
@@ -4536,8 +4265,7 @@
     },
     "name": "necro fusion",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_outstanding_issue": {
     "id": "instant_outstanding_issue",
@@ -4551,8 +4279,7 @@
     },
     "name": "Outstanding Issue",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_overcoming_yourself": {
     "id": "instant_overcoming_yourself",
@@ -4566,8 +4293,7 @@
     },
     "name": "Overcoming Yourself",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_pills": {
     "id": "instant_pills",
@@ -4581,8 +4307,7 @@
     },
     "name": "pills",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_qi_talisman_detonation": {
     "id": "instant_qi_talisman_detonation",
@@ -4596,8 +4321,7 @@
     },
     "name": "Qi Talisman Detonation",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_red_blast": {
     "id": "instant_red_blast",
@@ -4611,8 +4335,7 @@
     },
     "name": "red blast",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_royalguard": {
     "id": "instant_royalguard",
@@ -4626,8 +4349,7 @@
     },
     "name": "royalguard",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_seething_melody": {
     "id": "instant_seething_melody",
@@ -4641,8 +4363,7 @@
     },
     "name": "Seething Melody",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_show_and_take": {
     "id": "instant_show_and_take",
@@ -4656,8 +4377,7 @@
     },
     "name": "Show And Take",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_sisifo": {
     "id": "instant_sisifo",
@@ -4671,8 +4391,7 @@
     },
     "name": "sisifo",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_steam_support": {
     "id": "instant_steam_support",
@@ -4686,8 +4405,7 @@
     },
     "name": "Steam Support",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_storming_creativity": {
     "id": "instant_storming_creativity",
@@ -4701,8 +4419,7 @@
     },
     "name": "Storming Creativity",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_substitution": {
     "id": "instant_substitution",
@@ -4716,8 +4433,7 @@
     },
     "name": "substitution",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_swordmaster": {
     "id": "instant_swordmaster",
@@ -4731,8 +4447,7 @@
     },
     "name": "swordmaster",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_trickster": {
     "id": "instant_trickster",
@@ -4746,8 +4461,7 @@
     },
     "name": "trickster",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_unbounded_counter": {
     "id": "instant_unbounded_counter",
@@ -4761,8 +4475,7 @@
     },
     "name": "unbounded counter",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "instant_white_blast": {
     "id": "instant_white_blast",
@@ -4776,8 +4489,7 @@
     },
     "name": "white blast",
     "type": "Instant",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "planeswalker_andrea": {
     "id": "planeswalker_andrea",
@@ -4791,8 +4503,7 @@
     },
     "name": "Andrea",
     "type": "Planeswalker",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "planeswalker_dirty_deeds_done_dirt_cheap": {
     "id": "planeswalker_dirty_deeds_done_dirt_cheap",
@@ -4806,8 +4517,7 @@
     },
     "name": "Dirty Deeds Done Dirt Cheap",
     "type": "Planeswalker",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "planeswalker_sans_the_skeleton": {
     "id": "planeswalker_sans_the_skeleton",
@@ -4821,8 +4531,7 @@
     },
     "name": "Sans the Skeleton",
     "type": "Planeswalker",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "planeswalker_ald": {
     "id": "planeswalker_ald",
@@ -4836,8 +4545,7 @@
     },
     "name": "aldà",
     "type": "Planeswalker",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "planeswalker_chetto": {
     "id": "planeswalker_chetto",
@@ -4851,8 +4559,7 @@
     },
     "name": "chetto",
     "type": "Planeswalker",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "planeswalker_diego": {
     "id": "planeswalker_diego",
@@ -4866,8 +4573,7 @@
     },
     "name": "diego",
     "type": "Planeswalker",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "planeswalker_francesco": {
     "id": "planeswalker_francesco",
@@ -4881,8 +4587,7 @@
     },
     "name": "francesco",
     "type": "Planeswalker",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "planeswalker_furio": {
     "id": "planeswalker_furio",
@@ -4896,8 +4601,7 @@
     },
     "name": "furio",
     "type": "Planeswalker",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "planeswalker_lisa": {
     "id": "planeswalker_lisa",
@@ -4911,8 +4615,7 @@
     },
     "name": "lisa",
     "type": "Planeswalker",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "planeswalker_signo": {
     "id": "planeswalker_signo",
@@ -4926,8 +4629,7 @@
     },
     "name": "signo",
     "type": "Planeswalker",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_absorbed_in_the_darkness": {
     "id": "sorcery_absorbed_in_the_darkness",
@@ -4941,8 +4643,7 @@
     },
     "name": "Absorbed in the Darkness",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_another_one": {
     "id": "sorcery_another_one",
@@ -4956,8 +4657,7 @@
     },
     "name": "Another One",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_briscola": {
     "id": "sorcery_briscola",
@@ -4971,8 +4671,7 @@
     },
     "name": "Briscola",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_copy_strategy": {
     "id": "sorcery_copy_strategy",
@@ -4986,8 +4685,7 @@
     },
     "name": "Copy Strategy",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_double_or_nothing": {
     "id": "sorcery_double_or_nothing",
@@ -5001,8 +4699,7 @@
     },
     "name": "Double or Nothing",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_dragon_s_wrath": {
     "id": "sorcery_dragon_s_wrath",
@@ -5016,8 +4713,7 @@
     },
     "name": "Dragon's Wrath",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_fight_or_flight": {
     "id": "sorcery_fight_or_flight",
@@ -5031,8 +4727,7 @@
     },
     "name": "Fight or Flight",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_fox_s_greed": {
     "id": "sorcery_fox_s_greed",
@@ -5046,8 +4741,7 @@
     },
     "name": "Fox's Greed",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_goat_s_lust": {
     "id": "sorcery_goat_s_lust",
@@ -5061,8 +4755,7 @@
     },
     "name": "Goat's Lust",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_god_is_with_me": {
     "id": "sorcery_god_is_with_me",
@@ -5076,8 +4769,7 @@
     },
     "name": "God is with Me!",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_golden_scar": {
     "id": "sorcery_golden_scar",
@@ -5091,8 +4783,7 @@
     },
     "name": "Golden Scar",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_heated_rivalry": {
     "id": "sorcery_heated_rivalry",
@@ -5106,8 +4797,7 @@
     },
     "name": "Heated Rivalry",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_injection_of_trenbolone": {
     "id": "sorcery_injection_of_trenbolone",
@@ -5121,8 +4811,7 @@
     },
     "name": "Injection of Trenbolone",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_keep_going": {
     "id": "sorcery_keep_going",
@@ -5136,8 +4825,7 @@
     },
     "name": "Keep going",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_listen_to_john_pork": {
     "id": "sorcery_listen_to_john_pork",
@@ -5151,8 +4839,7 @@
     },
     "name": "Listen to John Pork",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_nostalgic_times": {
     "id": "sorcery_nostalgic_times",
@@ -5166,8 +4853,7 @@
     },
     "name": "Nostalgic Times",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_pk_fire": {
     "id": "sorcery_pk_fire",
@@ -5181,8 +4867,7 @@
     },
     "name": "PK Fire",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_reaching_la_peace": {
     "id": "sorcery_reaching_la_peace",
@@ -5196,8 +4881,7 @@
     },
     "name": "Reaching La Peace",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_substitute": {
     "id": "sorcery_substitute",
@@ -5211,8 +4895,7 @@
     },
     "name": "Substitute",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_training_together": {
     "id": "sorcery_training_together",
@@ -5226,8 +4909,7 @@
     },
     "name": "Training Together",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_travel_in_the_map": {
     "id": "sorcery_travel_in_the_map",
@@ -5241,8 +4923,7 @@
     },
     "name": "Travel in the Map",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_vengo_a_empe_ar_a_mi_hijo": {
     "id": "sorcery_vengo_a_empe_ar_a_mi_hijo",
@@ -5256,8 +4937,7 @@
     },
     "name": "Vengo a Empeñar a Mi Hijo_",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_a_storm_is_approaching": {
     "id": "sorcery_a_storm_is_approaching",
@@ -5271,8 +4951,7 @@
     },
     "name": "A Storm Is Approaching",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_ban_your_main": {
     "id": "sorcery_ban_your_main",
@@ -5286,8 +4965,7 @@
     },
     "name": "Ban Your Main",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_decaded_reclamation": {
     "id": "sorcery_decaded_reclamation",
@@ -5301,8 +4979,7 @@
     },
     "name": "Decaded Reclamation",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_doktor_turn_off_my_pain_inhibitors": {
     "id": "sorcery_doktor_turn_off_my_pain_inhibitors",
@@ -5316,8 +4993,7 @@
     },
     "name": "Doktor Turn Off My Pain Inhibitors",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_faithless_rummaging": {
     "id": "sorcery_faithless_rummaging",
@@ -5331,8 +5007,7 @@
     },
     "name": "Faithless Rummaging",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_fighting_for_a_better_future": {
     "id": "sorcery_fighting_for_a_better_future",
@@ -5346,8 +5021,7 @@
     },
     "name": "Fighting For A Better Future",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_financial_irresponsible": {
     "id": "sorcery_financial_irresponsible",
@@ -5361,8 +5035,7 @@
     },
     "name": "Financial Irresponsible",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_fire_meteor": {
     "id": "sorcery_fire_meteor",
@@ -5376,8 +5049,7 @@
     },
     "name": "Fire Meteor",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_flooding_the_server": {
     "id": "sorcery_flooding_the_server",
@@ -5391,8 +5063,7 @@
     },
     "name": "Flooding The Server",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_getting_ahead": {
     "id": "sorcery_getting_ahead",
@@ -5406,8 +5077,7 @@
     },
     "name": "Getting Ahead",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_gold_lead": {
     "id": "sorcery_gold_lead",
@@ -5421,8 +5091,7 @@
     },
     "name": "Gold Lead",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_growth": {
     "id": "sorcery_growth",
@@ -5436,8 +5105,7 @@
     },
     "name": "growth",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_how_did_we_get_here": {
     "id": "sorcery_how_did_we_get_here",
@@ -5451,8 +5119,7 @@
     },
     "name": "How Did We Get Here",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_i_always_come_back": {
     "id": "sorcery_i_always_come_back",
@@ -5466,8 +5133,7 @@
     },
     "name": "I Always Come Back",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_keep_comboing": {
     "id": "sorcery_keep_comboing",
@@ -5481,8 +5147,7 @@
     },
     "name": "Keep Comboing",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_knock_off": {
     "id": "sorcery_knock_off",
@@ -5496,8 +5161,7 @@
     },
     "name": "knock off",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_last_command": {
     "id": "sorcery_last_command",
@@ -5511,8 +5175,7 @@
     },
     "name": "Last Command",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_lucky_streak": {
     "id": "sorcery_lucky_streak",
@@ -5526,8 +5189,7 @@
     },
     "name": "Lucky Streak",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_mambosis": {
     "id": "sorcery_mambosis",
@@ -5541,8 +5203,7 @@
     },
     "name": "mambosis",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_natural_law": {
     "id": "sorcery_natural_law",
@@ -5556,8 +5217,7 @@
     },
     "name": "Natural Law",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_open_the_gates_of_hell": {
     "id": "sorcery_open_the_gates_of_hell",
@@ -5571,8 +5231,7 @@
     },
     "name": "Open The Gates Of Hell",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_perfect_dap": {
     "id": "sorcery_perfect_dap",
@@ -5586,8 +5245,7 @@
     },
     "name": "Perfect Dap",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_reckless_incoursion": {
     "id": "sorcery_reckless_incoursion",
@@ -5601,8 +5259,7 @@
     },
     "name": "Reckless Incoursion",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_respawn_the_ender_dragon": {
     "id": "sorcery_respawn_the_ender_dragon",
@@ -5616,8 +5273,7 @@
     },
     "name": "Respawn The Ender Dragon",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_returned_from_the_ashes": {
     "id": "sorcery_returned_from_the_ashes",
@@ -5631,8 +5287,7 @@
     },
     "name": "Returned From The Ashes",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_search_for_a_sign": {
     "id": "sorcery_search_for_a_sign",
@@ -5646,8 +5301,7 @@
     },
     "name": "Search For A Sign",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_selfdestruct": {
     "id": "sorcery_selfdestruct",
@@ -5661,8 +5315,7 @@
     },
     "name": "selfdestruct",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_snail_projection": {
     "id": "sorcery_snail_projection",
@@ -5676,8 +5329,7 @@
     },
     "name": "Snail Projection",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_switcheroo": {
     "id": "sorcery_switcheroo",
@@ -5691,8 +5343,7 @@
     },
     "name": "switcheroo",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_time_walk_from_temu": {
     "id": "sorcery_time_walk_from_temu",
@@ -5706,8 +5357,7 @@
     },
     "name": "Time Walk From Temu",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_timereset": {
     "id": "sorcery_timereset",
@@ -5721,8 +5371,7 @@
     },
     "name": "timereset",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_witness_the_limit": {
     "id": "sorcery_witness_the_limit",
@@ -5736,8 +5385,7 @@
     },
     "name": "Witness The Limit",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "sorcery_yamatos_awakening": {
     "id": "sorcery_yamatos_awakening",
@@ -5751,8 +5399,7 @@
     },
     "name": "Yamatos Awakening",
     "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_abzan_s_biome": {
     "id": "land_abzan_s_biome",
@@ -5769,8 +5416,7 @@
     },
     "name": "Abzan's Biome",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_azorius_border": {
     "id": "land_azorius_border",
@@ -5787,8 +5433,7 @@
     },
     "name": "Azorius Border",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_bant_s_biome": {
     "id": "land_bant_s_biome",
@@ -5805,8 +5450,7 @@
     },
     "name": "Bant's Biome",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_boros_border": {
     "id": "land_boros_border",
@@ -5823,8 +5467,7 @@
     },
     "name": "Boros Border",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_bowser_s_castle": {
     "id": "land_bowser_s_castle",
@@ -5841,8 +5484,7 @@
     },
     "name": "Bowser's Castle",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_dk_s_snowboard_cross": {
     "id": "land_dk_s_snowboard_cross",
@@ -5859,8 +5501,7 @@
     },
     "name": "DK's Snowboard Cross",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_ds_desert_hills": {
     "id": "land_ds_desert_hills",
@@ -5877,8 +5518,7 @@
     },
     "name": "DS Desert Hills",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_ds_peach_gardens": {
     "id": "land_ds_peach_gardens",
@@ -5895,8 +5535,7 @@
     },
     "name": "DS Peach Gardens",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_ds_yoshi_falls": {
     "id": "land_ds_yoshi_falls",
@@ -5913,8 +5552,7 @@
     },
     "name": "DS Yoshi Falls",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_dimir_border": {
     "id": "land_dimir_border",
@@ -5931,8 +5569,7 @@
     },
     "name": "Dimir Border",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_elfhelm": {
     "id": "land_elfhelm",
@@ -5949,8 +5586,7 @@
     },
     "name": "Elfhelm",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_esper_s_biome": {
     "id": "land_esper_s_biome",
@@ -5967,8 +5603,7 @@
     },
     "name": "Esper's Biome",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_golgari_border": {
     "id": "land_golgari_border",
@@ -5985,8 +5620,7 @@
     },
     "name": "Golgari Border",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_grand_prix": {
     "id": "land_grand_prix",
@@ -6003,8 +5637,7 @@
     },
     "name": "Grand Prix",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_grixis_s_biome": {
     "id": "land_grixis_s_biome",
@@ -6021,8 +5654,7 @@
     },
     "name": "Grixis's Biome",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_gruul_border": {
     "id": "land_gruul_border",
@@ -6039,8 +5671,7 @@
     },
     "name": "Gruul Border",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_hidden_leaf_village": {
     "id": "land_hidden_leaf_village",
@@ -6057,8 +5688,7 @@
     },
     "name": "Hidden Leaf Village",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_hueco_mundo": {
     "id": "land_hueco_mundo",
@@ -6075,8 +5705,7 @@
     },
     "name": "Hueco Mundo",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_israel": {
     "id": "land_israel",
@@ -6093,8 +5722,7 @@
     },
     "name": "Israel",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_izzet_border": {
     "id": "land_izzet_border",
@@ -6111,8 +5739,7 @@
     },
     "name": "Izzet Border",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_jeskai_s_biome": {
     "id": "land_jeskai_s_biome",
@@ -6129,8 +5756,7 @@
     },
     "name": "Jeskai's Biome",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_jund_s_biome": {
     "id": "land_jund_s_biome",
@@ -6147,8 +5773,7 @@
     },
     "name": "Jund's Biome",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_maple_treeway": {
     "id": "land_maple_treeway",
@@ -6165,8 +5790,7 @@
     },
     "name": "Maple Treeway",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_mardu_s_biome": {
     "id": "land_mardu_s_biome",
@@ -6183,8 +5807,7 @@
     },
     "name": "Mardu's Biome",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_mishra_s_saga": {
     "id": "land_mishra_s_saga",
@@ -6201,8 +5824,7 @@
     },
     "name": "Mishra_s_Saga",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_moo_moo_meadows": {
     "id": "land_moo_moo_meadows",
@@ -6219,8 +5841,7 @@
     },
     "name": "Moo Moo Meadows",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_moonwiew_highway": {
     "id": "land_moonwiew_highway",
@@ -6237,8 +5858,7 @@
     },
     "name": "Moonwiew Highway",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_mushroom_gorge": {
     "id": "land_mushroom_gorge",
@@ -6255,8 +5875,7 @@
     },
     "name": "Mushroom Gorge",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_naya_s_biome": {
     "id": "land_naya_s_biome",
@@ -6273,8 +5892,7 @@
     },
     "name": "Naya's Biome",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_orzhov_border": {
     "id": "land_orzhov_border",
@@ -6291,8 +5909,7 @@
     },
     "name": "Orzhov Border",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_palestine": {
     "id": "land_palestine",
@@ -6309,8 +5926,7 @@
     },
     "name": "Palestine",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_perfect_mana_base": {
     "id": "land_perfect_mana_base",
@@ -6327,8 +5943,7 @@
     },
     "name": "Perfect Mana Base",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_pianura_padana": {
     "id": "land_pianura_padana",
@@ -6345,8 +5960,7 @@
     },
     "name": "Pianura Padana",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_rainbow_road": {
     "id": "land_rainbow_road",
@@ -6363,8 +5977,7 @@
     },
     "name": "Rainbow Road",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_rakdos_border": {
     "id": "land_rakdos_border",
@@ -6381,8 +5994,7 @@
     },
     "name": "Rakdos Border",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_seism": {
     "id": "land_seism",
@@ -6399,8 +6011,7 @@
     },
     "name": "Seism",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_selesnya_border": {
     "id": "land_selesnya_border",
@@ -6417,8 +6028,7 @@
     },
     "name": "Selesnya Border",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_signo_s_house": {
     "id": "land_signo_s_house",
@@ -6435,8 +6045,7 @@
     },
     "name": "Signo’s House",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_simic_border": {
     "id": "land_simic_border",
@@ -6453,8 +6062,7 @@
     },
     "name": "Simic Border",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_sultai_s_biome": {
     "id": "land_sultai_s_biome",
@@ -6471,8 +6079,7 @@
     },
     "name": "Sultai's Biome",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_supermercati_tosano": {
     "id": "land_supermercati_tosano",
@@ -6489,8 +6096,7 @@
     },
     "name": "Supermercati Tosano",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_temur_s_biome": {
     "id": "land_temur_s_biome",
@@ -6507,8 +6113,7 @@
     },
     "name": "Temur's Biome",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_the_demon_world": {
     "id": "land_the_demon_world",
@@ -6525,8 +6130,7 @@
     },
     "name": "The Demon World",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_tracen_academy": {
     "id": "land_tracen_academy",
@@ -6543,8 +6147,7 @@
     },
     "name": "Tracen Academy",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_wario_s_gold_mine": {
     "id": "land_wario_s_gold_mine",
@@ -6561,8 +6164,7 @@
     },
     "name": "Wario's Gold Mine",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_alds_house": {
     "id": "land_alds_house",
@@ -6579,8 +6181,7 @@
     },
     "name": "Alds House",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_arcane_tower": {
     "id": "land_arcane_tower",
@@ -6597,8 +6198,7 @@
     },
     "name": "Arcane Tower",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_astral_fjord": {
     "id": "land_astral_fjord",
@@ -6615,8 +6215,7 @@
     },
     "name": "Astral Fjord",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_bilewater_citadels_shadow": {
     "id": "land_bilewater_citadels_shadow",
@@ -6633,8 +6232,7 @@
     },
     "name": "Bilewater Citadels Shadow",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_bivouac_tower": {
     "id": "land_bivouac_tower",
@@ -6651,8 +6249,7 @@
     },
     "name": "Bivouac Tower",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_chettos_house": {
     "id": "land_chettos_house",
@@ -6669,8 +6266,7 @@
     },
     "name": "Chettos House",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_crown_valley": {
     "id": "land_crown_valley",
@@ -6687,8 +6283,7 @@
     },
     "name": "Crown Valley",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_crumbling_tower": {
     "id": "land_crumbling_tower",
@@ -6705,8 +6300,7 @@
     },
     "name": "Crumbling Tower",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_cryptic_cove": {
     "id": "land_cryptic_cove",
@@ -6723,8 +6317,7 @@
     },
     "name": "Cryptic Cove",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_eoc_191_wastes": {
     "id": "land_eoc_191_wastes",
@@ -6741,8 +6334,7 @@
     },
     "name": "Eoc 191 Wastes",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_floating_spire": {
     "id": "land_floating_spire",
@@ -6759,8 +6351,7 @@
     },
     "name": "Floating Spire",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_francescos_house": {
     "id": "land_francescos_house",
@@ -6777,8 +6368,7 @@
     },
     "name": "Francescos House",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_furinis_house": {
     "id": "land_furinis_house",
@@ -6795,8 +6385,7 @@
     },
     "name": "Furinis House",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_jungle_tower": {
     "id": "land_jungle_tower",
@@ -6813,8 +6402,7 @@
     },
     "name": "Jungle Tower",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_mdd_292_plains": {
     "id": "land_mdd_292_plains",
@@ -6831,8 +6419,7 @@
     },
     "name": "Mdd 292 Plains",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_mdd_294_island": {
     "id": "land_mdd_294_island",
@@ -6849,8 +6436,7 @@
     },
     "name": "Mdd 294 Island",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_mdd_296_swamp": {
     "id": "land_mdd_296_swamp",
@@ -6867,8 +6453,7 @@
     },
     "name": "Mdd 296 Swamp",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_mdd_298_mountain": {
     "id": "land_mdd_298_mountain",
@@ -6885,8 +6470,7 @@
     },
     "name": "Mdd 298 Mountain",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_mdd_301_forest": {
     "id": "land_mdd_301_forest",
@@ -6903,8 +6487,7 @@
     },
     "name": "Mdd 301 Forest",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_moras_house": {
     "id": "land_moras_house",
@@ -6921,8 +6504,7 @@
     },
     "name": "Moras House",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_mystic_tower": {
     "id": "land_mystic_tower",
@@ -6939,8 +6521,7 @@
     },
     "name": "Mystic Tower",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_nomad_tower": {
     "id": "land_nomad_tower",
@@ -6957,8 +6538,7 @@
     },
     "name": "Nomad Tower",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_opulent_tower": {
     "id": "land_opulent_tower",
@@ -6975,8 +6555,7 @@
     },
     "name": "Opulent Tower",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_saccomans_mansion": {
     "id": "land_saccomans_mansion",
@@ -6993,8 +6572,7 @@
     },
     "name": "Saccomans Mansion",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_sandsteppe_tower": {
     "id": "land_sandsteppe_tower",
@@ -7011,8 +6589,7 @@
     },
     "name": "Sandsteppe Tower",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_savage_tower": {
     "id": "land_savage_tower",
@@ -7029,8 +6606,7 @@
     },
     "name": "Savage Tower",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_scan2go_track": {
     "id": "land_scan2go_track",
@@ -7047,8 +6623,7 @@
     },
     "name": "Scan2Go Track",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_seaside_tower": {
     "id": "land_seaside_tower",
@@ -7065,8 +6640,7 @@
     },
     "name": "Seaside Tower",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_starfall_lake": {
     "id": "land_starfall_lake",
@@ -7083,8 +6657,7 @@
     },
     "name": "Starfall Lake",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_starlight_bay": {
     "id": "land_starlight_bay",
@@ -7101,8 +6674,7 @@
     },
     "name": "Starlight Bay",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_starlight_hollow": {
     "id": "land_starlight_hollow",
@@ -7119,8 +6691,7 @@
     },
     "name": "Starlight Hollow",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_sunken_bloom": {
     "id": "land_sunken_bloom",
@@ -7137,8 +6708,7 @@
     },
     "name": "Sunken Bloom",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_sunlit_reach": {
     "id": "land_sunlit_reach",
@@ -7155,8 +6725,7 @@
     },
     "name": "Sunlit Reach",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_undertale": {
     "id": "land_undertale",
@@ -7173,8 +6742,7 @@
     },
     "name": "undertale",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "land_verdant_pass": {
     "id": "land_verdant_pass",
@@ -7191,8 +6759,7 @@
     },
     "name": "Verdant Pass",
     "type": "Land",
-    "cost": 0,
-    "isToken": false
+    "cost": 0
   },
   "token_anemo_clone": {
     "id": "token_anemo_clone",
