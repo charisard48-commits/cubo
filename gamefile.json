@@ -1,7 +1,7 @@
 {
   "name": "Cubo Custom MTG",
   "cardRotation": 90,
-  "customHelp": "COMANDI RAPIDI MTG:\n- Clic sinistro su una carta in mano: la gioca sul campo.\n- Tasto T / Doppio clic: TAP / UNTAP (90°).\n- Tasto F / Menu carta: Gira carta (per le carte Bifronte).\n- Menu rapido su una carta: Crea Pedina (Token/Evoluzioni di Eevee) o trascina segnalini +1/+1, -1/-1, Fedeltà, Tassa Comandante.",
+  "customHelp": "COMANDI RAPIDI MTG:\n- Trascina una carta dalla mano sul tavolo per giocarla.\n- Tasto T / Doppio clic: TAP / UNTAP (90°).\n- Tasto F / Menu carta: Gira carta (per le carte Bifronte).\n- Menu rapido su una carta: Crea Pedina o trascina segnalini +1/+1, -1/-1, Fedeltà.",
   "deckBuilding": {
     "mainFilters": ["type", "cost"],
     "formats": [
@@ -41,25 +41,7 @@
           "name": "Fedeltà / Carica",
           "image": "https://game-icons.net/icons/ffffff/000000/1x1/lorc/shield.png"
         }
-      ],
-      "sections": {
-        "layout": {
-          "direction": "column",
-          "content": [
-            {
-              "section": "Battlefield"
-            }
-          ]
-        },
-        "sectionsDict": {
-          "Battlefield": {
-            "displayedTitle": "",
-            "isHidden": "no",
-            "height": "LARGE",
-            "alignment": "CENTER"
-          }
-        }
-      }
+      ]
     },
     "Commander": {
       "mulligan": {
@@ -91,25 +73,7 @@
           "name": "Tassa Comandante (2)",
           "image": "https://game-icons.net/icons/ffffff/000000/1x1/delapouite/crown.png"
         }
-      ],
-      "sections": {
-        "layout": {
-          "direction": "column",
-          "content": [
-            {
-              "section": "Battlefield"
-            }
-          ]
-        },
-        "sectionsDict": {
-          "Battlefield": {
-            "displayedTitle": "",
-            "isHidden": "no",
-            "height": "LARGE",
-            "alignment": "CENTER"
-          }
-        }
-      }
+      ]
     }
   },
   "defaultRessources": {
