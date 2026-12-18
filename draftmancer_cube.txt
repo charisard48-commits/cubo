@@ -15,7 +15,7 @@
     "mana_cost": "{0}",
     "type": "Artifact",
     "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Apecar.jpg"
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Apecar.png"
     }
   },
   {
@@ -25,6 +25,69 @@
     "type": "Artifact",
     "image_uris": {
       "en": "https://charisard48-commits.github.io/cubo/Artefatti/Berserk%20Armor.jpeg"
+    }
+  },
+  {
+    "name": "Chalice of Eternal Rot",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Chalice%20of%20Eternal%20Rot.png"
+    }
+  },
+  {
+    "name": "Chalice of Fluid Mutation",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Chalice%20of%20Fluid%20Mutation%20%281%29.png"
+    }
+  },
+  {
+    "name": "Chalice of the Ferina Root Ball",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Chalice%20of%20the%20Ferina%20Root%20Ball.png"
+    }
+  },
+  {
+    "name": "Chalice of the Fiery Rite",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Chalice%20of%20the%20Fiery%20Rite%20%281%29.png"
+    }
+  },
+  {
+    "name": "Chalice of the Funeral Oath",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Chalice%20of%20the%20Funeral%20Oath.png"
+    }
+  },
+  {
+    "name": "Chalice of the Solar Spear",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Chalice%20of%20the%20Solar%20Spear.png"
+    }
+  },
+  {
+    "name": "Chalice of the Vital Seed",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Chalice%20of%20the%20Vital%20Seed.png"
     }
   },
   {
@@ -109,6 +172,33 @@
     }
   },
   {
+    "name": "Galvanic Spark Chalice",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Galvanic%20Spark%20Chalice.png"
+    }
+  },
+  {
+    "name": "Inked Shadow Chalice",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Inked%20Shadow%20Chalice.png"
+    }
+  },
+  {
+    "name": "Insight Core",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Insight%20Core.png"
+    }
+  },
+  {
     "name": "Lost Longinus",
     "rarity": "rare",
     "mana_cost": "{0}",
@@ -136,12 +226,39 @@
     }
   },
   {
+    "name": "Nature Core",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Nature%20Core.png"
+    }
+  },
+  {
     "name": "Ocarina of Time",
     "rarity": "rare",
     "mana_cost": "{0}",
     "type": "Artifact",
     "image_uris": {
       "en": "https://charisard48-commits.github.io/cubo/Artefatti/Ocarina%20of%20Time.jpeg"
+    }
+  },
+  {
+    "name": "Sacred Core",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Sacred%20Core.png"
+    }
+  },
+  {
+    "name": "Stand Arrow",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Stand%20Arrow%20%281%29.png"
     }
   },
   {
@@ -154,12 +271,30 @@
     }
   },
   {
+    "name": "Suspended Blue Chalice",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Suspended%20Blue%20Chalice.png"
+    }
+  },
+  {
     "name": "The British Empire",
     "rarity": "rare",
     "mana_cost": "{0}",
     "type": "Artifact",
     "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Artefatti/The%20British%20Empire%20%282%29.png"
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/The%20British%20Empire%20%283%29.png"
+    }
+  },
+  {
+    "name": "The Multiverse Tree",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/The%20Multiverse%20Tree.png"
     }
   },
   {
@@ -190,6 +325,24 @@
     }
   },
   {
+    "name": "Void Core",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Void%20Core.png"
+    }
+  },
+  {
+    "name": "Volcanic Core",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Artifact",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Artefatti/Volcanic%20Core.png"
+    }
+  },
+  {
     "name": "Wild Wyvern",
     "rarity": "rare",
     "mana_cost": "{0}",
@@ -208,102 +361,12 @@
     }
   },
   {
-    "name": "Chalice Of Eternal Rot",
-    "rarity": "rare",
-    "mana_cost": "{0}",
-    "type": "Artifact",
-    "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Artefatti/chalice-of-eternal-rot.png"
-    }
-  },
-  {
-    "name": "Chalice Of Fluid Mutation",
-    "rarity": "rare",
-    "mana_cost": "{0}",
-    "type": "Artifact",
-    "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Artefatti/chalice-of-fluid-mutation.png"
-    }
-  },
-  {
-    "name": "Chalice Of The Ferina Root Ball",
-    "rarity": "rare",
-    "mana_cost": "{0}",
-    "type": "Artifact",
-    "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Artefatti/chalice-of-the-ferina-root-ball.png"
-    }
-  },
-  {
-    "name": "Chalice Of The Fiery Rite",
-    "rarity": "rare",
-    "mana_cost": "{0}",
-    "type": "Artifact",
-    "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Artefatti/chalice-of-the-fiery-rite.png"
-    }
-  },
-  {
-    "name": "Chalice Of The Funeral Oath",
-    "rarity": "rare",
-    "mana_cost": "{0}",
-    "type": "Artifact",
-    "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Artefatti/chalice-of-the-funeral-oath.png"
-    }
-  },
-  {
-    "name": "Chalice Of The Solar Spear",
-    "rarity": "rare",
-    "mana_cost": "{0}",
-    "type": "Artifact",
-    "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Artefatti/chalice-of-the-solar-spear.png"
-    }
-  },
-  {
-    "name": "Chalice Of The Vital Seed",
-    "rarity": "rare",
-    "mana_cost": "{0}",
-    "type": "Artifact",
-    "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Artefatti/chalice-of-the-vital-seed.png"
-    }
-  },
-  {
     "name": "Devotion Mox",
     "rarity": "rare",
     "mana_cost": "{0}",
     "type": "Artifact",
     "image_uris": {
       "en": "https://charisard48-commits.github.io/cubo/Artefatti/devotion-mox.png"
-    }
-  },
-  {
-    "name": "Galvanic Spark Chalice",
-    "rarity": "rare",
-    "mana_cost": "{0}",
-    "type": "Artifact",
-    "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Artefatti/galvanic-spark-chalice.png"
-    }
-  },
-  {
-    "name": "Inked Shadow Chalice",
-    "rarity": "rare",
-    "mana_cost": "{0}",
-    "type": "Artifact",
-    "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Artefatti/inked-shadow-chalice.png"
-    }
-  },
-  {
-    "name": "Insight Core",
-    "rarity": "rare",
-    "mana_cost": "{0}",
-    "type": "Artifact",
-    "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Artefatti/insight-core.png"
     }
   },
   {
@@ -334,15 +397,6 @@
     }
   },
   {
-    "name": "Nature Core",
-    "rarity": "rare",
-    "mana_cost": "{0}",
-    "type": "Artifact",
-    "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Artefatti/nature-core.png"
-    }
-  },
-  {
     "name": "Not A Black Lotus Or A Lotus Petal",
     "rarity": "rare",
     "mana_cost": "{0}",
@@ -370,33 +424,6 @@
     }
   },
   {
-    "name": "Sacred Core",
-    "rarity": "rare",
-    "mana_cost": "{0}",
-    "type": "Artifact",
-    "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Artefatti/sacred-core.png"
-    }
-  },
-  {
-    "name": "Suspended Blue Chalice",
-    "rarity": "rare",
-    "mana_cost": "{0}",
-    "type": "Artifact",
-    "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Artefatti/suspended-blue-chalice.png"
-    }
-  },
-  {
-    "name": "The Multiverse Tree",
-    "rarity": "rare",
-    "mana_cost": "{0}",
-    "type": "Artifact",
-    "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Artefatti/the-multiverse-tree.png"
-    }
-  },
-  {
     "name": "unkwon mox",
     "rarity": "rare",
     "mana_cost": "{0}",
@@ -412,24 +439,6 @@
     "type": "Artifact",
     "image_uris": {
       "en": "https://charisard48-commits.github.io/cubo/Artefatti/unstable-economy.png"
-    }
-  },
-  {
-    "name": "Void Core",
-    "rarity": "rare",
-    "mana_cost": "{0}",
-    "type": "Artifact",
-    "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Artefatti/void-core.png"
-    }
-  },
-  {
-    "name": "Volcanic Core",
-    "rarity": "rare",
-    "mana_cost": "{0}",
-    "type": "Artifact",
-    "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Artefatti/volcanic-core.png"
     }
   },
   {
@@ -499,7 +508,7 @@
     "mana_cost": "{0}",
     "type": "Creature",
     "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Creature/Amon%2C%20Go%20Nagai%E2%80%99s%20Devilman%20%282%29.png"
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Amon%2C%20Go%20Nagai%E2%80%99s%20Devilman%20%283%29.png"
     }
   },
   {
@@ -508,7 +517,7 @@
     "mana_cost": "{0}",
     "type": "Creature",
     "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Creature/Anahori%20Simon.jpeg"
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Anahori%20Simon.png"
     }
   },
   {
@@ -575,6 +584,15 @@
     }
   },
   {
+    "name": "Blue Lobster",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Blue%20Lobster.png"
+    }
+  },
+  {
     "name": "Bob Ross, Beloved Painter",
     "rarity": "rare",
     "mana_cost": "{0}",
@@ -599,6 +617,15 @@
     "type": "Creature",
     "image_uris": {
       "en": "https://charisard48-commits.github.io/cubo/Creature/Columbina%2C%20Nod-Krai%20Saviour.jpeg"
+    }
+  },
+  {
+    "name": "Connor, Cyberlife Detective",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Connor%2C%20Cyberlife%20Detective%20%281%29.png"
     }
   },
   {
@@ -645,12 +672,21 @@
     }
   },
   {
-    "name": "Eigong",
+    "name": "Eigong, Leader of Tiandao's Counsil",
     "rarity": "rare",
     "mana_cost": "{0}",
     "type": "Creature",
     "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Creature/Eigong.jpeg"
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Eigong%2C%20Leader%20of%20Tiandao%27s%20Counsil.jpeg"
+    }
+  },
+  {
+    "name": "El Señor Fureto",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/El%20Se%C3%B1or%20Fureto.png"
     }
   },
   {
@@ -660,6 +696,15 @@
     "type": "Creature",
     "image_uris": {
       "en": "https://charisard48-commits.github.io/cubo/Creature/Evil%20Nature.jpg"
+    }
+  },
+  {
+    "name": "FIVE COLOSSAL DREADMAWS",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/FIVE%20COLOSSAL%20DREADMAWS.png"
     }
   },
   {
@@ -694,15 +739,6 @@
     "type": "Creature",
     "image_uris": {
       "en": "https://charisard48-commits.github.io/cubo/Creature/Feldon.jpg"
-    }
-  },
-  {
-    "name": "Five Colossal Dreadmaws",
-    "rarity": "rare",
-    "mana_cost": "{0}",
-    "type": "Creature",
-    "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Creature/Five%20Colossal%20Dreadmaws%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20.png"
     }
   },
   {
@@ -774,6 +810,15 @@
     }
   },
   {
+    "name": "Gold City, Man of 10 A.M",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Gold%20City%2C%20Man%20of%2010%20A.M.jpg"
+    }
+  },
+  {
     "name": "Gold Ship",
     "rarity": "rare",
     "mana_cost": "{0}",
@@ -826,12 +871,12 @@
     }
   },
   {
-    "name": "Hianata Shoyo",
+    "name": "Hinata Shoyo",
     "rarity": "rare",
     "mana_cost": "{0}",
     "type": "Creature",
     "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Creature/Hianata%20Shoyo%20%281%29.jpg"
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Hinata%20Shoyo%20%281%29.jpg"
     }
   },
   {
@@ -851,18 +896,27 @@
     }
   },
   {
-    "name": "Hoshimi Miyabi Void Hunter",
+    "name": "Hoshimi Miyabi, Void Hunter",
     "rarity": "rare",
     "mana_cost": "{0}",
     "type": "Creature",
     "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Creature/Hoshimi%20Miyabi/hoshimi-miyabi-void-hunter.png"
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Hoshimi%20Miyabi%2C%20Void%20Hunter.jpeg"
+    }
+  },
+  {
+    "name": "Iginio",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Iginio/Iginio%20%281%29.png"
     },
     "back": {
-      "name": "Hoshimi Miyabi, Void Hunter",
+      "name": "Palpatine",
       "type": "Creature",
       "image_uris": {
-        "en": "https://charisard48-commits.github.io/cubo/Creature/Hoshimi%20Miyabi/Hoshimi%20Miyabi%2C%20Void%20Hunter.jpeg"
+        "en": "https://charisard48-commits.github.io/cubo/Creature/Iginio/Palpatine.png"
       }
     }
   },
@@ -873,6 +927,15 @@
     "type": "Creature",
     "image_uris": {
       "en": "https://charisard48-commits.github.io/cubo/Creature/Il%20Mona.png"
+    }
+  },
+  {
+    "name": "Imperial Thunder Dragon Siegwurm",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Imperial%20Thunder%20Dragon%20Siegwurm%20%281%29.jpg"
     }
   },
   {
@@ -953,7 +1016,16 @@
     "mana_cost": "{0}",
     "type": "Creature",
     "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Creature/Kamina%2C%20Fearless%20Demon%20Leader.jpeg"
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Kamina%2C%20Fearless%20Demon%20Leader.png"
+    }
+  },
+  {
+    "name": "Kara, Housemaid Deviant",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Kara%2C%20Housemaid%20Deviant.png"
     }
   },
   {
@@ -1052,6 +1124,15 @@
     }
   },
   {
+    "name": "Lord Shen",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Lord%20Shen.png"
+    }
+  },
+  {
     "name": "Lozenge Magus",
     "rarity": "rare",
     "mana_cost": "{0}",
@@ -1088,6 +1169,15 @@
     }
   },
   {
+    "name": "Markus, Leader of Jericho",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Markus%2C%20Leader%20of%20Jericho.png"
+    }
+  },
+  {
     "name": "Matikanetannhauser A.K.A. _Mambo_",
     "rarity": "rare",
     "mana_cost": "{0}",
@@ -1121,6 +1211,15 @@
     "type": "Creature",
     "image_uris": {
       "en": "https://charisard48-commits.github.io/cubo/Creature/Nahida%2C%20Dendro%20Archon.jpeg"
+    }
+  },
+  {
+    "name": "Narset, Enlighttned Soul",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Narset%2C%20Enlighttned%20Soul.jpeg"
     }
   },
   {
@@ -1185,6 +1284,15 @@
     }
   },
   {
+    "name": "Paul Petta, Maniac Inventor",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Paul%20Petta%2C%20Maniac%20Inventor.png"
+    }
+  },
+  {
     "name": "Po, Dragon Warrior",
     "rarity": "rare",
     "mana_cost": "{0}",
@@ -1243,6 +1351,15 @@
       "image_uris": {
         "en": "https://charisard48-commits.github.io/cubo/Creature/Schilvio/Noelle%28dog%29.jpg"
       }
+    }
+  },
+  {
+    "name": "Seth, Shrine Guardian",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Seth%2C%20Shrine%20Guardian.jpeg"
     }
   },
   {
@@ -1386,6 +1503,24 @@
     }
   },
   {
+    "name": "The Moonlight Dragon Strikewurm",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/The%20Moonlight%20Dragon%20Strikewurm.png"
+    }
+  },
+  {
+    "name": "The Rogue",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/The%20Rogue.jpeg"
+    }
+  },
+  {
     "name": "Tokai Teio, Miracle Horse",
     "rarity": "rare",
     "mana_cost": "{0}",
@@ -1459,7 +1594,7 @@
     "mana_cost": "{0}",
     "type": "Creature",
     "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Creature/Wide%20Putin%20%281%29.png"
+      "en": "https://charisard48-commits.github.io/cubo/Creature/Wide%20Putin%20%282%29.png"
     }
   },
   {
@@ -1542,6 +1677,15 @@
     }
   },
   {
+    "name": "Aldo Giovanni E Giacomo",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/aldo-giovanni-e-giacomo.png"
+    }
+  },
+  {
     "name": "Alphys Royal Scientist",
     "rarity": "rare",
     "mana_cost": "{0}",
@@ -1551,12 +1695,21 @@
     }
   },
   {
-    "name": "Asgore Dreemurr",
+    "name": "armstrong",
     "rarity": "rare",
     "mana_cost": "{0}",
     "type": "Creature",
     "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Creature/asgore-dreemurr.png"
+      "en": "https://charisard48-commits.github.io/cubo/Creature/armstrong.jpg"
+    }
+  },
+  {
+    "name": "Asgore King Of The Underground",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/asgore-king-of-the-underground.png"
     }
   },
   {
@@ -1596,12 +1749,21 @@
     }
   },
   {
-    "name": "Blade Wolf If Prototype Lq 84I",
+    "name": "Baron De Pettenis To The Crusades",
     "rarity": "rare",
     "mana_cost": "{0}",
     "type": "Creature",
     "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Creature/blade-wolf-if-prototype-lq-84i.png"
+      "en": "https://charisard48-commits.github.io/cubo/Creature/baron-de-pettenis-to-the-crusades.png"
+    }
+  },
+  {
+    "name": "blade wolf",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/blade%20wolf.jpg"
     }
   },
   {
@@ -1727,7 +1889,7 @@
     "mana_cost": "{0}",
     "type": "Creature",
     "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Creature/fiora-grand-duelist.png"
+      "en": "https://charisard48-commits.github.io/cubo/Creature/fiora-grand-duelist-.png"
     }
   },
   {
@@ -1785,12 +1947,21 @@
     }
   },
   {
-    "name": "Jetstream Sam",
+    "name": "jetstream sam",
     "rarity": "rare",
     "mana_cost": "{0}",
     "type": "Creature",
     "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Creature/jetstream-sam.png"
+      "en": "https://charisard48-commits.github.io/cubo/Creature/jetstream%20sam.jpg"
+    }
+  },
+  {
+    "name": "kai",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/kai.jpg"
     }
   },
   {
@@ -1839,21 +2010,21 @@
     }
   },
   {
-    "name": "Mistral Ltranger",
+    "name": "mistral",
     "rarity": "rare",
     "mana_cost": "{0}",
     "type": "Creature",
     "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Creature/mistral-ltranger.png"
+      "en": "https://charisard48-commits.github.io/cubo/Creature/mistral.jpg"
     }
   },
   {
-    "name": "Monsoon Cyborg Ninja",
+    "name": "monsoon",
     "rarity": "rare",
     "mana_cost": "{0}",
     "type": "Creature",
     "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Creature/monsoon-cyborg-ninja.png"
+      "en": "https://charisard48-commits.github.io/cubo/Creature/monsoon.jpg"
     }
   },
   {
@@ -1893,15 +2064,6 @@
     }
   },
   {
-    "name": "Paul Petta Maniac Inventor",
-    "rarity": "rare",
-    "mana_cost": "{0}",
-    "type": "Creature",
-    "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Creature/paul-petta-maniac-inventor.png"
-    }
-  },
-  {
     "name": "Quirrel Monomon Apprendice",
     "rarity": "rare",
     "mana_cost": "{0}",
@@ -1911,12 +2073,12 @@
     }
   },
   {
-    "name": "Raiden White Devil",
+    "name": "raiden",
     "rarity": "rare",
     "mana_cost": "{0}",
     "type": "Creature",
     "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Creature/raiden-white-devil.png"
+      "en": "https://charisard48-commits.github.io/cubo/Creature/raiden.jpg"
     }
   },
   {
@@ -1938,12 +2100,12 @@
     }
   },
   {
-    "name": "Senator Armstrong",
+    "name": "Sadie Adler Hellfire",
     "rarity": "rare",
     "mana_cost": "{0}",
     "type": "Creature",
     "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Creature/senator-armstrong.png"
+      "en": "https://charisard48-commits.github.io/cubo/Creature/sadie-adler-hellfire.png"
     }
   },
   {
@@ -1974,12 +2136,21 @@
     }
   },
   {
-    "name": "Sundowner Leader Of Desperado",
+    "name": "sundowner",
     "rarity": "rare",
     "mana_cost": "{0}",
     "type": "Creature",
     "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Creature/sundowner-leader-of-desperado.png"
+      "en": "https://charisard48-commits.github.io/cubo/Creature/sundowner.jpg"
+    }
+  },
+  {
+    "name": "tai lung",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/tai%20lung.jpg"
     }
   },
   {
@@ -2016,6 +2187,15 @@
     "type": "Creature",
     "image_uris": {
       "en": "https://charisard48-commits.github.io/cubo/Creature/the-seer.png"
+    }
+  },
+  {
+    "name": "Toriel Caring Mother",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Creature",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Creature/toriel-caring-mother.png"
     }
   },
   {
@@ -2100,6 +2280,15 @@
     }
   },
   {
+    "name": "Biden Blast",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Biden%20Blast.png"
+    }
+  },
+  {
     "name": "Coincidence",
     "rarity": "rare",
     "mana_cost": "{0}",
@@ -2124,6 +2313,15 @@
     "type": "Instant",
     "image_uris": {
       "en": "https://charisard48-commits.github.io/cubo/Instant/Critical%20%20Misplay.jpeg"
+    }
+  },
+  {
+    "name": "Curse of Ra",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Curse%20of%20Ra%20%281%29.png"
     }
   },
   {
@@ -2160,6 +2358,24 @@
     "type": "Instant",
     "image_uris": {
       "en": "https://charisard48-commits.github.io/cubo/Instant/Deadly%20Flourish.jpg"
+    }
+  },
+  {
+    "name": "Definitely a Boss Fight",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Definitely%20a%20Boss%20Fight.png"
+    }
+  },
+  {
+    "name": "Get Rotated, Idiot",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Get%20Rotated%2C%20Idiot.png"
     }
   },
   {
@@ -2235,6 +2451,15 @@
     }
   },
   {
+    "name": "Miku Miku Beam",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Miku%20Miku%20Beam%20.png"
+    }
+  },
+  {
     "name": "Nuh Uh",
     "rarity": "rare",
     "mana_cost": "{0}",
@@ -2280,6 +2505,15 @@
     }
   },
   {
+    "name": "Screenshot_20261217_161518",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/Screenshot_20261217_161518.jpg"
+    }
+  },
+  {
     "name": "Seal of Approval",
     "rarity": "rare",
     "mana_cost": "{0}",
@@ -2313,15 +2547,6 @@
     "type": "Instant",
     "image_uris": {
       "en": "https://charisard48-commits.github.io/cubo/Instant/Silkspear.jpeg"
-    }
-  },
-  {
-    "name": "Substitution",
-    "rarity": "rare",
-    "mana_cost": "{0}",
-    "type": "Instant",
-    "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Instant/Substitution.jpg"
     }
   },
   {
@@ -2394,15 +2619,6 @@
     "type": "Instant",
     "image_uris": {
       "en": "https://charisard48-commits.github.io/cubo/Instant/blue%20blast.jpg"
-    }
-  },
-  {
-    "name": "Definitely A Boss Fight",
-    "rarity": "rare",
-    "mana_cost": "{0}",
-    "type": "Instant",
-    "image_uris": {
-      "en": "https://charisard48-commits.github.io/cubo/Instant/definitely-a-boss-fight.png"
     }
   },
   {
@@ -2559,6 +2775,15 @@
     }
   },
   {
+    "name": "Seething Melody",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/seething-melody.png"
+    }
+  },
+  {
     "name": "Show And Take",
     "rarity": "rare",
     "mana_cost": "{0}",
@@ -2583,6 +2808,24 @@
     "type": "Instant",
     "image_uris": {
       "en": "https://charisard48-commits.github.io/cubo/Instant/steam-support.png"
+    }
+  },
+  {
+    "name": "Storming Creativity",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/storming-creativity.png"
+    }
+  },
+  {
+    "name": "substitution",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Instant",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Instant/substitution.png"
     }
   },
   {
@@ -2955,12 +3198,39 @@
     }
   },
   {
+    "name": "Fighting For A Better Future",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/fighting-for-a-better-future.png"
+    }
+  },
+  {
     "name": "Financial Irresponsible",
     "rarity": "rare",
     "mana_cost": "{0}",
     "type": "Sorcery",
     "image_uris": {
       "en": "https://charisard48-commits.github.io/cubo/Sorcery/financial-irresponsible.png"
+    }
+  },
+  {
+    "name": "Fire Meteor",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/fire-meteor.png"
+    }
+  },
+  {
+    "name": "Flooding The Server",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/flooding-the-server.png"
     }
   },
   {
@@ -2991,6 +3261,15 @@
     }
   },
   {
+    "name": "How Did We Get Here",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/how-did-we-get-here.png"
+    }
+  },
+  {
     "name": "I Always Come Back",
     "rarity": "rare",
     "mana_cost": "{0}",
@@ -3006,6 +3285,15 @@
     "type": "Sorcery",
     "image_uris": {
       "en": "https://charisard48-commits.github.io/cubo/Sorcery/keep-comboing.png"
+    }
+  },
+  {
+    "name": "knock off",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/knock%20off.jpg"
     }
   },
   {
@@ -3042,6 +3330,15 @@
     "type": "Sorcery",
     "image_uris": {
       "en": "https://charisard48-commits.github.io/cubo/Sorcery/natural-law.png"
+    }
+  },
+  {
+    "name": "Open The Gates Of Hell",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/open-the-gates-of-hell.png"
     }
   },
   {
@@ -3090,12 +3387,30 @@
     }
   },
   {
+    "name": "selfdestruct",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/selfdestruct.jpg"
+    }
+  },
+  {
     "name": "Snail Projection",
     "rarity": "rare",
     "mana_cost": "{0}",
     "type": "Sorcery",
     "image_uris": {
       "en": "https://charisard48-commits.github.io/cubo/Sorcery/snail-projection.png"
+    }
+  },
+  {
+    "name": "switcheroo",
+    "rarity": "rare",
+    "mana_cost": "{0}",
+    "type": "Sorcery",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Sorcery/switcheroo.jpg"
     }
   },
   {
@@ -3468,6 +3783,15 @@
     }
   },
   {
+    "name": "Signo’s House",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/Signo%E2%80%99s%20House.png"
+    }
+  },
+  {
     "name": "Simic Border",
     "rarity": "rare",
     "mana_cost": "",
@@ -3612,6 +3936,15 @@
     }
   },
   {
+    "name": "Eoc 191 Wastes",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/eoc-191-wastes.webp"
+    }
+  },
+  {
     "name": "Floating Spire",
     "rarity": "rare",
     "mana_cost": "",
@@ -3645,6 +3978,51 @@
     "type": "Land",
     "image_uris": {
       "en": "https://charisard48-commits.github.io/cubo/Terre/jungle-tower.png"
+    }
+  },
+  {
+    "name": "Mdd 292 Plains",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/mdd-292-plains.webp"
+    }
+  },
+  {
+    "name": "Mdd 294 Island",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/mdd-294-island.webp"
+    }
+  },
+  {
+    "name": "Mdd 296 Swamp",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/mdd-296-swamp.webp"
+    }
+  },
+  {
+    "name": "Mdd 298 Mountain",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/mdd-298-mountain.webp"
+    }
+  },
+  {
+    "name": "Mdd 301 Forest",
+    "rarity": "rare",
+    "mana_cost": "",
+    "type": "Land",
+    "image_uris": {
+      "en": "https://charisard48-commits.github.io/cubo/Terre/mdd-301-forest.webp"
     }
   },
   {
@@ -3796,6 +4174,13 @@
 1 AE86 Trueno
 1 Apecar
 1 Berserk Armor
+1 Chalice of Eternal Rot
+1 Chalice of Fluid Mutation
+1 Chalice of the Ferina Root Ball
+1 Chalice of the Fiery Rite
+1 Chalice of the Funeral Oath
+1 Chalice of the Solar Spear
+1 Chalice of the Vital Seed
 1 Crest of the Architect
 1 Crest of the Beast
 1 Crest of the Hunter
@@ -3805,42 +4190,36 @@
 1 Crest of the Witch
 1 Drain Fafnir
 1 Elytra
-1 Lost Longinus
-1 Mob Spawner
-1 Monsuno
-1 Ocarina of Time
-1 Subaru Baracca
-1 The British Empire
-1 The Triforce
-1 Totally Normal Box
-1 Victory Valkyrie
-1 Wild Wyvern
-1 XenoXcalibur
-1 Chalice Of Eternal Rot
-1 Chalice Of Fluid Mutation
-1 Chalice Of The Ferina Root Ball
-1 Chalice Of The Fiery Rite
-1 Chalice Of The Funeral Oath
-1 Chalice Of The Solar Spear
-1 Chalice Of The Vital Seed
-1 Devotion Mox
 1 Galvanic Spark Chalice
 1 Inked Shadow Chalice
 1 Insight Core
+1 Lost Longinus
+1 Mob Spawner
+1 Monsuno
+1 Nature Core
+1 Ocarina of Time
+1 Sacred Core
+1 Stand Arrow
+1 Subaru Baracca
+1 Suspended Blue Chalice
+1 The British Empire
+1 The Multiverse Tree
+1 The Triforce
+1 Totally Normal Box
+1 Victory Valkyrie
+1 Void Core
+1 Volcanic Core
+1 Wild Wyvern
+1 XenoXcalibur
+1 Devotion Mox
 1 Master Sword
 1 Mox Netherite
 1 Mox Quartz
-1 Nature Core
 1 Not A Black Lotus Or A Lotus Petal
 1 nuke
 1 Orbital Strike Cannon
-1 Sacred Core
-1 Suspended Blue Chalice
-1 The Multiverse Tree
 1 unkwon mox
 1 Unstable Economy
-1 Void Core
-1 Volcanic Core
 1 Lan Party
 1 Aatrox, Darkin Blade
 1 Agnes Tachyon
@@ -3856,34 +4235,40 @@
 1 Badang, Protector of the Ocean
 1 Biological Researcher
 1 Blaster Blade
+1 Blue Lobster
 1 Bob Ross, Beloved Painter
 1 Briar, Restrained Hunger
 1 Columbina, Nod-Krai Saviour
+1 Connor, Cyberlife Detective
 1 Dark Link
 1 Dragonic Overlord
 1 The Dung Defender
 1 Eevee, Multifaced Vulpine
-1 Eigong
+1 Eigong, Leader of Tiandao's Counsil
+1 El Señor Fureto
 1 Evil Nature
+1 FIVE COLOSSAL DREADMAWS
 1 Faker, Unkillable Demon King
 1 False Knight
 1 Feldon
-1 Five Colossal Dreadmaws
 1 Flowey The Flower
 1 Franz Hermann
 1 Fuji Kiseki, Phantom Triple Crown
 1 Furina, Hydro Archon
 1 Ganondorf, Great King of Evil
 1 Giorgio
+1 Gold City, Man of 10 A.M
 1 Gold Ship
 1 Grand Mother Silk
 1 Green Prince, Clover Dancer
 1 Troupe Master Grimm
 1 Haru Urara
-1 Hianata Shoyo
+1 Hinata Shoyo
 1 IMG-20261024-WA0003
-1 Hoshimi Miyabi Void Hunter
+1 Hoshimi Miyabi, Void Hunter
+1 Iginio
 1 Il Mona
+1 Imperial Thunder Dragon Siegwurm
 1 Incubo Talebano
 1 Irelia, Blade Dancer
 1 It That Tells a Story
@@ -3893,6 +4278,7 @@
 1 Kageyama Tobio
 1 Kai'sa, Daughter of the Void
 1 Kamina, Fearless Demon Leader
+1 Kara, Housemaid Deviant
 1 IMG-20261028-WA0004
 1 King Halo
 1 King Julien
@@ -3902,26 +4288,31 @@
 1 Lee Sin, Blind Monk
 1 Link, Hero of Time
 1 Link-1
+1 Lord Shen
 1 Lozenge Magus
 1 Maguu Kenki
 1 Malon
 1 Manhattan Cafe, Jet Black Phantom
+1 Markus, Leader of Jericho
 1 Matikanetannhauser A.K.A. _Mambo_
 1 Mavuika, Pyro Archom
 1 Mishra
 1 Nahida, Dendro Archon
+1 Narset, Enlighttned Soul
 1 Nasus, Curator of the Sands
 1 Nice Nature
 1 Nicola
 1 Noelle(genshin)
 1 Obamna
 1 Oguri Cap, Hungry Eater
+1 Paul Petta, Maniac Inventor
 1 Po, Dragon Warrior
 1 Primal Aspid
 1 Raiden Shogun, Electro Archon
 1 Razor, Legend of Wolvendom
 1 Rell, Iron Maiden
 1 Schilvio
+1 Seth, Shrine Guardian
 1 Shadow Wizard Money Gang
 1 Shakra, Ringwielder
 1 Sherma, Little Pilgrim
@@ -3936,6 +4327,8 @@
 1 Terrifying fish
 1 The Gamer Girl
 1 IMG-20261024-WA0002
+1 The Moonlight Dragon Strikewurm
+1 The Rogue
 1 Tokai Teio, Miracle Horse
 1 Trobbio, Master of the Stage
 1 Undyne Royal Guard
@@ -3951,13 +4344,16 @@
 1 Zhongli, Geo Archon
 1 Zote The Mighty
 1 Absolute Radiance
+1 Aldo Giovanni E Giacomo
 1 Alphys Royal Scientist
-1 Asgore Dreemurr
+1 armstrong
+1 Asgore King Of The Underground
 1 Ashe Frost Archer
 1 Ashswag Leader Of The Invisible Mafia
 1 Asriel Dreemurr
 1 Aurora Witch Between Worlds
-1 Blade Wolf If Prototype Lq 84I
+1 Baron De Pettenis To The Crusades
+1 blade wolf
 1 Broken Vessel
 1 Brother Oro  Mato
 1 Bt 7274
@@ -3978,32 +4374,34 @@
 1 grub
 1 Hornet Hero Of Pharloom
 1 Iselda Map Merchant
-1 Jetstream Sam
+1 jetstream sam
+1 kai
 1 Kalea Surging Wave
 1 Lettucek Leader Of Law
 1 Lifes Light
 1 Markoth Dream Warriors
 1 Mettaton Ex
-1 Mistral Ltranger
-1 Monsoon Cyborg Ninja
+1 mistral
+1 monsoon
 1 Nero Knight Of Order Of The Sword
 1 Ori Spirit Tree Protector
 1 pablo
 1 Parrotx2 Unstable Genius
-1 Paul Petta Maniac Inventor
 1 Quirrel Monomon Apprendice
-1 Raiden White Devil
+1 raiden
 1 Redgi King Of Rats
 1 Rozar Lupical Expert Taunter
-1 Senator Armstrong
+1 Sadie Adler Hellfire
 1 Sphinxs Calm Channeler
 1 Spokeishere Word Manipulator
 1 Steve Notch Creation
-1 Sundowner Leader Of Desperado
+1 sundowner
+1 tai lung
 1 The Director
 1 The Ender Dragon
 1 The Great Papyrus
 1 The Seer
+1 Toriel Caring Mother
 1 Traitor Lord
 1 Vergil The Alpha And The Omega
 1 Vi Piltover Enforcer
@@ -4013,13 +4411,17 @@
 1 Alaska King Size Bed
 1 Awww Hell Nah!!!
 1 Back Form Injury
+1 Biden Blast
 1 Coincidence
 1 Comb the Desert
 1 Critical  Misplay
+1 Curse of Ra
 1 Dancing Granade
 1 Dateko Iron Wall
 1 Dead Eye, Lethal Weapon
 1 Deadly Flourish
+1 Definitely a Boss Fight
+1 Get Rotated, Idiot
 1 Grizzly's Sloth
 1 Inertial Drift
 1 I’m going to turn into a truck now
@@ -4028,16 +4430,17 @@
 1 Lo siento Wilson
 1 Mayonnaise on an Escalator (S.I.M.P.)
 1 Medicine Pipe
+1 Miku Miku Beam
 1 Nuh Uh
 1 Pale Nails
 1 Perfect Parry
 1 Plunging Strike
 1 Rune rage
+1 Screenshot_20261217_161518
 1 Seal of Approval
 1 Serpent's Envy
 1 Sharp Dart
 1 Silkspear
-1 Substitution
 1 Thread Storm
 1 Topolino
 1 Try Not To Laugh
@@ -4046,7 +4449,6 @@
 1 Biological Growth
 1 black blast
 1 blue blast
-1 Definitely A Boss Fight
 1 Dont Look Back Or Far Ahead
 1 Drunk Driving
 1 Encrypted Command
@@ -4064,9 +4466,12 @@
 1 Qi Talisman Detonation
 1 red blast
 1 royalguard
+1 Seething Melody
 1 Show And Take
 1 sisifo
 1 Steam Support
+1 Storming Creativity
+1 substitution
 1 swordmaster
 1 trickster
 1 unbounded counter
@@ -4108,22 +4513,30 @@
 1 Decaded Reclamation
 1 Doktor Turn Off My Pain Inhibitors
 1 Faithless Rummaging
+1 Fighting For A Better Future
 1 Financial Irresponsible
+1 Fire Meteor
+1 Flooding The Server
 1 Getting Ahead
 1 Gold Lead
 1 growth
+1 How Did We Get Here
 1 I Always Come Back
 1 Keep Comboing
+1 knock off
 1 Last Command
 1 Lucky Streak
 1 mambosis
 1 Natural Law
+1 Open The Gates Of Hell
 1 Perfect Dap
 1 Reckless Incoursion
 1 Respawn The Ender Dragon
 1 Returned From The Ashes
 1 Search For A Sign
+1 selfdestruct
 1 Snail Projection
+1 switcheroo
 1 Time Walk From Temu
 1 timereset
 1 Witness The Limit
@@ -4165,6 +4578,7 @@
 1 Rakdos Border
 1 Seism
 1 Selesnya Border
+1 Signo’s House
 1 Simic Border
 1 Sultai's Biome
 1 Supermercati Tosano
@@ -4181,10 +4595,16 @@
 1 Crown Valley
 1 Crumbling Tower
 1 Cryptic Cove
+1 Eoc 191 Wastes
 1 Floating Spire
 1 Francescos House
 1 Furinis House
 1 Jungle Tower
+1 Mdd 292 Plains
+1 Mdd 294 Island
+1 Mdd 296 Swamp
+1 Mdd 298 Mountain
+1 Mdd 301 Forest
 1 Moras House
 1 Mystic Tower
 1 Nomad Tower
