@@ -5289,6 +5289,21 @@
     "cost": 0,
     "isToken": false
   },
+  "sorcery_consequences_of_the_sacrifice": {
+    "id": "sorcery_consequences_of_the_sacrifice",
+    "face": {
+      "front": {
+        "name": "Consequences Of The Sacrifice",
+        "type": "Sorcery",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Sorcery/consequences-of-the-sacrifice.png"
+      }
+    },
+    "name": "Consequences Of The Sacrifice",
+    "type": "Sorcery",
+    "cost": 0,
+    "isToken": false
+  },
   "sorcery_decaded_reclamation": {
     "id": "sorcery_decaded_reclamation",
     "face": {
