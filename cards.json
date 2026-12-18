@@ -3939,6 +3939,21 @@
     "cost": 0,
     "isToken": false
   },
+  "instant_get_rotated_idiot": {
+    "id": "instant_get_rotated_idiot",
+    "face": {
+      "front": {
+        "name": "Get Rotated, Idiot",
+        "type": "Instant",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Instant/Get%20Rotated%2C%20Idiot.png"
+      }
+    },
+    "name": "Get Rotated, Idiot",
+    "type": "Instant",
+    "cost": 0,
+    "isToken": false
+  },
   "instant_grizzly_s_sloth": {
     "id": "instant_grizzly_s_sloth",
     "face": {
@@ -5154,51 +5169,6 @@
     "cost": 0,
     "isToken": false
   },
-  "sorcery_screenshot_20261217_161414": {
-    "id": "sorcery_screenshot_20261217_161414",
-    "face": {
-      "front": {
-        "name": "Screenshot_20261217_161414",
-        "type": "Sorcery",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Sorcery/Screenshot_20261217_161414.jpg"
-      }
-    },
-    "name": "Screenshot_20261217_161414",
-    "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
-  },
-  "sorcery_screenshot_20261217_161435": {
-    "id": "sorcery_screenshot_20261217_161435",
-    "face": {
-      "front": {
-        "name": "Screenshot_20261217_161435",
-        "type": "Sorcery",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Sorcery/Screenshot_20261217_161435.jpg"
-      }
-    },
-    "name": "Screenshot_20261217_161435",
-    "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
-  },
-  "sorcery_screenshot_20261217_161611": {
-    "id": "sorcery_screenshot_20261217_161611",
-    "face": {
-      "front": {
-        "name": "Screenshot_20261217_161611",
-        "type": "Sorcery",
-        "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Sorcery/Screenshot_20261217_161611.jpg"
-      }
-    },
-    "name": "Screenshot_20261217_161611",
-    "type": "Sorcery",
-    "cost": 0,
-    "isToken": false
-  },
   "sorcery_substitute": {
     "id": "sorcery_substitute",
     "face": {
@@ -5484,6 +5454,21 @@
     "cost": 0,
     "isToken": false
   },
+  "sorcery_knock_off": {
+    "id": "sorcery_knock_off",
+    "face": {
+      "front": {
+        "name": "knock off",
+        "type": "Sorcery",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Sorcery/knock%20off.jpg"
+      }
+    },
+    "name": "knock off",
+    "type": "Sorcery",
+    "cost": 0,
+    "isToken": false
+  },
   "sorcery_last_command": {
     "id": "sorcery_last_command",
     "face": {
@@ -5634,6 +5619,21 @@
     "cost": 0,
     "isToken": false
   },
+  "sorcery_selfdestruct": {
+    "id": "sorcery_selfdestruct",
+    "face": {
+      "front": {
+        "name": "selfdestruct",
+        "type": "Sorcery",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Sorcery/selfdestruct.jpg"
+      }
+    },
+    "name": "selfdestruct",
+    "type": "Sorcery",
+    "cost": 0,
+    "isToken": false
+  },
   "sorcery_snail_projection": {
     "id": "sorcery_snail_projection",
     "face": {
@@ -5645,6 +5645,21 @@
       }
     },
     "name": "Snail Projection",
+    "type": "Sorcery",
+    "cost": 0,
+    "isToken": false
+  },
+  "sorcery_switcheroo": {
+    "id": "sorcery_switcheroo",
+    "face": {
+      "front": {
+        "name": "switcheroo",
+        "type": "Sorcery",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Sorcery/switcheroo.jpg"
+      }
+    },
+    "name": "switcheroo",
     "type": "Sorcery",
     "cost": 0,
     "isToken": false
