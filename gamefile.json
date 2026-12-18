@@ -1,7 +1,7 @@
 {
   "name": "Cubo Custom MTG",
   "cardRotation": 90,
-  "customHelp": "COMANDI RAPIDI MTG:\n- Trascina una carta dalla mano sul tavolo per giocarla.\n- Tasto T / Doppio clic: TAP / UNTAP (90°).\n- Tasto F / Menu carta: Gira carta (per le carte Bifronte).\n- Menu rapido su una carta: Crea Pedina o trascina segnalini +1/+1, -1/-1, Fedeltà.",
+  "customHelp": "COMANDI RAPIDI MTG:\n- Clic sinistro su una carta in mano: la gioca automaticamente (Terre -> Zona Terre, Creature/Artefatti/Incantesimi/Planeswalker -> Campo, Istantanei/Stregonerie -> Pila).\n- Tasto T / Doppio clic: TAP / UNTAP (90°).\n- Tasto F / Menu carta: Gira carta (per le carte Bifronte).\n- Menu rapido su una carta: Crea Pedina o trascina segnalini +1/+1, -1/-1, Fedeltà.",
   "deckBuilding": {
     "mainFilters": [
       "type",
@@ -52,21 +52,16 @@
           "direction": "column",
           "content": [
             {
-              "direction": "column",
-              "content": [
-                {
-                  "section": "Battlefield",
-                  "style": {
-                    "Width": "100%"
-                  }
-                },
-                {
-                  "section": "Lands",
-                  "style": {
-                    "Width": "100%"
-                  }
-                }
-              ]
+              "section": "Battlefield",
+              "style": {
+                "width": "100%"
+              }
+            },
+            {
+              "section": "Lands",
+              "style": {
+                "width": "100%"
+              }
             }
           ]
         },
@@ -76,15 +71,38 @@
             "alignment": "CENTER",
             "direction": "vertical",
             "isHorizontalAllowed": true,
-            "height": 60
+            "height": 35
           },
           "Lands": {
             "isHidden": "no",
-            "height": 40,
             "alignment": "CENTER",
             "direction": "vertical",
             "isHorizontalAllowed": true,
-            "keepTappedNewTurn": true
+            "keepTappedNewTurn": false,
+            "height": 18
+          },
+          "Hand": {
+            "autoPlayFromHand": {
+              "Land": "Lands",
+              "Creature": "Battlefield",
+              "Artifact": "Battlefield",
+              "Enchantment": "Battlefield",
+              "Planeswalker": "Battlefield",
+              "Battle": "Battlefield",
+              "Instant": "Stack",
+              "Sorcery": "Stack"
+            }
+          },
+          "Stack": {
+            "autoPlayFromStack": {
+              "Instant": "Discard",
+              "Sorcery": "Discard",
+              "Creature": "Battlefield",
+              "Artifact": "Battlefield",
+              "Enchantment": "Battlefield",
+              "Planeswalker": "Battlefield",
+              "Battle": "Battlefield"
+            }
           }
         }
       }
@@ -126,9 +144,61 @@
       "sections": {
         "layout": {
           "direction": "column",
-          "content": []
+          "content": [
+            {
+              "section": "Battlefield",
+              "style": {
+                "width": "100%"
+              }
+            },
+            {
+              "section": "Lands",
+              "style": {
+                "width": "100%"
+              }
+            }
+          ]
         },
-        "sectionsDict": {}
+        "sectionsDict": {
+          "Battlefield": {
+            "isHidden": "no",
+            "alignment": "CENTER",
+            "direction": "vertical",
+            "isHorizontalAllowed": true,
+            "height": 35
+          },
+          "Lands": {
+            "isHidden": "no",
+            "alignment": "CENTER",
+            "direction": "vertical",
+            "isHorizontalAllowed": true,
+            "keepTappedNewTurn": false,
+            "height": 18
+          },
+          "Hand": {
+            "autoPlayFromHand": {
+              "Land": "Lands",
+              "Creature": "Battlefield",
+              "Artifact": "Battlefield",
+              "Enchantment": "Battlefield",
+              "Planeswalker": "Battlefield",
+              "Battle": "Battlefield",
+              "Instant": "Stack",
+              "Sorcery": "Stack"
+            }
+          },
+          "Stack": {
+            "autoPlayFromStack": {
+              "Instant": "Discard",
+              "Sorcery": "Discard",
+              "Creature": "Battlefield",
+              "Artifact": "Battlefield",
+              "Enchantment": "Battlefield",
+              "Planeswalker": "Battlefield",
+              "Battle": "Battlefield"
+            }
+          }
+        }
       }
     }
   },
