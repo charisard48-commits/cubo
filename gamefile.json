@@ -52,16 +52,21 @@
           "direction": "column",
           "content": [
             {
-              "section": "Battlefield",
-              "style": {
-                "Width": "100%"
-              }
-            },
-            {
-              "section": "Lands",
-              "style": {
-                "Width": "100%"
-              }
+              "direction": "column",
+              "content": [
+                {
+                  "section": "Battlefield",
+                  "style": {
+                    "Width": "100%"
+                  }
+                },
+                {
+                  "section": "Lands",
+                  "style": {
+                    "Width": "100%"
+                  }
+                }
+              ]
             }
           ]
         },
@@ -71,12 +76,11 @@
             "alignment": "CENTER",
             "direction": "vertical",
             "isHorizontalAllowed": true,
-            "keepTappedNewTurn": true,
-            "height": 50
+            "height": 60
           },
           "Lands": {
             "isHidden": "no",
-            "height": 20,
+            "height": 40,
             "alignment": "CENTER",
             "direction": "vertical",
             "isHorizontalAllowed": true,
