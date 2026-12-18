@@ -3,7 +3,10 @@
   "cardRotation": 90,
   "customHelp": "COMANDI RAPIDI MTG:\n- Trascina una carta dalla mano sul tavolo per giocarla.\n- Tasto T / Doppio clic: TAP / UNTAP (90°).\n- Tasto F / Menu carta: Gira carta (per le carte Bifronte).\n- Menu rapido su una carta: Crea Pedina o trascina segnalini +1/+1, -1/-1, Fedeltà.",
   "deckBuilding": {
-    "mainFilters": ["type", "cost"],
+    "mainFilters": [
+      "type",
+      "cost"
+    ],
     "formats": [
       {
         "title": "Costruito / Draft (40-60 carte, 20 Vite)",
@@ -24,7 +27,9 @@
         "drawOnStart": false,
         "drawPerTurn": 1
       },
-      "countersStartingValues": [20],
+      "countersStartingValues": [
+        20
+      ],
       "draggableTokens": [
         {
           "id": "plus1",
@@ -45,9 +50,39 @@
       "sections": {
         "layout": {
           "direction": "column",
-          "content": []
+          "content": [
+            {
+              "section": "Battlefield",
+              "style": {
+                "Width": "100%"
+              }
+            },
+            {
+              "section": "Lands",
+              "style": {
+                "Width": "100%"
+              }
+            }
+          ]
         },
-        "sectionsDict": {}
+        "sectionsDict": {
+          "Battlefield": {
+            "isHidden": "no",
+            "alignment": "CENTER",
+            "direction": "vertical",
+            "isHorizontalAllowed": true,
+            "keepTappedNewTurn": true,
+            "height": 50
+          },
+          "Lands": {
+            "isHidden": "no",
+            "height": 20,
+            "alignment": "CENTER",
+            "direction": "vertical",
+            "isHorizontalAllowed": true,
+            "keepTappedNewTurn": true
+          }
+        }
       }
     },
     "Commander": {
@@ -58,7 +93,10 @@
         "drawOnStart": false,
         "drawPerTurn": 1
       },
-      "countersStartingValues": [40, 0],
+      "countersStartingValues": [
+        40,
+        0
+      ],
       "draggableTokens": [
         {
           "id": "plus1",
