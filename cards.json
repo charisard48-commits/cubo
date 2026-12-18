@@ -419,6 +419,21 @@
     "cost": 0,
     "isToken": false
   },
+  "artifact_stand_arrow": {
+    "id": "artifact_stand_arrow",
+    "face": {
+      "front": {
+        "name": "Stand Arrow",
+        "type": "Artifact",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Artefatti/Stand%20Arrow%20%281%29.png"
+      }
+    },
+    "name": "Stand Arrow",
+    "type": "Artifact",
+    "cost": 0,
+    "isToken": false
+  },
   "artifact_subaru_baracca": {
     "id": "artifact_subaru_baracca",
     "face": {
@@ -4674,6 +4689,21 @@
     "cost": 0,
     "isToken": false
   },
+  "instant_storming_creativity": {
+    "id": "instant_storming_creativity",
+    "face": {
+      "front": {
+        "name": "Storming Creativity",
+        "type": "Instant",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Instant/storming-creativity.png"
+      }
+    },
+    "name": "Storming Creativity",
+    "type": "Instant",
+    "cost": 0,
+    "isToken": false
+  },
   "instant_substitution": {
     "id": "instant_substitution",
     "face": {
@@ -6696,6 +6726,24 @@
     "cost": 0,
     "isToken": false
   },
+  "land_eoc_191_wastes": {
+    "id": "land_eoc_191_wastes",
+    "face": {
+      "front": {
+        "name": "Eoc 191 Wastes",
+        "type": "Land",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Terre/eoc-191-wastes.webp",
+        "_mana": [
+          ":{Any}"
+        ]
+      }
+    },
+    "name": "Eoc 191 Wastes",
+    "type": "Land",
+    "cost": 0,
+    "isToken": false
+  },
   "land_floating_spire": {
     "id": "land_floating_spire",
     "face": {
@@ -6764,6 +6812,96 @@
       }
     },
     "name": "Jungle Tower",
+    "type": "Land",
+    "cost": 0,
+    "isToken": false
+  },
+  "land_mdd_292_plains": {
+    "id": "land_mdd_292_plains",
+    "face": {
+      "front": {
+        "name": "Mdd 292 Plains",
+        "type": "Land",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Terre/mdd-292-plains.webp",
+        "_mana": [
+          ":{Any}"
+        ]
+      }
+    },
+    "name": "Mdd 292 Plains",
+    "type": "Land",
+    "cost": 0,
+    "isToken": false
+  },
+  "land_mdd_294_island": {
+    "id": "land_mdd_294_island",
+    "face": {
+      "front": {
+        "name": "Mdd 294 Island",
+        "type": "Land",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Terre/mdd-294-island.webp",
+        "_mana": [
+          ":{Any}"
+        ]
+      }
+    },
+    "name": "Mdd 294 Island",
+    "type": "Land",
+    "cost": 0,
+    "isToken": false
+  },
+  "land_mdd_296_swamp": {
+    "id": "land_mdd_296_swamp",
+    "face": {
+      "front": {
+        "name": "Mdd 296 Swamp",
+        "type": "Land",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Terre/mdd-296-swamp.webp",
+        "_mana": [
+          ":{Any}"
+        ]
+      }
+    },
+    "name": "Mdd 296 Swamp",
+    "type": "Land",
+    "cost": 0,
+    "isToken": false
+  },
+  "land_mdd_298_mountain": {
+    "id": "land_mdd_298_mountain",
+    "face": {
+      "front": {
+        "name": "Mdd 298 Mountain",
+        "type": "Land",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Terre/mdd-298-mountain.webp",
+        "_mana": [
+          ":{Any}"
+        ]
+      }
+    },
+    "name": "Mdd 298 Mountain",
+    "type": "Land",
+    "cost": 0,
+    "isToken": false
+  },
+  "land_mdd_301_forest": {
+    "id": "land_mdd_301_forest",
+    "face": {
+      "front": {
+        "name": "Mdd 301 Forest",
+        "type": "Land",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Terre/mdd-301-forest.webp",
+        "_mana": [
+          ":{Any}"
+        ]
+      }
+    },
+    "name": "Mdd 301 Forest",
     "type": "Land",
     "cost": 0,
     "isToken": false
