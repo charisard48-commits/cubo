@@ -3301,7 +3301,7 @@
         "name": "Lettucek Leader Of Law",
         "type": "Creature",
         "cost": 0,
-        "image": "https://charisard48-commits.github.io/cubo/Creature/lettucek-leader-of-law.png"
+        "image": "https://charisard48-commits.github.io/cubo/Creature/lettucek-leader-of-law%20%281%29.png"
       }
     },
     "name": "Lettucek Leader Of Law",
@@ -3650,6 +3650,21 @@
       }
     },
     "name": "The Seer",
+    "type": "Creature",
+    "cost": 0,
+    "isToken": false
+  },
+  "creature_theobaldthebird_hero_of_the_war": {
+    "id": "creature_theobaldthebird_hero_of_the_war",
+    "face": {
+      "front": {
+        "name": "Theobaldthebird Hero Of The War",
+        "type": "Creature",
+        "cost": 0,
+        "image": "https://charisard48-commits.github.io/cubo/Creature/theobaldthebird-hero-of-the-war.png"
+      }
+    },
+    "name": "Theobaldthebird Hero Of The War",
     "type": "Creature",
     "cost": 0,
     "isToken": false
